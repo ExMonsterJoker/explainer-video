@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="bgCobalt" cx="12%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#11469A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgWine" cx="92%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#8A1C56" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1530" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#081024" stop-opacity="0.92"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#80EEFF"/>
+    </marker>
+    <marker id="arrYellow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FFD458"/>
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FF917B"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#4ADE80"/>
+    </marker>
+    <marker id="arrWhite" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FAFCFF"/>
+    </marker>
+    <style>
+      .sans { font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif; }
+      .serif { font-family: "STIX Two Text", Georgia, "DejaVu Serif", serif; }
+      .mono { font-family: "DejaVu Sans Mono", Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#080F28"/>
+  <rect width="1920" height="1080" fill="url(#bgCobalt)"/>
+  <rect width="1920" height="1080" fill="url(#bgWine)"/>
+  <g id="engineering-grid">
+    <line x1="0" y1="0" x2="0" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="64" y1="0" x2="64" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="128" y1="0" x2="128" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="192" y1="0" x2="192" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="256" y1="0" x2="256" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="320" y1="0" x2="320" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="384" y1="0" x2="384" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="448" y1="0" x2="448" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="512" y1="0" x2="512" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="576" y1="0" x2="576" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="704" y1="0" x2="704" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="768" y1="0" x2="768" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="832" y1="0" x2="832" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="896" y1="0" x2="896" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="960" y1="0" x2="960" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1024" y1="0" x2="1024" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1088" y1="0" x2="1088" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1152" y1="0" x2="1152" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1216" y1="0" x2="1216" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1280" y1="0" x2="1280" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1344" y1="0" x2="1344" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1408" y1="0" x2="1408" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1472" y1="0" x2="1472" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1536" y1="0" x2="1536" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1600" y1="0" x2="1600" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1664" y1="0" x2="1664" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1728" y1="0" x2="1728" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1792" y1="0" x2="1792" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1856" y1="0" x2="1856" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1920" y1="0" x2="1920" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="0" x2="1920" y2="0" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="64" x2="1920" y2="64" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="128" x2="1920" y2="128" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="192" x2="1920" y2="192" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="256" x2="1920" y2="256" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="320" x2="1920" y2="320" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="384" x2="1920" y2="384" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="448" x2="1920" y2="448" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="512" x2="1920" y2="512" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="576" x2="1920" y2="576" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="640" x2="1920" y2="640" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="704" x2="1920" y2="704" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="768" x2="1920" y2="768" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="832" x2="1920" y2="832" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="896" x2="1920" y2="896" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="960" x2="1920" y2="960" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="1024" x2="1920" y2="1024" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+  </g>
+
+  <text x="92" y="88" class="sans" font-size="22" font-weight="800" fill="#FFD458" letter-spacing="1.4">ACT 01 · FINITE ELEMENTS &amp; YIELDING LIMITS</text>
+  <text x="92" y="138" class="sans" font-size="42" font-weight="800" fill="#FAFCFF">Mesh Divergence, Quarter-Point Wedges &amp; Small-Scale Yielding</text>
+  
+
+  
+  <!-- Card 1: FEA Mesh Divergence -->
+  <rect x="92" y="176" width="532" height="656" rx="18" fill="url(#cardBg)" stroke="#FF917B" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="120" y="218" class="sans" font-size="21" font-weight="800" fill="#FF917B">1. MESH DIVERGENCE</text>
+  <text x="120" y="246" class="sans" font-size="18" fill="#B8C7E0">Tip stress diverges; K converges</text>
+
+  <line x1="152" y1="665" x2="582" y2="665" stroke="#B8C7E0" stroke-width="2" marker-end="url(#arrWhite)"/>
+  <line x1="152" y1="665" x2="152" y2="335" stroke="#B8C7E0" stroke-width="2" marker-end="url(#arrWhite)"/>
+  <polyline points="152.0,625.0 169.5,624.8 187.0,623.9 204.5,622.4 222.0,620.0 239.5,616.9 257.0,612.9 274.5,608.0 292.0,602.3 309.5,595.5 327.0,587.8 344.5,579.2 362.0,569.5 379.5,558.8 397.0,547.1 414.5,534.3 432.0,520.5 449.5,505.6 467.0,489.6 484.5,472.5 502.0,454.3 519.5,434.9 537.0,414.4 554.5,392.8 572.0,370.0" fill="none" stroke="#FF917B" stroke-width="4"/>
+  <polyline points="152.0,537.0 169.5,540.1 187.0,542.6 204.5,544.7 222.0,546.5 239.5,548.0 257.0,549.2 274.5,550.2 292.0,551.0 309.5,551.7 327.0,552.2 344.5,552.7 362.0,553.1 379.5,553.4 397.0,553.7 414.5,553.9 432.0,554.1 449.5,554.3 467.0,554.4 484.5,554.5 502.0,554.6 519.5,554.6 537.0,554.7 554.5,554.8 572.0,554.8" fill="none" stroke="#80EEFF" stroke-width="4"/>
+  <text x="337" y="407" class="sans" font-size="18" font-weight="800" fill="#FF917B">Peak Nodal Stress &#8594; &#8734;</text>
+  <text x="372" y="521" class="sans" font-size="18" font-weight="800" fill="#80EEFF">SIF (K) Steady</text>
+  <text x="362" y="703" text-anchor="middle" class="sans" font-size="17" fill="#B8C7E0">Mesh Refinement (1 / h)</text>
+
+  <!-- Card 2: Collapsed Hex20 Quarter-Point Wedge -->
+  <rect x="652" y="176" width="616" height="656" rx="18" fill="url(#cardBg)" stroke="#80EEFF" stroke-opacity="0.7" stroke-width="2"/>
+  <text x="680" y="218" class="sans" font-size="21" font-weight="800" fill="#80EEFF">2. QUARTER-POINT SINGULAR WEDGE</text>
+  <text x="680" y="246" class="sans" font-size="18" fill="#B8C7E0">Collapse Hex20 face &amp; shift mid-side nodes L/2 &#8594; L/4</text>
+
+  <!-- Shaded wedge faces -->
+  <polygon points="719.7,496.6 870.3,573.4 1078.8,547.7 928.2,471.0" fill="#0F203D" stroke="#63B8D4" stroke-width="1.5"/>
+  <polygon points="719.7,496.6 870.3,573.4 1078.8,386.5 928.2,309.8" fill="#1A355E" fill-opacity="0.95" stroke="#80EEFF" stroke-width="2"/>
+  <polygon points="870.3,573.4 1078.8,547.7 1078.8,386.5" fill="#13294B" fill-opacity="0.96" stroke="#80EEFF" stroke-width="2"/>
+  <!-- Collapsed crack front line -->
+  <line x1="719.7" y1="496.6" x2="870.3" y2="573.4" stroke="#FF917B" stroke-width="4.5"/>
+  <text x="687.7" y="472.6" class="sans" font-size="17" font-weight="800" fill="#FF917B">Collapsed Crack Tip</text>
+
+  <!-- Ghost L/2 nodes + Yellow shift arrows to L/4 -->
+  <circle cx="974.5" cy="479.9" r="7" fill="none" stroke="#B8C7E0" stroke-width="2" stroke-dasharray="3 2"/>
+  <circle cx="974.5" cy="560.5" r="7" fill="none" stroke="#B8C7E0" stroke-width="2" stroke-dasharray="3 2"/>
+  <line x1="966.5" y1="483.9" x2="934.4" y2="520.7" stroke="#FFD458" stroke-width="3" marker-end="url(#arrYellow)"/>
+  <line x1="964.5" y1="558.5" x2="934.4" y2="570.0" stroke="#FFD458" stroke-width="3" marker-end="url(#arrYellow)"/>
+
+  <!-- Corner nodes (Cyan) -->
+  <circle cx="719.7" cy="496.6" r="6" fill="#80EEFF" stroke="#080F28" stroke-width="1.5"/><circle cx="870.3" cy="573.4" r="6" fill="#80EEFF" stroke="#080F28" stroke-width="1.5"/><circle cx="928.2" cy="471.0" r="6" fill="#80EEFF" stroke="#080F28" stroke-width="1.5"/><circle cx="1078.8" cy="547.7" r="6" fill="#80EEFF" stroke="#080F28" stroke-width="1.5"/><circle cx="928.2" cy="309.8" r="6" fill="#80EEFF" stroke="#080F28" stroke-width="1.5"/><circle cx="1078.8" cy="386.5" r="6" fill="#80EEFF" stroke="#080F28" stroke-width="1.5"/><circle cx="795.0" cy="535.0" r="6" fill="#80EEFF" stroke="#080F28" stroke-width="1.5"/><circle cx="1078.8" cy="467.1" r="6" fill="#80EEFF" stroke="#080F28" stroke-width="1.5"/><circle cx="1003.5" cy="348.2" r="6" fill="#80EEFF" stroke="#080F28" stroke-width="1.5"/>
+  <!-- Shifted Quarter-Point nodes (Yellow) -->
+  <circle cx="922.4" cy="526.7" r="8.5" fill="#FFD458" stroke="#080F28" stroke-width="2"/><circle cx="922.4" cy="567.0" r="8.5" fill="#FFD458" stroke="#080F28" stroke-width="2"/><circle cx="771.8" cy="449.9" r="8.5" fill="#FFD458" stroke="#080F28" stroke-width="2"/><circle cx="771.8" cy="490.2" r="8.5" fill="#FFD458" stroke="#080F28" stroke-width="2"/>
+
+  <rect x="692" y="724" width="536" height="74" rx="12" fill="#0A132B" stroke="#FFD458" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="960" y="756" text-anchor="middle" class="sans" font-size="20" font-weight="800" fill="#FFD458">Yellow nodes shifted to L/4 from crack front</text>
+  <text x="960" y="782" text-anchor="middle" class="sans" font-size="17" fill="#B8C7E0">Reproduces exact 1/&#8730;r strain singularity</text>
+
+  <!-- Card 3: SSY vs LSY -->
+  <rect x="1296" y="176" width="532" height="656" rx="18" fill="url(#cardBg)" stroke="#4ADE80" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="1324" y="218" class="sans" font-size="21" font-weight="800" fill="#4ADE80">3. SMALL vs. LARGE YIELDING</text>
+  <text x="1324" y="246" class="sans" font-size="18" fill="#B8C7E0">Where linear elasticity (K) breaks down</text>
+
+  <!-- Top box: SSY -->
+  <rect x="1324" y="278" width="476" height="240" rx="14" fill="#0A162D" stroke="#4ADE80" stroke-opacity="0.65" stroke-width="1.6"/>
+  <text x="1346" y="310" class="sans" font-size="19" font-weight="800" fill="#4ADE80">SSY · K Valid</text>
+  <circle cx="1590" cy="404" r="82" fill="#80EEFF" fill-opacity="0.14" stroke="#80EEFF" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M 1590 404 C 1605 376, 1632 384, 1624 404 C 1632 424, 1605 432, 1590 404 Z" fill="#FF917B" fill-opacity="0.85" stroke="#FAFCFF" stroke-width="1.5"/>
+  <line x1="1364" y1="404" x2="1590" y2="404" stroke="#FAFCFF" stroke-width="4"/>
+  <text x="1690" y="392" class="sans" font-size="16" font-weight="700" fill="#80EEFF">Elastic K-field</text>
+  <text x="1690" y="416" class="sans" font-size="16" font-weight="700" fill="#FF917B">Tiny r_p</text>
+
+  <!-- Bottom box: LSY -->
+  <rect x="1324" y="544" width="476" height="254" rx="14" fill="#1C1022" stroke="#FF917B" stroke-opacity="0.75" stroke-width="1.8"/>
+  <text x="1346" y="576" class="sans" font-size="19" font-weight="800" fill="#FF917B">LSY · LEFM Fails</text>
+  <path d="M 1545 676 C 1585 570, 1735 588, 1710 676 C 1735 764, 1585 782, 1545 676 Z" fill="#FF917B" fill-opacity="0.45" stroke="#FF917B" stroke-width="2.5"/>
+  <line x1="1364" y1="676" x2="1545" y2="676" stroke="#FAFCFF" stroke-width="4.5"/>
+  <text x="1632" y="672" text-anchor="middle" class="sans" font-size="18" font-weight="800" fill="#FAFCFF">Plastic Zone</text>
+  <text x="1632" y="696" text-anchor="middle" class="sans" font-size="16" fill="#FFD458">Overwhelms Tip</text>
+
+  <!-- Footer -->
+  <rect x="92" y="866" width="1736" height="82" rx="16" fill="#0A132B" fill-opacity="0.90" stroke="#4D6A96" stroke-width="1.6"/>
+  <text x="960" y="916" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#FAFCFF">Quarter-point Hex20 wedges capture 1/&#8730;r elasticity — beyond SSY, we need the elastic-plastic J-integral</text>
+
+
+  <g id="timeline" transform="translate(92, 1022)">
+    <text x="0" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">00 Hook</text>
+    <rect x="0" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="250" y="0" class="sans" font-size="16" font-weight="800" fill="#FAFCFF">01 LEFM</text>
+    <rect x="250" y="10" width="236" height="5" rx="2.5" fill="#2A3E63"/><rect x="250" y="10" width="212" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="500" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">02 J Integral</text>
+    <rect x="500" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="750" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">03 3D Domain</text>
+    <rect x="750" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1000" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">04 Finite Strain &amp; WRS</text>
+    <rect x="1000" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1250" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">05 Interaction I</text>
+    <rect x="1250" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1500" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">06 Validation &amp; FAD</text>
+    <rect x="1500" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+  </g>
+</svg>

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="bgCobalt" cx="12%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#11469A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgWine" cx="92%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#8A1C56" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1530" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#081024" stop-opacity="0.92"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#80EEFF"/>
+    </marker>
+    <marker id="arrYellow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FFD458"/>
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FF917B"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#4ADE80"/>
+    </marker>
+    <marker id="arrWhite" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FAFCFF"/>
+    </marker>
+    <style>
+      .sans { font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif; }
+      .serif { font-family: "STIX Two Text", Georgia, "DejaVu Serif", serif; }
+      .mono { font-family: "DejaVu Sans Mono", Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#080F28"/>
+  <rect width="1920" height="1080" fill="url(#bgCobalt)"/>
+  <rect width="1920" height="1080" fill="url(#bgWine)"/>
+  <g id="engineering-grid">
+    <line x1="0" y1="0" x2="0" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="64" y1="0" x2="64" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="128" y1="0" x2="128" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="192" y1="0" x2="192" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="256" y1="0" x2="256" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="320" y1="0" x2="320" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="384" y1="0" x2="384" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="448" y1="0" x2="448" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="512" y1="0" x2="512" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="576" y1="0" x2="576" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="704" y1="0" x2="704" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="768" y1="0" x2="768" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="832" y1="0" x2="832" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="896" y1="0" x2="896" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="960" y1="0" x2="960" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1024" y1="0" x2="1024" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1088" y1="0" x2="1088" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1152" y1="0" x2="1152" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1216" y1="0" x2="1216" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1280" y1="0" x2="1280" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1344" y1="0" x2="1344" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1408" y1="0" x2="1408" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1472" y1="0" x2="1472" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1536" y1="0" x2="1536" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1600" y1="0" x2="1600" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1664" y1="0" x2="1664" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1728" y1="0" x2="1728" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1792" y1="0" x2="1792" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1856" y1="0" x2="1856" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1920" y1="0" x2="1920" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="0" x2="1920" y2="0" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="64" x2="1920" y2="64" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="128" x2="1920" y2="128" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="192" x2="1920" y2="192" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="256" x2="1920" y2="256" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="320" x2="1920" y2="320" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="384" x2="1920" y2="384" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="448" x2="1920" y2="448" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="512" x2="1920" y2="512" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="576" x2="1920" y2="576" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="640" x2="1920" y2="640" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="704" x2="1920" y2="704" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="768" x2="1920" y2="768" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="832" x2="1920" y2="832" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="896" x2="1920" y2="896" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="960" x2="1920" y2="960" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="1024" x2="1920" y2="1024" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+  </g>
+
+  <text x="92" y="88" class="sans" font-size="22" font-weight="800" fill="#FFD458" letter-spacing="1.4">ACT 06 · WORKED 3D BENCHMARK</text>
+  <text x="92" y="138" class="sans" font-size="42" font-weight="800" fill="#FAFCFF">Semi-Elliptical Surface Crack: K_I(φ) vs. Raju–Newman</text>
+  
+
+  
+  <!-- Roadmap Bar -->
+  <rect x="92" y="162" width="1736" height="44" rx="12" fill="#0B1633" stroke="#4D6A96" stroke-width="1.4"/>
+  <text x="124" y="191" class="sans" font-size="18" font-weight="700" fill="#B8C7E0">1–5. Theory &amp; Solvers &#10003;   &#8594;   <tspan fill="#4ADE80" font-weight="800">[ 6. 3D Results &amp; Validation ]</tspan></text>
+
+  <!-- Left Card: 3D Semi-Elliptical Surface Crack Plate -->
+  <rect x="92" y="222" width="820" height="714" rx="18" fill="url(#cardBg)" stroke="#80EEFF" stroke-opacity="0.65" stroke-width="2"/>
+  <text x="124" y="264" class="sans" font-size="22" font-weight="800" fill="#80EEFF">3D SEMI-ELLIPTICAL SURFACE CRACK</text>
+  <text x="124" y="292" class="sans" font-size="18" fill="#B8C7E0">Plate thickness t under tension; front swept by &#966; = 0&#176; &#8594; 90&#176;</text>
+
+  <!-- Shaded 3D plate -->
+  <polygon points="493.1,825.8 784.2,696.2 784.2,512.2 493.1,641.7" fill="#122442" fill-opacity="0.94" stroke="#63B8D4" stroke-width="1.8"/>
+  <polygon points="115.8,657.8 493.1,825.8 493.1,641.7 115.8,473.8" fill="#172D52" fill-opacity="0.94" stroke="#63B8D4" stroke-width="1.8"/>
+  <polygon points="115.8,473.8 406.9,344.2 784.2,512.2 493.1,641.7" fill="#1D3863" fill-opacity="0.94" stroke="#80EEFF" stroke-width="2"/>
+
+  <!-- Recessed Semi-Elliptical Crack Surface (Glowing Coral) -->
+  <polygon points="563.2,543.4 563.2,543.4 562.6,553.9 560.7,563.8 557.6,573.0 553.4,581.2 548.0,588.5 541.6,594.8 534.1,599.9 525.7,603.8 516.5,606.6 506.6,608.1 496.0,608.3 485.0,607.3 473.5,605.0 461.8,601.5 450.0,596.8 438.2,591.0 426.5,584.1 415.0,576.1 404.0,567.3 393.4,557.7 383.5,547.3 374.3,536.4 365.9,525.0 358.4,513.2 352.0,501.2 346.6,489.2 342.4,477.1 339.3,465.3 337.4,453.7 336.8,442.6 336.8,442.6" fill="#FF917B" fill-opacity="0.48" stroke="#FF917B" stroke-width="2.2"/>
+  <polyline points="563.2,543.4 562.6,553.9 560.7,563.8 557.6,573.0 553.4,581.2 548.0,588.5 541.6,594.8 534.1,599.9 525.7,603.8 516.5,606.6 506.6,608.1 496.0,608.3 485.0,607.3 473.5,605.0 461.8,601.5 450.0,596.8 438.2,591.0 426.5,584.1 415.0,576.1 404.0,567.3 393.4,557.7 383.5,547.3 374.3,536.4 365.9,525.0 358.4,513.2 352.0,501.2 346.6,489.2 342.4,477.1 339.3,465.3 337.4,453.7 336.8,442.6" fill="none" stroke="#FFD458" stroke-width="4.5"/>
+  <!-- Surface crack mouth line -->
+  <line x1="336.8" y1="442.6" x2="563.2" y2="543.4" stroke="#FAFCFF" stroke-width="3"/>
+
+  <!-- Depth a & half-length c dimension lines -->
+  <line x1="450.0" y1="493.0" x2="450.0" y2="596.8" stroke="#FAFCFF" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="430.0" y="548.9" class="serif" font-size="24" font-weight="700" font-style="italic" fill="#FAFCFF">a</text>
+  <text x="512.6" y="510.2" class="serif" font-size="24" font-weight="700" font-style="italic" fill="#FAFCFF">c</text>
+  <text x="798.2" y="610.2" class="serif" font-size="24" font-weight="700" font-style="italic" fill="#80EEFF">t</text>
+
+  <!-- Parametric angle markers -->
+  <circle cx="563.2" cy="543.4" r="8" fill="#80EEFF" stroke="#FAFCFF" stroke-width="2"/>
+  <circle cx="530.0" cy="602.0" r="9" fill="#FFD458" stroke="#FAFCFF" stroke-width="2"/>
+  <circle cx="450.0" cy="596.8" r="8" fill="#4ADE80" stroke="#FAFCFF" stroke-width="2"/>
+  <text x="577.2" y="549.4" class="sans" font-size="18" font-weight="800" fill="#80EEFF">&#966; = 0&#176; (Surface)</text>
+  <text x="432.0" y="626.8" text-anchor="middle" class="sans" font-size="18" font-weight="800" fill="#4ADE80">&#966; = 90&#176; (Deepest)</text>
+
+  <!-- Remote Tension Arrows -->
+  <line x1="600.9" y1="500.1" x2="668.8" y2="469.9" stroke="#80EEFF" stroke-width="4" marker-end="url(#arrCyan)"/>
+  <line x1="299.1" y1="634.5" x2="231.2" y2="664.7" stroke="#80EEFF" stroke-width="4" marker-end="url(#arrCyan)"/>
+  <text x="676.8" y="473.9" class="serif" font-size="24" font-style="italic" fill="#80EEFF">&#963;</text>
+  <text x="205.2" y="674.7" class="serif" font-size="24" font-style="italic" fill="#80EEFF">&#963;</text>
+
+  <!-- Right Card: Raju-Newman Benchmark Curve + Inset Ring Convergence -->
+  <rect x="948" y="222" width="880" height="714" rx="18" fill="url(#cardBg)" stroke="#4ADE80" stroke-opacity="0.65" stroke-width="2"/>
+  <text x="980" y="264" class="sans" font-size="22" font-weight="800" fill="#FAFCFF">K_I(&#966;) ALONG CURVED CRACK FRONT</text>
+  <text x="980" y="292" class="sans" font-size="18" fill="#B8C7E0">fieldcraft-WARP3D vs. Raju–Newman benchmark solution</text>
+
+  <!-- Illustrative / Schematic Guardrail Badge -->
+  <rect x="1576" y="242" width="224" height="34" rx="17" fill="#211D12" stroke="#FFD458" stroke-width="1.4"/>
+  <text x="1688" y="265" text-anchor="middle" class="sans" font-size="15" font-weight="800" fill="#FFD458">Illustrative / Schematic</text>
+
+  <!-- Plot axes -->
+  <line x1="1045" y1="650" x2="1773" y2="650" stroke="#B8C7E0" stroke-width="2" marker-end="url(#arrWhite)"/>
+  <line x1="1045" y1="650" x2="1045" y2="317" stroke="#B8C7E0" stroke-width="2" marker-end="url(#arrWhite)"/>
+  <!-- Raju-Newman white dashed curve -->
+  <polyline points="1045.0,454.7 1084.4,436.2 1123.9,424.3 1163.3,414.2 1202.8,405.2 1242.2,397.1 1281.7,389.7 1321.1,382.9 1360.6,376.8 1400.0,371.3 1439.4,366.3 1478.9,361.9 1518.3,358.1 1557.8,354.9 1597.2,352.3 1636.7,350.2 1676.1,348.8 1715.6,347.9 1755.0,347.6" fill="none" stroke="#FAFCFF" stroke-width="3.5" stroke-dasharray="10 7"/>
+  <!-- FieldCraft Cyan dots -->
+  <circle cx="1045.0" cy="456.2" r="7.5" fill="#80EEFF" stroke="#080F28" stroke-width="1.8"/><circle cx="1123.9" cy="422.8" r="7.5" fill="#80EEFF" stroke="#080F28" stroke-width="1.8"/><circle cx="1202.8" cy="406.7" r="7.5" fill="#80EEFF" stroke="#080F28" stroke-width="1.8"/><circle cx="1281.7" cy="388.2" r="7.5" fill="#80EEFF" stroke="#080F28" stroke-width="1.8"/><circle cx="1360.6" cy="378.3" r="7.5" fill="#80EEFF" stroke="#080F28" stroke-width="1.8"/><circle cx="1439.4" cy="364.8" r="7.5" fill="#80EEFF" stroke="#080F28" stroke-width="1.8"/><circle cx="1518.3" cy="359.6" r="7.5" fill="#80EEFF" stroke="#080F28" stroke-width="1.8"/><circle cx="1597.2" cy="350.8" r="7.5" fill="#80EEFF" stroke="#080F28" stroke-width="1.8"/><circle cx="1676.1" cy="350.3" r="7.5" fill="#80EEFF" stroke="#080F28" stroke-width="1.8"/><circle cx="1755.0" cy="346.1" r="7.5" fill="#80EEFF" stroke="#080F28" stroke-width="1.8"/>
+
+  <!-- Axis labels -->
+  <text x="1045" y="682" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#80EEFF">0&#176;</text>
+  <text x="1400" y="682" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#FFD458">45&#176;</text>
+  <text x="1755" y="682" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#4ADE80">90&#176;</text>
+  <text x="1400" y="710" text-anchor="middle" class="sans" font-size="18" fill="#B8C7E0">Parametric Front Angle &#966;</text>
+  <text x="1001" y="331" class="serif" font-size="26" font-style="italic" fill="#FAFCFF">K<tspan font-size="17" dy="6">I</tspan></text>
+
+  <!-- Legend (clean bottom-right plot box) -->
+  <rect x="1468" y="528" width="276" height="86" rx="12" fill="#0A132B" fill-opacity="0.92" stroke="#4D6A96" stroke-width="1.4"/>
+  <line x1="1488" y1="556" x2="1540" y2="556" stroke="#FAFCFF" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="1552" y="562" class="sans" font-size="17" font-weight="700" fill="#FAFCFF">Raju–Newman Ref.</text>
+  <circle cx="1514" cy="590" r="7" fill="#80EEFF"/>
+  <text x="1552" y="596" class="sans" font-size="17" font-weight="700" fill="#80EEFF">fieldcraft-WARP3D</text>
+
+  <!-- Inset Ring 2-5 Convergence Bars -->
+  <rect x="988" y="736" width="800" height="164" rx="14" fill="#0A132B" stroke="#4ADE80" stroke-opacity="0.7" stroke-width="1.6"/>
+  <text x="1018" y="772" class="sans" font-size="18" font-weight="800" fill="#4ADE80">RING 2–5 PATH-INDEPENDENCE CONVERGENCE</text>
+  <rect x="1040" y="800" width="110" height="62" rx="6" fill="#4ADE80" fill-opacity="0.78"/><text x="1095" y="884" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#FAFCFF">Ring 2</text><rect x="1215" y="802" width="110" height="60" rx="6" fill="#4ADE80" fill-opacity="0.78"/><text x="1270" y="884" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#FAFCFF">Ring 3</text><rect x="1390" y="800" width="110" height="62" rx="6" fill="#4ADE80" fill-opacity="0.78"/><text x="1445" y="884" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#FAFCFF">Ring 4</text><rect x="1565" y="802" width="110" height="60" rx="6" fill="#4ADE80" fill-opacity="0.78"/><text x="1620" y="884" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#FAFCFF">Ring 5</text>
+
+
+  <g id="timeline" transform="translate(92, 1022)">
+    <text x="0" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">00 Hook</text>
+    <rect x="0" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="250" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">01 LEFM</text>
+    <rect x="250" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="500" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">02 J Integral</text>
+    <rect x="500" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="750" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">03 3D Domain</text>
+    <rect x="750" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="1000" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">04 Finite Strain &amp; WRS</text>
+    <rect x="1000" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="1250" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">05 Interaction I</text>
+    <rect x="1250" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="1500" y="0" class="sans" font-size="16" font-weight="800" fill="#FAFCFF">06 Validation &amp; FAD</text>
+    <rect x="1500" y="10" width="236" height="5" rx="2.5" fill="#2A3E63"/><rect x="1500" y="10" width="82" height="5" rx="2.5" fill="#80EEFF"/>
+  </g>
+</svg>

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="bgCobalt" cx="12%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#11469A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgWine" cx="92%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#8A1C56" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1530" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#081024" stop-opacity="0.94"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif; }
+      .serif { font-family: "STIX Two Text", Georgia, "DejaVu Serif", serif; }
+      .mono { font-family: "DejaVu Sans Mono", Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#080F28"/>
+  <rect width="1920" height="1080" fill="url(#bgCobalt)"/>
+  <rect width="1920" height="1080" fill="url(#bgWine)"/>
+  <g id="engineering-grid"><line x1="0" y1="0" x2="0" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="64" y1="0" x2="64" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="128" y1="0" x2="128" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="192" y1="0" x2="192" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="256" y1="0" x2="256" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="320" y1="0" x2="320" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="384" y1="0" x2="384" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="448" y1="0" x2="448" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="512" y1="0" x2="512" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="576" y1="0" x2="576" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="704" y1="0" x2="704" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="768" y1="0" x2="768" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="832" y1="0" x2="832" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="896" y1="0" x2="896" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="960" y1="0" x2="960" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1024" y1="0" x2="1024" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1088" y1="0" x2="1088" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1152" y1="0" x2="1152" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1216" y1="0" x2="1216" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1280" y1="0" x2="1280" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1344" y1="0" x2="1344" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1408" y1="0" x2="1408" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1472" y1="0" x2="1472" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1536" y1="0" x2="1536" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1600" y1="0" x2="1600" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1664" y1="0" x2="1664" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1728" y1="0" x2="1728" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1792" y1="0" x2="1792" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1856" y1="0" x2="1856" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1920" y1="0" x2="1920" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="0" x2="1920" y2="0" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="64" x2="1920" y2="64" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="128" x2="1920" y2="128" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="192" x2="1920" y2="192" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="256" x2="1920" y2="256" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="320" x2="1920" y2="320" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="384" x2="1920" y2="384" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="448" x2="1920" y2="448" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="512" x2="1920" y2="512" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="576" x2="1920" y2="576" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="640" x2="1920" y2="640" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="704" x2="1920" y2="704" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="768" x2="1920" y2="768" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="832" x2="1920" y2="832" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="896" x2="1920" y2="896" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="960" x2="1920" y2="960" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="1024" x2="1920" y2="1024" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/></g>
+
+  <!-- Header -->
+  <text x="92" y="88" class="sans" font-size="22" font-weight="800" fill="#FFD458" letter-spacing="1.4">ACT 05 · 3D INTERACTION INTEGRAL EXTRACTION</text>
+  <text x="92" y="138" class="sans" font-size="42" font-weight="800" fill="#FAFCFF">Isolating 3 K Modes &amp; 2 T-Stresses via Orthogonal Auxiliary Fields</text>
+
+  <!-- Top Shared Integrand Strip -->
+  <rect x="92" y="168" width="1736" height="84" rx="14" fill="#0A132B" fill-opacity="0.92" stroke="#4D6A96" stroke-width="1.6"/>
+  <text x="124" y="218" class="sans" font-size="18" font-weight="800" fill="#B8C7E0">SHARED DOMAIN INTEGRAL:</text>
+  <text x="410" y="220" class="serif" font-size="30" font-style="italic" fill="#FAFCFF">I&#772;(s) = &#8747;<tspan font-size="18" dy="10">V</tspan><tspan dy="-10"> [ &#963;</tspan><tspan font-size="18" dy="-10">(1)</tspan><tspan dy="16" dx="-18" font-size="18">ij</tspan><tspan dy="-6" dx="4"> u</tspan><tspan font-size="18" dy="-10">(2)</tspan><tspan dy="16" dx="-18" font-size="18">j,1</tspan><tspan dy="-6" dx="4"> + &#963;</tspan><tspan font-size="18" dy="-10">(2)</tspan><tspan dy="16" dx="-18" font-size="18">ij</tspan><tspan dy="-6" dx="4"> u</tspan><tspan font-size="18" dy="-10">(1)</tspan><tspan dy="16" dx="-18" font-size="18">j,1</tspan><tspan dy="-6" dx="4"> &#8722; &#963;</tspan><tspan font-size="18" dy="-10">(1)</tspan><tspan dy="16" dx="-18" font-size="18">jk</tspan><tspan dy="-6" dx="4"> &#949;</tspan><tspan font-size="18" dy="-10">(2)</tspan><tspan dy="16" dx="-18" font-size="18">jk</tspan><tspan dy="-6" dx="4"> &#948;</tspan><tspan font-size="18" dy="6">1i</tspan><tspan dy="-6"> ] q</tspan><tspan font-size="18" dy="6">,i</tspan><tspan dy="-6"> dV   (WARP3D Eq. 4.5.5)</tspan></text>
+
+  <!-- ==================== 4 EXTRACTION CARDS ==================== -->
+  <!-- Card 1: K_I (Cyan) -->
+  <rect x="92" y="280" width="410" height="476" rx="18" fill="url(#cardBg)" stroke="#80EEFF" stroke-opacity="0.80" stroke-width="2.2"/>
+  <path d="M 94 298 Q 94 282 110 282 L 484 282 Q 500 282 500 298 L 500 374 L 94 374 Z" fill="#0B1E38"/>
+  <text x="118" y="320" class="sans" font-size="21" font-weight="800" fill="#80EEFF">1. MODE I · OPENING</text>
+  <text x="118" y="348" class="sans" font-size="17" fill="#B8C7E0">Williams Mode I auxiliary</text>
+
+  <rect x="118" y="396" width="358" height="50" rx="10" fill="#08162B" stroke="#80EEFF" stroke-opacity="0.6" stroke-width="1.4"/>
+  <text x="297" y="427" text-anchor="middle" class="mono" font-size="17" font-weight="700" fill="#80EEFF">K_I^(2)=1,  K_II=K_III=0</text>
+
+  <text x="292" y="556" text-anchor="end" class="serif" font-size="50" font-weight="700" font-style="italic" fill="#80EEFF">K<tspan font-size="28" dy="10">I</tspan><tspan dy="-10" fill="#FAFCFF"> =</tspan></text>
+  <text x="332" y="530" text-anchor="middle" class="serif" font-size="34" font-style="italic" fill="#FAFCFF">E*</text>
+  <line x1="306" y1="542" x2="358" y2="542" stroke="#FAFCFF" stroke-width="2.6"/>
+  <text x="332" y="578" text-anchor="middle" class="serif" font-size="34" fill="#FAFCFF">2</text>
+  <text x="372" y="556" text-anchor="start" class="serif" font-size="50" font-style="italic" fill="#FAFCFF">I<tspan font-size="28" dy="10">I</tspan></text>
+
+  <rect x="118" y="646" width="358" height="86" rx="12" fill="#0A132B"/>
+  <text x="297" y="680" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#FAFCFF">Cross-terms II &amp; III vanish</text>
+  <text x="297" y="708" text-anchor="middle" class="sans" font-size="16" fill="#B8C7E0">Includes exact crack-face pressure</text>
+
+  <!-- Card 2: K_II (Yellow) -->
+  <rect x="534" y="280" width="410" height="476" rx="18" fill="url(#cardBg)" stroke="#FFD458" stroke-opacity="0.80" stroke-width="2.2"/>
+  <path d="M 536 298 Q 536 282 552 282 L 926 282 Q 942 282 942 298 L 942 374 L 536 374 Z" fill="#211D12"/>
+  <text x="560" y="320" class="sans" font-size="21" font-weight="800" fill="#FFD458">2. MODE II · SHEAR</text>
+  <text x="560" y="348" class="sans" font-size="17" fill="#B8C7E0">Williams Mode II auxiliary</text>
+
+  <rect x="560" y="396" width="358" height="50" rx="10" fill="#1A160D" stroke="#FFD458" stroke-opacity="0.6" stroke-width="1.4"/>
+  <text x="739" y="427" text-anchor="middle" class="mono" font-size="17" font-weight="700" fill="#FFD458">K_II^(2)=1, K_I=K_III=0</text>
+
+  <text x="734" y="556" text-anchor="end" class="serif" font-size="50" font-weight="700" font-style="italic" fill="#FFD458">K<tspan font-size="28" dy="10">II</tspan><tspan dy="-10" fill="#FAFCFF"> =</tspan></text>
+  <text x="774" y="530" text-anchor="middle" class="serif" font-size="34" font-style="italic" fill="#FAFCFF">E*</text>
+  <line x1="748" y1="542" x2="800" y2="542" stroke="#FAFCFF" stroke-width="2.6"/>
+  <text x="774" y="578" text-anchor="middle" class="serif" font-size="34" fill="#FAFCFF">2</text>
+  <text x="814" y="556" text-anchor="start" class="serif" font-size="50" font-style="italic" fill="#FAFCFF">I<tspan font-size="28" dy="10">II</tspan></text>
+
+  <rect x="560" y="646" width="358" height="86" rx="12" fill="#0A132B"/>
+  <text x="739" y="680" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#FAFCFF">Isolates in-plane sliding</text>
+  <text x="739" y="708" text-anchor="middle" class="sans" font-size="16" fill="#B8C7E0">Plane-strain E* = E / (1 &#8722; &#957;&#178;)</text>
+
+  <!-- Card 3: K_III (Coral) -->
+  <rect x="976" y="280" width="410" height="476" rx="18" fill="url(#cardBg)" stroke="#FF917B" stroke-opacity="0.80" stroke-width="2.2"/>
+  <path d="M 978 298 Q 978 282 994 282 L 1368 282 Q 1384 282 1384 298 L 1384 374 L 978 374 Z" fill="#291420"/>
+  <text x="1002" y="320" class="sans" font-size="21" font-weight="800" fill="#FF917B">3. MODE III · TEARING</text>
+  <text x="1002" y="348" class="sans" font-size="17" fill="#B8C7E0">Williams Mode III auxiliary</text>
+
+  <rect x="1002" y="396" width="358" height="50" rx="10" fill="#200F18" stroke="#FF917B" stroke-opacity="0.6" stroke-width="1.4"/>
+  <text x="1181" y="427" text-anchor="middle" class="mono" font-size="17" font-weight="700" fill="#FF917B">K_III^(2)=1, K_I=K_II=0</text>
+
+  <text x="1181" y="556" text-anchor="middle" class="serif" font-size="50" font-weight="700" font-style="italic" fill="#FF917B">K<tspan font-size="28" dy="10">III</tspan><tspan dy="-10" fill="#FAFCFF"> = &#956; I</tspan><tspan font-size="28" dy="10" fill="#FAFCFF">III</tspan></text>
+
+  <rect x="1002" y="646" width="358" height="86" rx="12" fill="#0A132B"/>
+  <text x="1181" y="680" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#FAFCFF">Isolates anti-plane tearing</text>
+  <text x="1181" y="708" text-anchor="middle" class="sans" font-size="16" fill="#B8C7E0">Shear modulus &#956; = E / 2(1 + &#957;)</text>
+
+  <!-- Card 4: 2 T-Stresses (Emerald) -->
+  <rect x="1418" y="280" width="410" height="476" rx="18" fill="url(#cardBg)" stroke="#4ADE80" stroke-opacity="0.85" stroke-width="2.2"/>
+  <path d="M 1420 298 Q 1420 282 1436 282 L 1810 282 Q 1826 282 1826 298 L 1826 374 L 1420 374 Z" fill="#0D2620"/>
+  <text x="1444" y="320" class="sans" font-size="21" font-weight="800" fill="#4ADE80">4. 3D T-STRESSES (2T)</text>
+  <text x="1444" y="348" class="sans" font-size="17" fill="#B8C7E0">Non-singular constraint terms</text>
+
+  <rect x="1444" y="396" width="358" height="50" rx="10" fill="#091D19" stroke="#4ADE80" stroke-opacity="0.65" stroke-width="1.4"/>
+  <text x="1623" y="427" text-anchor="middle" class="mono" font-size="16.5" font-weight="700" fill="#4ADE80">Michell line load f along X_1</text>
+
+  <!-- T_11 Box -->
+  <rect x="1444" y="468" width="358" height="114" rx="12" fill="#0A132B" stroke="#4ADE80" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="1464" y="496" class="sans" font-size="15" font-weight="800" fill="#4ADE80">IN-PLANE CONSTRAINT (EQ. 4.5.35)</text>
+  <text x="1623" y="554" text-anchor="middle" class="serif" font-size="34" font-weight="700" font-style="italic" fill="#FAFCFF">T<tspan font-size="20" dy="7">11</tspan><tspan dy="-7"> = (E* / f ) &#183; I</tspan><tspan font-size="20" dy="7">T</tspan></text>
+
+  <!-- T_33 Box -->
+  <rect x="1444" y="604" width="358" height="128" rx="12" fill="#0A132B" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="1464" y="632" class="sans" font-size="15" font-weight="800" fill="#80EEFF">OUT-OF-PLANE (FRONT STRAIN &#949;_33)</text>
+  <text x="1623" y="684" text-anchor="middle" class="serif" font-size="35" font-weight="700" font-style="italic" fill="#FAFCFF">T<tspan font-size="20" dy="7">33</tspan><tspan dy="-7"> = E&#949;</tspan><tspan font-size="20" dy="7">33</tspan><tspan dy="-7"> + &#957;T</tspan><tspan font-size="20" dy="7">11</tspan></text>
+  <text x="1623" y="716" text-anchor="middle" class="sans" font-size="15" fill="#B8C7E0">Nakamura &amp; Parks (3D Mode I)</text>
+
+  <!-- ==================== BOTTOM ENERGY CROSS-CHECK BAR ==================== -->
+  <rect x="92" y="794" width="1736" height="150" rx="18" fill="#0C2420" fill-opacity="0.92" stroke="#4ADE80" stroke-width="2.2"/>
+  <text x="130" y="840" class="sans" font-size="20" font-weight="800" fill="#4ADE80" letter-spacing="0.8">FIELDCRAFT-WARP3D ENERGY CROSS-CHECK (3K RECOMBINATION vs. DOMAIN J)</text>
+  <text x="130" y="904" class="serif" font-size="36" font-style="italic" fill="#FAFCFF">| J<tspan font-size="22" dy="8">domain</tspan><tspan dy="-8"> &#8722; [ (K</tspan><tspan font-size="20" dy="-12">2</tspan><tspan dy="18" dx="-11" font-size="20">I</tspan><tspan dy="-6" dx="4"> + K</tspan><tspan font-size="20" dy="-12">2</tspan><tspan dy="18" dx="-11" font-size="20">II</tspan><tspan dy="-6" dx="4">) / E* + K</tspan><tspan font-size="20" dy="-12">2</tspan><tspan dy="18" dx="-11" font-size="20">III</tspan><tspan dy="-6" dx="4"> / 2&#956; ] |  /  J</tspan><tspan font-size="22" dy="8">domain</tspan><tspan dy="-8" fill="#4ADE80" font-weight="700">  &lt;  0.5%</tspan></text>
+
+  <rect x="1504" y="844" width="286" height="54" rx="27" fill="#081C18" stroke="#4ADE80" stroke-width="2"/>
+  <text x="1647" y="878" text-anchor="middle" class="sans" font-size="21" font-weight="800" fill="#4ADE80">&#10003; VERIFIED IN RUST</text>
+
+  <!-- Timeline -->
+  <g id="timeline" transform="translate(92, 1022)">
+    <text x="0" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">00 Hook</text>
+    <rect x="0" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="250" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">01 LEFM</text>
+    <rect x="250" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="500" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">02 J Integral</text>
+    <rect x="500" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="750" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">03 3D Domain</text>
+    <rect x="750" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="1000" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">04 Finite Strain &amp; WRS</text>
+    <rect x="1000" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="1250" y="0" class="sans" font-size="16" font-weight="800" fill="#FAFCFF">05 Interaction I</text>
+    <rect x="1250" y="10" width="236" height="5" rx="2.5" fill="#2A3E63"/>
+    <rect x="1250" y="10" width="212" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="1500" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">06 Validation &amp; FAD</text>
+    <rect x="1500" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+  </g>
+</svg>

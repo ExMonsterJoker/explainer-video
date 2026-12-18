@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="bgCobalt" cx="12%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#11469A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgWine" cx="92%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#8A1C56" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1530" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#081024" stop-opacity="0.92"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#80EEFF"/>
+    </marker>
+    <marker id="arrYellow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FFD458"/>
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FF917B"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#4ADE80"/>
+    </marker>
+    <marker id="arrWhite" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FAFCFF"/>
+    </marker>
+    <style>
+      .sans { font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif; }
+      .serif { font-family: "STIX Two Text", Georgia, "DejaVu Serif", serif; }
+      .mono { font-family: "DejaVu Sans Mono", Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#080F28"/>
+  <rect width="1920" height="1080" fill="url(#bgCobalt)"/>
+  <rect width="1920" height="1080" fill="url(#bgWine)"/>
+  <g id="engineering-grid">
+    <line x1="0" y1="0" x2="0" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="64" y1="0" x2="64" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="128" y1="0" x2="128" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="192" y1="0" x2="192" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="256" y1="0" x2="256" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="320" y1="0" x2="320" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="384" y1="0" x2="384" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="448" y1="0" x2="448" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="512" y1="0" x2="512" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="576" y1="0" x2="576" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="704" y1="0" x2="704" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="768" y1="0" x2="768" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="832" y1="0" x2="832" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="896" y1="0" x2="896" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="960" y1="0" x2="960" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1024" y1="0" x2="1024" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1088" y1="0" x2="1088" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1152" y1="0" x2="1152" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1216" y1="0" x2="1216" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1280" y1="0" x2="1280" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1344" y1="0" x2="1344" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1408" y1="0" x2="1408" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1472" y1="0" x2="1472" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1536" y1="0" x2="1536" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1600" y1="0" x2="1600" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1664" y1="0" x2="1664" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1728" y1="0" x2="1728" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1792" y1="0" x2="1792" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1856" y1="0" x2="1856" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1920" y1="0" x2="1920" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="0" x2="1920" y2="0" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="64" x2="1920" y2="64" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="128" x2="1920" y2="128" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="192" x2="1920" y2="192" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="256" x2="1920" y2="256" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="320" x2="1920" y2="320" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="384" x2="1920" y2="384" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="448" x2="1920" y2="448" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="512" x2="1920" y2="512" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="576" x2="1920" y2="576" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="640" x2="1920" y2="640" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="704" x2="1920" y2="704" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="768" x2="1920" y2="768" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="832" x2="1920" y2="832" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="896" x2="1920" y2="896" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="960" x2="1920" y2="960" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="1024" x2="1920" y2="1024" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+  </g>
+
+  <text x="92" y="88" class="sans" font-size="22" font-weight="800" fill="#FFD458" letter-spacing="1.4">ACT 04 · FINITE STRAIN &amp; RESIDUAL STRESS</text>
+  <text x="92" y="138" class="sans" font-size="42" font-weight="800" fill="#FAFCFF">Finite-Strain Reference Frame &amp; WARP3D's 8 Terms</text>
+  
+
+  
+  <!-- Left Card: Finite-Strain Reference -> Deformed Mapping -->
+  <rect x="92" y="176" width="816" height="760" rx="18" fill="url(#cardBg)" stroke="#80EEFF" stroke-opacity="0.65" stroke-width="2"/>
+  <text x="124" y="218" class="sans" font-size="22" font-weight="800" fill="#80EEFF">FINITE-STRAIN PULLBACK TO &#937;&#8320;</text>
+  <text x="124" y="246" class="sans" font-size="18" fill="#B8C7E0">Large crack-tip blunting mapped from reference frame &#937;_0 via F</text>
+
+  <!-- Undeformed Element Omega_0 -->
+  <rect x="156" y="352" width="200" height="200" fill="#80EEFF" fill-opacity="0.16" stroke="#80EEFF" stroke-width="3"/>
+  <line x1="156.0" y1="352" x2="156.0" y2="552" stroke="#80EEFF" stroke-opacity="0.45" stroke-width="1.5"/><line x1="156" y1="352.0" x2="356" y2="352.0" stroke="#80EEFF" stroke-opacity="0.45" stroke-width="1.5"/><line x1="206.0" y1="352" x2="206.0" y2="552" stroke="#80EEFF" stroke-opacity="0.45" stroke-width="1.5"/><line x1="156" y1="402.0" x2="356" y2="402.0" stroke="#80EEFF" stroke-opacity="0.45" stroke-width="1.5"/><line x1="256.0" y1="352" x2="256.0" y2="552" stroke="#80EEFF" stroke-opacity="0.45" stroke-width="1.5"/><line x1="156" y1="452.0" x2="356" y2="452.0" stroke="#80EEFF" stroke-opacity="0.45" stroke-width="1.5"/><line x1="306.0" y1="352" x2="306.0" y2="552" stroke="#80EEFF" stroke-opacity="0.45" stroke-width="1.5"/><line x1="156" y1="502.0" x2="356" y2="502.0" stroke="#80EEFF" stroke-opacity="0.45" stroke-width="1.5"/><line x1="356.0" y1="352" x2="356.0" y2="552" stroke="#80EEFF" stroke-opacity="0.45" stroke-width="1.5"/><line x1="156" y1="552.0" x2="356" y2="552.0" stroke="#80EEFF" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="256" y="334" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#80EEFF">Reference &#937;&#8320;</text>
+  <text x="256" y="584" text-anchor="middle" class="sans" font-size="17" fill="#B8C7E0">Undeformed mesh</text>
+
+  <!-- Curved Deformation Gradient Arrow F -->
+  <path d="M 380 416 Q 460 356 534 406" fill="none" stroke="#FFD458" stroke-width="4.5" marker-end="url(#arrYellow)"/>
+  <text x="458" y="362" text-anchor="middle" class="serif" font-size="36" font-weight="700" font-style="italic" fill="#FFD458">F</text>
+  <text x="458" y="458" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#FFD458">Deformation</text>
+  <text x="458" y="478" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#FFD458">Gradient</text>
+
+  <!-- Deformed Element Omega -->
+  <polygon points="548.0,348.0 562.9,351.3 577.8,354.2 592.6,356.5 607.5,358.1 622.4,358.9 637.2,358.7 652.1,357.6 667.0,355.5 681.9,352.4 696.8,348.2 711.6,343.1 726.5,337.1 741.4,330.3 756.2,322.7 771.1,314.6 786.0,306.0 797.1,319.9 807.9,333.8 817.9,347.6 827.0,361.5 834.9,375.4 841.2,389.2 846.0,403.1 849.0,417.0 850.2,430.9 849.7,444.8 847.6,458.6 844.0,472.5 839.2,486.4 833.4,500.2 826.8,514.1 820.0,528.0 805.1,536.6 790.2,544.7 775.4,552.3 760.5,559.1 745.6,565.1 730.8,570.2 715.9,574.4 701.0,577.5 686.1,579.6 671.2,580.7 656.4,580.9 641.5,580.1 626.6,578.5 611.8,576.2 596.9,573.3 582.0,570.0 588.8,556.1 595.4,542.2 601.2,528.4 606.0,514.5 609.6,500.6 611.7,486.8 612.2,472.9 611.0,459.0 608.0,445.1 603.2,431.2 596.9,417.4 589.0,403.5 579.9,389.6 569.9,375.8 559.1,361.9" fill="#FF917B" fill-opacity="0.24" stroke="#FF917B" stroke-width="3.2"/>
+  <polyline points="607.5,358.1 618.6,372.0 629.4,385.9 639.4,399.7 648.5,413.6 656.4,427.5 662.7,441.4 667.5,455.2 670.5,469.1 671.7,483.0 671.2,496.9 669.1,510.7 665.5,524.6 660.7,538.5 654.9,552.4 648.3,566.2 641.5,580.1" fill="none" stroke="#FF917B" stroke-opacity="0.55" stroke-width="1.5"/><polyline points="589.0,403.5 603.9,406.8 618.8,409.7 633.7,412.0 648.5,413.6 663.4,414.4 678.3,414.2 693.2,413.1 708.0,411.0 722.9,407.9 737.8,403.7 752.7,398.6 767.5,392.6 782.4,385.8 797.3,378.2 812.2,370.1 827.0,361.5" fill="none" stroke="#FF917B" stroke-opacity="0.55" stroke-width="1.5"/><polyline points="667.0,355.5 678.1,369.4 688.9,383.2 698.9,397.1 708.0,411.0 715.9,424.9 722.2,438.8 727.0,452.6 730.0,466.5 731.2,480.4 730.7,494.2 728.6,508.1 725.0,522.0 720.2,535.9 714.4,549.8 707.8,563.6 701.0,577.5" fill="none" stroke="#FF917B" stroke-opacity="0.55" stroke-width="1.5"/><polyline points="611.0,459.0 625.9,462.3 640.8,465.2 655.6,467.5 670.5,469.1 685.4,469.9 700.2,469.7 715.1,468.6 730.0,466.5 744.9,463.4 759.8,459.2 774.6,454.1 789.5,448.1 804.4,441.3 819.2,433.7 834.1,425.6 849.0,417.0" fill="none" stroke="#FF917B" stroke-opacity="0.55" stroke-width="1.5"/><polyline points="726.5,337.1 737.6,351.0 748.4,364.9 758.4,378.7 767.5,392.6 775.4,406.5 781.7,420.4 786.5,434.2 789.5,448.1 790.7,462.0 790.2,475.9 788.1,489.7 784.5,503.6 779.7,517.5 773.9,531.4 767.3,545.2 760.5,559.1" fill="none" stroke="#FF917B" stroke-opacity="0.55" stroke-width="1.5"/><polyline points="606.0,514.5 620.9,517.8 635.8,520.7 650.7,523.0 665.5,524.6 680.4,525.4 695.3,525.2 710.2,524.1 725.0,522.0 739.9,518.9 754.8,514.7 769.7,509.6 784.5,503.6 799.4,496.8 814.3,489.2 829.2,481.1 844.0,472.5" fill="none" stroke="#FF917B" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="700" y="302" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#FF917B">Deformed &#937;</text>
+  <text x="700" y="616" text-anchor="middle" class="sans" font-size="17" fill="#B8C7E0">Sheared &amp; blunted tip</text>
+
+  <!-- Pullback Equation Box -->
+  <rect x="128" y="688" width="744" height="206" rx="16" fill="#0A132B" stroke="#FFD458" stroke-opacity="0.7" stroke-width="1.8"/>
+  <text x="160" y="728" class="sans" font-size="18" font-weight="800" fill="#FFD458">FIRST PIOLA-KIRCHHOFF STRESS &amp; REFERENCE ENERGY</text>
+  <text x="500" y="794" text-anchor="middle" class="serif" font-size="38" font-style="italic" fill="#FAFCFF">P = (det F) &#183; &#963; &#183; F<tspan font-size="22" dy="-14">&#8722;T</tspan></text>
+  <text x="500" y="858" text-anchor="middle" class="sans" font-size="20" fill="#B8C7E0">Reference energy density <tspan class="serif" font-style="italic" fill="#80EEFF" font-size="24">W&#8320;</tspan> keeps domain integration exact on &#937;&#8320;</text>
+
+  <!-- Right Card: WARP3D 8-Term Modular Sum -->
+  <rect x="944" y="176" width="884" height="760" rx="18" fill="url(#cardBg)" stroke="#FF917B" stroke-opacity="0.65" stroke-width="2"/>
+  <text x="976" y="218" class="sans" font-size="22" font-weight="800" fill="#FAFCFF">WARP3D'S 8 MODULAR DOMAIN TERMS</text>
+  <text x="976" y="252" class="serif" font-size="26" font-style="italic" fill="#FFD458">J&#772; = &#8721; (k = 1..8) J&#772;<tspan font-size="17" dy="6">k</tspan></text>
+  <text x="1210" y="252" class="sans" font-size="18" fill="#B8C7E0">Each physics contribution sums cleanly</text>
+
+  
+  <rect x="976" y="326" width="816" height="96" rx="14" fill="#0B1E38" stroke="#80EEFF" stroke-width="1.6"/>
+  <rect x="996" y="348" width="118" height="52" rx="10" fill="#080F28" stroke="#80EEFF" stroke-width="1.5"/>
+  <text x="1055" y="382" text-anchor="middle" class="serif" font-size="24" font-weight="700" font-style="italic" fill="#80EEFF">J&#772;&#8321;, J&#772;&#8322;</text>
+  <text x="1136" y="370" class="sans" font-size="22" font-weight="800" fill="#FAFCFF">Mechanical Work</text>
+  <text x="1136" y="400" class="sans" font-size="18" fill="#B8C7E0">First Piola-Kirchhoff stress P &amp; reference energy W&#8320;</text>
+  <rect x="976" y="440" width="816" height="96" rx="14" fill="#0B1E38" stroke="#80EEFF" stroke-width="1.6"/>
+  <rect x="996" y="462" width="118" height="52" rx="10" fill="#080F28" stroke="#80EEFF" stroke-width="1.5"/>
+  <text x="1055" y="496" text-anchor="middle" class="serif" font-size="24" font-weight="700" font-style="italic" fill="#80EEFF">J&#772;&#8323;, J&#772;&#8324;</text>
+  <text x="1136" y="484" class="sans" font-size="22" font-weight="800" fill="#FAFCFF">Dynamic Inertia</text>
+  <text x="1136" y="514" class="sans" font-size="18" fill="#B8C7E0">Mass density &#961;&#8320;, acceleration &amp; kinetic energy density L</text>
+  <rect x="976" y="554" width="816" height="96" rx="14" fill="#1E1B12" stroke="#FFD458" stroke-width="1.6"/>
+  <rect x="996" y="576" width="118" height="52" rx="10" fill="#080F28" stroke="#FFD458" stroke-width="1.5"/>
+  <text x="1055" y="610" text-anchor="middle" class="serif" font-size="24" font-weight="700" font-style="italic" fill="#FFD458">J&#772;&#8325;</text>
+  <text x="1136" y="598" class="sans" font-size="22" font-weight="800" fill="#FAFCFF">Crack-Face Pressure</text>
+  <text x="1136" y="628" class="sans" font-size="18" fill="#B8C7E0">Surface traction work on pressurized crack faces</text>
+  <rect x="976" y="668" width="816" height="96" rx="14" fill="#1E1B12" stroke="#FFD458" stroke-width="1.6"/>
+  <rect x="996" y="690" width="118" height="52" rx="10" fill="#080F28" stroke="#FFD458" stroke-width="1.5"/>
+  <text x="1055" y="724" text-anchor="middle" class="serif" font-size="24" font-weight="700" font-style="italic" fill="#FFD458">J&#772;&#8326;</text>
+  <text x="1136" y="712" class="sans" font-size="22" font-weight="800" fill="#FAFCFF">Thermal / Eigenstrain</text>
+  <text x="1136" y="742" class="sans" font-size="18" fill="#B8C7E0">Temperature gradients &amp; thermal expansion strains</text>
+  <rect x="976" y="782" width="816" height="96" rx="14" fill="#291420" stroke="#FF917B" stroke-width="2.6"/>
+  <rect x="996" y="804" width="118" height="52" rx="10" fill="#080F28" stroke="#FF917B" stroke-width="1.5"/>
+  <text x="1055" y="838" text-anchor="middle" class="serif" font-size="24" font-weight="700" font-style="italic" fill="#FF917B">J&#772;&#8327;, J&#772;&#8328;</text>
+  <text x="1136" y="826" class="sans" font-size="22" font-weight="800" fill="#FAFCFF">Initial-State Residual Stress</text>
+  <text x="1136" y="856" class="sans" font-size="18" fill="#B8C7E0">Weld pre-plasticity subtraction &amp; initial-strain gradient</text>
+
+
+  <g id="timeline" transform="translate(92, 1022)">
+    <text x="0" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">00 Hook</text>
+    <rect x="0" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="250" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">01 LEFM</text>
+    <rect x="250" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="500" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">02 J Integral</text>
+    <rect x="500" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="750" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">03 3D Domain</text>
+    <rect x="750" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="1000" y="0" class="sans" font-size="16" font-weight="800" fill="#FAFCFF">04 Finite Strain &amp; WRS</text>
+    <rect x="1000" y="10" width="236" height="5" rx="2.5" fill="#2A3E63"/><rect x="1000" y="10" width="106" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="1250" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">05 Interaction I</text>
+    <rect x="1250" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1500" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">06 Validation &amp; FAD</text>
+    <rect x="1500" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+  </g>
+</svg>

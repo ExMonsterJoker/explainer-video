@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="bgCobalt" cx="12%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#11469A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgWine" cx="92%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#8A1C56" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1530" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#081024" stop-opacity="0.92"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#80EEFF"/>
+    </marker>
+    <marker id="arrYellow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FFD458"/>
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FF917B"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#4ADE80"/>
+    </marker>
+    <marker id="arrWhite" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FAFCFF"/>
+    </marker>
+    <style>
+      .sans { font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif; }
+      .serif { font-family: "STIX Two Text", Georgia, "DejaVu Serif", serif; }
+      .mono { font-family: "DejaVu Sans Mono", Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#080F28"/>
+  <rect width="1920" height="1080" fill="url(#bgCobalt)"/>
+  <rect width="1920" height="1080" fill="url(#bgWine)"/>
+  <g id="engineering-grid">
+    <line x1="0" y1="0" x2="0" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="64" y1="0" x2="64" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="128" y1="0" x2="128" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="192" y1="0" x2="192" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="256" y1="0" x2="256" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="320" y1="0" x2="320" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="384" y1="0" x2="384" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="448" y1="0" x2="448" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="512" y1="0" x2="512" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="576" y1="0" x2="576" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="704" y1="0" x2="704" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="768" y1="0" x2="768" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="832" y1="0" x2="832" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="896" y1="0" x2="896" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="960" y1="0" x2="960" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1024" y1="0" x2="1024" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1088" y1="0" x2="1088" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1152" y1="0" x2="1152" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1216" y1="0" x2="1216" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1280" y1="0" x2="1280" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1344" y1="0" x2="1344" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1408" y1="0" x2="1408" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1472" y1="0" x2="1472" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1536" y1="0" x2="1536" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1600" y1="0" x2="1600" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1664" y1="0" x2="1664" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1728" y1="0" x2="1728" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1792" y1="0" x2="1792" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1856" y1="0" x2="1856" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1920" y1="0" x2="1920" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="0" x2="1920" y2="0" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="64" x2="1920" y2="64" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="128" x2="1920" y2="128" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="192" x2="1920" y2="192" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="256" x2="1920" y2="256" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="320" x2="1920" y2="320" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="384" x2="1920" y2="384" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="448" x2="1920" y2="448" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="512" x2="1920" y2="512" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="576" x2="1920" y2="576" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="640" x2="1920" y2="640" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="704" x2="1920" y2="704" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="768" x2="1920" y2="768" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="832" x2="1920" y2="832" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="896" x2="1920" y2="896" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="960" x2="1920" y2="960" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="1024" x2="1920" y2="1024" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+  </g>
+
+  <text x="92" y="88" class="sans" font-size="22" font-weight="800" fill="#FFD458" letter-spacing="1.4">ACT 03 · 3D DOMAIN INTEGRAL</text>
+  <text x="92" y="138" class="sans" font-size="42" font-weight="800" fill="#FAFCFF">Divergence Theorem &amp; Energy-Momentum Tensor H_kj</text>
+  
+
+  
+  <!-- Left Card: 3D Moran & Shih Domain Volume V_0 & Tube S_t -->
+  <rect x="92" y="176" width="840" height="760" rx="18" fill="url(#cardBg)" stroke="#80EEFF" stroke-opacity="0.65" stroke-width="2"/>
+  <text x="124" y="218" class="sans" font-size="22" font-weight="800" fill="#80EEFF">3D CURVED CRACK FRONT &amp; DOMAIN V&#8320;</text>
+  <text x="124" y="246" class="sans" font-size="18" fill="#B8C7E0">Moran &amp; Shih (1987) Fig. 2c — vanishing tube S_t inside volume V_0</text>
+
+  <!-- Outer domain volume V_0 (back faces) -->
+  <polygon points="150.7,652.5 435.8,507.3 435.8,264.1 150.7,409.3" fill="#122647" fill-opacity="0.30" stroke="#4F79A8" stroke-width="1.3" stroke-dasharray="6 5"/>
+  <polygon points="435.8,507.3 812.1,699.0 812.1,455.8 435.8,264.1" fill="#122647" fill-opacity="0.28" stroke="#4F79A8" stroke-width="1.3"/>
+  <polygon points="150.7,652.5 435.8,507.3 812.1,699.0 527.0,844.3" fill="#0F1F3B" fill-opacity="0.35" stroke="#4F79A8" stroke-width="1.3"/>
+
+  <!-- Crack plane shaded -->
+  <polygon points="150.7,530.9 344.6,443.7 348.4,456.8 353.1,469.4 358.8,481.5 365.5,493.2 373.1,504.3 381.6,515.0 391.1,525.1 401.6,534.8 413.0,544.0 425.3,552.7 438.6,561.0 452.9,568.7 468.1,576.0 484.3,582.8 501.4,589.1 519.4,594.9 538.4,600.2 558.4,605.0 579.3,609.4 601.2,613.3 624.0,616.6 647.8,619.5 672.5,622.0 698.2,623.9 527.0,722.7" fill="#1E7B9E" fill-opacity="0.45" stroke="#80EEFF" stroke-width="1.8"/>
+
+  <!-- Vanishing cylindrical tube S_t -->
+  <polygon points="335.5,417.7 339.3,430.8 344.0,443.3 349.7,455.5 356.4,467.1 364.0,478.2 372.5,488.9 382.0,499.1 392.5,508.7 403.9,517.9 416.2,526.7 429.5,534.9 443.8,542.6 459.0,549.9 475.1,556.7 492.2,563.0 510.3,568.8 529.3,574.1 549.3,579.0 570.2,583.3 592.1,587.2 614.9,590.6 638.7,593.5 663.4,595.9 689.0,597.8 709.6,648.8 683.9,646.9 659.2,644.4 635.4,641.5 612.6,638.2 590.7,634.3 569.8,629.9 549.8,625.1 530.8,619.8 512.8,614.0 495.7,607.7 479.5,600.9 464.3,593.6 450.0,585.9 436.7,577.6 424.4,568.9 413.0,559.7 402.5,550.0 393.0,539.9 384.5,529.2 376.9,518.1 370.2,506.4 364.6,494.3 359.8,481.7 356.0,468.7" fill="#FFD458" fill-opacity="0.34" stroke="#FFD458" stroke-width="2.2"/>
+  <polygon points="725.5,609.9 723.9,600.3 719.1,593.5 711.9,590.3 702.9,591.2 693.4,596.1 684.5,604.3 677.2,614.8 672.4,626.5 670.8,637.8 672.4,647.5 677.2,654.3 684.5,657.5 693.4,656.6 702.9,651.7 711.9,643.5 719.1,632.9 723.9,621.3" fill="#FFD458" fill-opacity="0.48" stroke="#FFD458" stroke-width="2"/>
+  <!-- Curved crack front L_c -->
+  <polyline points="344.6,443.7 348.4,456.8 353.1,469.4 358.8,481.5 365.5,493.2 373.1,504.3 381.6,515.0 391.1,525.1 401.6,534.8 413.0,544.0 425.3,552.7 438.6,561.0 452.9,568.7 468.1,576.0 484.3,582.8 501.4,589.1 519.4,594.9 538.4,600.2 558.4,605.0 579.3,609.4 601.2,613.3 624.0,616.6 647.8,619.5 672.5,622.0 698.2,623.9" fill="none" stroke="#FF917B" stroke-width="4.5"/>
+
+  <!-- Outer volume V_0 front/top wireframe boundary -->
+  <polygon points="150.7,409.3 435.8,264.1 812.1,455.8 527.0,601.1" fill="#80EEFF" fill-opacity="0.06" stroke="#80EEFF" stroke-opacity="0.7" stroke-width="1.8"/>
+  <polygon points="527.0,844.3 812.1,699.0 812.1,455.8 527.0,601.1" fill="#80EEFF" fill-opacity="0.05" stroke="#80EEFF" stroke-opacity="0.7" stroke-width="1.8"/>
+  <line x1="150.7" y1="652.5" x2="150.7" y2="409.3" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- Orthonormal triad (X1, X2, X3) at s=0 -->
+  <circle cx="452.9" cy="568.7" r="6" fill="#FAFCFF"/>
+  <line x1="452.9" y1="568.7" x2="557.8" y2="515.3" stroke="#80EEFF" stroke-width="3.5" marker-end="url(#arrCyan)"/>
+  <line x1="452.9" y1="568.7" x2="452.9" y2="456.1" stroke="#4ADE80" stroke-width="3.5" marker-end="url(#arrEmerald)"/>
+  <line x1="452.9" y1="568.7" x2="557.8" y2="622.2" stroke="#FF917B" stroke-width="3.5" marker-end="url(#arrCoral)"/>
+  <text x="567.8" y="519.3" class="serif" font-size="23" font-weight="700" font-style="italic" fill="#80EEFF">X<tspan font-size="15" dy="5">1</tspan><tspan dy="-5" class="sans" font-size="14" font-style="normal"> (normal)</tspan></text>
+  <text x="442.9" y="444.1" class="serif" font-size="23" font-weight="700" font-style="italic" fill="#4ADE80">X<tspan font-size="15" dy="5">2</tspan><tspan dy="-5" class="sans" font-size="14" font-style="normal"> (up)</tspan></text>
+  <text x="567.8" y="632.2" class="serif" font-size="23" font-weight="700" font-style="italic" fill="#FF917B">X<tspan font-size="15" dy="5">3</tspan><tspan dy="-5" class="sans" font-size="14" font-style="normal"> (tangent)</tspan></text>
+
+  <!-- Outward normal m on tube S_t -->
+  <line x1="406.8" y1="493.6" x2="454.7" y2="425.7" stroke="#FFD458" stroke-width="3" marker-end="url(#arrYellow)"/>
+  <text x="462.7" y="421.7" class="serif" font-size="24" font-weight="700" font-style="italic" fill="#FFD458">m</text>
+
+  <!-- Clear labels -->
+  <text x="150" y="790" class="sans" font-size="19" font-weight="800" fill="#FF917B">Coral curve = Front L_c</text>
+  <text x="415" y="790" class="sans" font-size="19" font-weight="800" fill="#FFD458">Yellow tube = S_t (&#8594; 0)</text>
+  <text x="670" y="790" class="sans" font-size="19" font-weight="800" fill="#80EEFF">Outer box = V_0</text>
+
+  <!-- Right Card: Energy-Momentum Tensor & Divergence Theorem -->
+  <rect x="968" y="176" width="860" height="760" rx="18" fill="url(#cardBg)" stroke="#FFD458" stroke-opacity="0.65" stroke-width="2"/>
+  <text x="1004" y="218" class="sans" font-size="22" font-weight="800" fill="#FFD458">FROM SINGULAR SURFACE TO SMOOTH VOLUME</text>
+  <text x="1004" y="246" class="sans" font-size="18" fill="#B8C7E0">Applying the 3D divergence theorem eliminates noisy tip evaluation</text>
+
+  <!-- Step 1: H_kj -->
+  <rect x="1004" y="294" width="788" height="140" rx="14" fill="#0A132B" stroke="#80EEFF" stroke-width="1.8"/>
+  <text x="1034" y="330" class="sans" font-size="18" font-weight="800" fill="#80EEFF">1. QUASI-STATIC ENERGY-MOMENTUM TENSOR</text>
+  <text x="1398" y="394" text-anchor="middle" class="serif" font-size="40" font-style="italic" fill="#FAFCFF">H<tspan font-size="24" dy="8">kj</tspan><tspan dy="-8"> = W&#948;</tspan><tspan font-size="24" dy="8">kj</tspan><tspan dy="-8"> &#8722; &#963;</tspan><tspan font-size="24" dy="8">ij</tspan><tspan dy="-8"> u</tspan><tspan font-size="24" dy="8">i,k</tspan></text>
+
+  <!-- Step 2: Vanishing Tube Surface Integral -->
+  <rect x="1004" y="472" width="788" height="132" rx="14" fill="#211D12" stroke="#FFD458" stroke-width="1.8"/>
+  <text x="1034" y="508" class="sans" font-size="18" font-weight="800" fill="#FFD458">2. DELICATE TUBE INTEGRAL (SHRINKING S_t)</text>
+  <text x="1398" y="568" text-anchor="middle" class="serif" font-size="38" font-style="italic" fill="#FAFCFF">J&#772; = lim<tspan font-size="20" dy="10">&#915;&#8594;0</tspan><tspan dy="-10"> &#8750;</tspan><tspan font-size="22" dy="10">S_t</tspan><tspan dy="-10"> H</tspan><tspan font-size="22" dy="8">1j</tspan><tspan dy="-8"> m</tspan><tspan font-size="22" dy="8">j</tspan><tspan dy="-8"> q dS</tspan></text>
+
+  <!-- Divergence Theorem Arrow -->
+  <line x1="1398" y1="612" x2="1398" y2="682" stroke="#4ADE80" stroke-width="4.5" marker-end="url(#arrEmerald)"/>
+  <rect x="1420" y="628" width="248" height="36" rx="18" fill="#0D2922" stroke="#4ADE80" stroke-width="1.5"/>
+  <text x="1544" y="652" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#4ADE80">3D Divergence Theorem</text>
+
+  <!-- Step 3: Smooth Volume Integral -->
+  <rect x="1004" y="692" width="788" height="178" rx="14" fill="#0C2420" stroke="#4ADE80" stroke-width="2.2"/>
+  <text x="1034" y="730" class="sans" font-size="18" font-weight="800" fill="#4ADE80">3. ROBUST 3D DOMAIN VOLUME INTEGRAL</text>
+  <text x="1398" y="800" text-anchor="middle" class="serif" font-size="40" font-style="italic" fill="#FAFCFF">J&#772; = &#8722;&#8747;<tspan font-size="22" dy="12">V_0</tspan><tspan dy="-12"> ( H</tspan><tspan font-size="22" dy="8">1j</tspan><tspan dy="-8"> q</tspan><tspan font-size="22" dy="8">,j</tspan><tspan dy="-8"> + H</tspan><tspan font-size="22" dy="8">1j,j</tspan><tspan dy="-8"> q ) dV</tspan><tspan font-size="22" dy="8">0</tspan></text>
+  <text x="1398" y="846" text-anchor="middle" class="sans" font-size="18" fill="#B8C7E0">Evaluated smoothly at Gauss points over surrounding Hex20 elements</text>
+
+
+  <g id="timeline" transform="translate(92, 1022)">
+    <text x="0" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">00 Hook</text>
+    <rect x="0" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="250" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">01 LEFM</text>
+    <rect x="250" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="500" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">02 J Integral</text>
+    <rect x="500" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="750" y="0" class="sans" font-size="16" font-weight="800" fill="#FAFCFF">03 3D Domain</text>
+    <rect x="750" y="10" width="236" height="5" rx="2.5" fill="#2A3E63"/><rect x="750" y="10" width="129" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="1000" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">04 Finite Strain &amp; WRS</text>
+    <rect x="1000" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1250" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">05 Interaction I</text>
+    <rect x="1250" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1500" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">06 Validation &amp; FAD</text>
+    <rect x="1500" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+  </g>
+</svg>

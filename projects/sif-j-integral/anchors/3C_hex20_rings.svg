@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="bgCobalt" cx="12%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#11469A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgWine" cx="92%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#8A1C56" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1530" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#081024" stop-opacity="0.92"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#80EEFF"/>
+    </marker>
+    <marker id="arrYellow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FFD458"/>
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FF917B"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#4ADE80"/>
+    </marker>
+    <marker id="arrWhite" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FAFCFF"/>
+    </marker>
+    <style>
+      .sans { font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif; }
+      .serif { font-family: "STIX Two Text", Georgia, "DejaVu Serif", serif; }
+      .mono { font-family: "DejaVu Sans Mono", Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#080F28"/>
+  <rect width="1920" height="1080" fill="url(#bgCobalt)"/>
+  <rect width="1920" height="1080" fill="url(#bgWine)"/>
+  <g id="engineering-grid">
+    <line x1="0" y1="0" x2="0" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="64" y1="0" x2="64" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="128" y1="0" x2="128" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="192" y1="0" x2="192" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="256" y1="0" x2="256" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="320" y1="0" x2="320" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="384" y1="0" x2="384" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="448" y1="0" x2="448" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="512" y1="0" x2="512" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="576" y1="0" x2="576" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="704" y1="0" x2="704" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="768" y1="0" x2="768" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="832" y1="0" x2="832" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="896" y1="0" x2="896" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="960" y1="0" x2="960" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1024" y1="0" x2="1024" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1088" y1="0" x2="1088" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1152" y1="0" x2="1152" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1216" y1="0" x2="1216" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1280" y1="0" x2="1280" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1344" y1="0" x2="1344" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1408" y1="0" x2="1408" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1472" y1="0" x2="1472" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1536" y1="0" x2="1536" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1600" y1="0" x2="1600" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1664" y1="0" x2="1664" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1728" y1="0" x2="1728" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1792" y1="0" x2="1792" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1856" y1="0" x2="1856" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1920" y1="0" x2="1920" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="0" x2="1920" y2="0" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="64" x2="1920" y2="64" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="128" x2="1920" y2="128" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="192" x2="1920" y2="192" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="256" x2="1920" y2="256" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="320" x2="1920" y2="320" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="384" x2="1920" y2="384" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="448" x2="1920" y2="448" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="512" x2="1920" y2="512" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="576" x2="1920" y2="576" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="640" x2="1920" y2="640" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="704" x2="1920" y2="704" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="768" x2="1920" y2="768" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="832" x2="1920" y2="832" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="896" x2="1920" y2="896" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="960" x2="1920" y2="960" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="1024" x2="1920" y2="1024" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+  </g>
+
+  <text x="92" y="88" class="sans" font-size="22" font-weight="800" fill="#FFD458" letter-spacing="1.4">ACT 03 · MESH RINGS &amp; WEIGHTING</text>
+  <text x="92" y="138" class="sans" font-size="42" font-weight="800" fill="#FAFCFF">Automatic Hex20 Rings &amp; Smooth Plateau q-Function</text>
+  
+
+  
+  <!-- Left Card: Concentric Hex20 Spider-Web Rings -->
+  <rect x="92" y="176" width="800" height="760" rx="18" fill="url(#cardBg)" stroke="#80EEFF" stroke-opacity="0.65" stroke-width="2"/>
+  <text x="124" y="218" class="sans" font-size="22" font-weight="800" fill="#80EEFF">CONCENTRIC HEX20 RINGS (RING 1 &#8594; 4)</text>
+  <text x="124" y="246" class="sans" font-size="18" fill="#B8C7E0">Built automatically from mesh connectivity around collapsed wedges</text>
+
+  <polygon points="194.8,519.9 249.0,388.0 359.8,298.3 500.1,272.7 635.4,317.6 732.7,421.8 768.0,560.0 732.7,698.2 635.4,802.4 500.1,847.3 359.8,821.7 249.0,732.0 194.8,600.1 266.1,590.1 306.7,689.0 389.9,756.3 495.1,775.5 596.6,741.8 669.5,663.6 696.0,560.0 669.5,456.4 596.6,378.2 495.1,344.5 389.9,363.7 306.7,431.0 266.1,529.9" fill="#4D6A96" fill-opacity="0.12" stroke="#6F84A8" stroke-width="2"/><polygon points="266.1,529.9 306.7,431.0 389.9,363.7 495.1,344.5 596.6,378.2 669.5,456.4 696.0,560.0 669.5,663.6 596.6,741.8 495.1,775.5 389.9,756.3 306.7,689.0 266.1,590.1 337.4,580.0 364.5,646.0 419.9,690.9 490.0,703.6 557.7,681.2 606.3,629.1 624.0,560.0 606.3,490.9 557.7,438.8 490.0,416.4 419.9,429.1 364.5,474.0 337.4,540.0" fill="#80EEFF" fill-opacity="0.16" stroke="#80EEFF" stroke-width="2"/><polygon points="337.4,540.0 364.5,474.0 419.9,429.1 490.0,416.4 557.7,438.8 606.3,490.9 624.0,560.0 606.3,629.1 557.7,681.2 490.0,703.6 419.9,690.9 364.5,646.0 337.4,580.0 408.7,570.0 422.2,603.0 450.0,625.4 485.0,631.8 518.9,620.6 543.2,594.5 552.0,560.0 543.2,525.5 518.9,499.4 485.0,488.2 450.0,494.6 422.2,517.0 408.7,550.0" fill="#FFD458" fill-opacity="0.24" stroke="#FFD458" stroke-width="2"/><polygon points="480.0,560.0 408.7,550.0 422.2,517.0 450.0,494.6 485.0,488.2 518.9,499.4 543.2,525.5 552.0,560.0 543.2,594.5 518.9,620.6 485.0,631.8 450.0,625.4 422.2,603.0 408.7,570.0" fill="#FFD458" fill-opacity="0.34" stroke="#FFD458" stroke-width="2.2"/><line x1="480" y1="560" x2="194.8" y2="519.9" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/><line x1="480" y1="560" x2="249.0" y2="388.0" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/><line x1="480" y1="560" x2="359.8" y2="298.3" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/><line x1="480" y1="560" x2="500.1" y2="272.7" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/><line x1="480" y1="560" x2="635.4" y2="317.6" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/><line x1="480" y1="560" x2="732.7" y2="421.8" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/><line x1="480" y1="560" x2="768.0" y2="560.0" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/><line x1="480" y1="560" x2="732.7" y2="698.2" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/><line x1="480" y1="560" x2="635.4" y2="802.4" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/><line x1="480" y1="560" x2="500.1" y2="847.3" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/><line x1="480" y1="560" x2="359.8" y2="821.7" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/><line x1="480" y1="560" x2="249.0" y2="732.0" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/><line x1="480" y1="560" x2="194.8" y2="600.1" stroke="#80EEFF" stroke-opacity="0.55" stroke-width="1.5"/><polygon points="170,542 480,560 170,578" fill="#080F28" stroke="#FAFCFF" stroke-width="3"/><circle cx="480" cy="560" r="7" fill="#FF917B" stroke="#FAFCFF" stroke-width="2"/>
+
+  <!-- Ring Labels -->
+  <text x="518" y="550" class="sans" font-size="16" font-weight="800" fill="#FFD458">R1</text>
+  <text x="584" y="550" class="sans" font-size="16" font-weight="800" fill="#FFD458">R2</text>
+  <text x="654" y="550" class="sans" font-size="16" font-weight="800" fill="#80EEFF">R3</text>
+  <text x="724" y="550" class="sans" font-size="16" font-weight="800" fill="#B8C7E0">R4</text>
+  <text x="128" y="896" class="sans" font-size="18" font-weight="700" fill="#FFD458">R1–R2: Plateau (q = 1)</text>
+  <text x="380" y="896" class="sans" font-size="18" font-weight="700" fill="#80EEFF">R3: Ramp (&#8711;q &#8800; 0)</text>
+  <text x="612" y="896" class="sans" font-size="18" font-weight="700" fill="#B8C7E0">R4: Outer (q = 0)</text>
+
+  <!-- Right Card: Plateau q-Function & Normalization -->
+  <rect x="928" y="176" width="900" height="760" rx="18" fill="url(#cardBg)" stroke="#FFD458" stroke-opacity="0.65" stroke-width="2"/>
+  <text x="960" y="218" class="sans" font-size="22" font-weight="800" fill="#FFD458">PLATEAU WEIGHT FUNCTION q(X)</text>
+  <text x="960" y="246" class="sans" font-size="18" fill="#B8C7E0">Flat q = 1 on inner rings; smooth drop to q = 0 on outer boundary</text>
+
+  <!-- Ring vertical band dividers aligned to q plot -->
+  <rect x="1040" y="345" width="170.0" height="275" fill="#FFD458" fill-opacity="0.06"/>
+  <rect x="1210.0" y="345" width="170.0" height="275" fill="#FFD458" fill-opacity="0.04"/>
+  <rect x="1380.0" y="345" width="170.0" height="275" fill="#80EEFF" fill-opacity="0.07"/>
+  <line x1="1210.0" y1="345" x2="1210.0" y2="620" stroke="#4D6A96" stroke-dasharray="5 5"/><line x1="1380.0" y1="345" x2="1380.0" y2="620" stroke="#4D6A96" stroke-dasharray="5 5"/><line x1="1550.0" y1="345" x2="1550.0" y2="620" stroke="#4D6A96" stroke-dasharray="5 5"/><line x1="1720.0" y1="345" x2="1720.0" y2="620" stroke="#4D6A96" stroke-dasharray="5 5"/>
+
+  <!-- Axes -->
+  <line x1="1040" y1="620" x2="1744" y2="620" stroke="#B8C7E0" stroke-width="2.2" marker-end="url(#arrWhite)"/>
+  <line x1="1040" y1="620" x2="1040" y2="325" stroke="#B8C7E0" stroke-width="2.2" marker-end="url(#arrWhite)"/>
+
+  <!-- Plateau q curve -->
+  <polygon points="1040.0,620.0 1040.0,360.0 1380.0,360.0 1550.0,620.0 1720.0,620.0" fill="#FFD458" fill-opacity="0.18"/>
+  <polyline points="1040.0,360.0 1380.0,360.0 1550.0,620.0 1720.0,620.0" fill="none" stroke="#FFD458" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="1040" cy="360" r="7" fill="#FF917B" stroke="#FAFCFF" stroke-width="2"/>
+
+  <!-- Axis ticks & ring labels -->
+  <text x="996" y="367" class="sans" font-size="20" font-weight="800" fill="#FFD458">1.0</text>
+  <text x="996" y="627" class="sans" font-size="20" font-weight="700" fill="#B8C7E0">0.0</text>
+  <text x="992" y="318" class="serif" font-size="26" font-style="italic" fill="#FFD458">q(X)</text>
+  <text x="1125" y="654" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#FFD458">Ring 1</text>
+  <text x="1295" y="654" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#FFD458">Ring 2</text>
+  <text x="1465" y="654" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#80EEFF">Ring 3</text>
+  <text x="1635" y="654" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#B8C7E0">Ring 4</text>
+  <text x="1210" y="336" text-anchor="middle" class="sans" font-size="18" font-weight="800" fill="#FFD458">Plateau (&#8711;q = 0)</text>
+  <text x="1489" y="495" class="sans" font-size="18" font-weight="800" fill="#80EEFF">Active &#8711;q Ramp</text>
+
+  <!-- Normalization Pill -->
+  <rect x="968" y="724" width="820" height="164" rx="16" fill="#0A132B" stroke="#4ADE80" stroke-width="2"/>
+  <text x="1002" y="766" class="sans" font-size="19" font-weight="800" fill="#4ADE80">VIRTUAL CRACK-FRONT AREA NORMALIZATION</text>
+  <text x="1378" y="838" text-anchor="middle" class="serif" font-size="38" font-style="italic" fill="#FAFCFF">J<tspan font-size="22" dy="8">mean</tspan><tspan dy="-8">(L</tspan><tspan font-size="22" dy="8">c</tspan><tspan dy="-8">) = J&#772; / A</tspan><tspan font-size="22" dy="8">q</tspan><tspan dy="-8"> ,   A</tspan><tspan font-size="22" dy="8">q</tspan><tspan dy="-8"> = &#8747;</tspan><tspan font-size="20" dy="10">L_c</tspan><tspan dy="-10"> q(s) ds</tspan></text>
+
+
+  <g id="timeline" transform="translate(92, 1022)">
+    <text x="0" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">00 Hook</text>
+    <rect x="0" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="250" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">01 LEFM</text>
+    <rect x="250" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="500" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">02 J Integral</text>
+    <rect x="500" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="750" y="0" class="sans" font-size="16" font-weight="800" fill="#FAFCFF">03 3D Domain</text>
+    <rect x="750" y="10" width="236" height="5" rx="2.5" fill="#2A3E63"/><rect x="750" y="10" width="212" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="1000" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">04 Finite Strain &amp; WRS</text>
+    <rect x="1000" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1250" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">05 Interaction I</text>
+    <rect x="1250" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1500" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">06 Validation &amp; FAD</text>
+    <rect x="1500" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+  </g>
+</svg>

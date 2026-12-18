@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="bgCobalt" cx="12%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#11469A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgWine" cx="92%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#8A1C56" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1530" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#081024" stop-opacity="0.92"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#80EEFF"/>
+    </marker>
+    <marker id="arrYellow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FFD458"/>
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FF917B"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#4ADE80"/>
+    </marker>
+    <marker id="arrWhite" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FAFCFF"/>
+    </marker>
+    <style>
+      .sans { font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif; }
+      .serif { font-family: "STIX Two Text", Georgia, "DejaVu Serif", serif; }
+      .mono { font-family: "DejaVu Sans Mono", Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#080F28"/>
+  <rect width="1920" height="1080" fill="url(#bgCobalt)"/>
+  <rect width="1920" height="1080" fill="url(#bgWine)"/>
+  <g id="engineering-grid">
+    <line x1="0" y1="0" x2="0" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="64" y1="0" x2="64" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="128" y1="0" x2="128" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="192" y1="0" x2="192" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="256" y1="0" x2="256" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="320" y1="0" x2="320" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="384" y1="0" x2="384" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="448" y1="0" x2="448" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="512" y1="0" x2="512" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="576" y1="0" x2="576" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="704" y1="0" x2="704" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="768" y1="0" x2="768" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="832" y1="0" x2="832" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="896" y1="0" x2="896" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="960" y1="0" x2="960" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1024" y1="0" x2="1024" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1088" y1="0" x2="1088" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1152" y1="0" x2="1152" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1216" y1="0" x2="1216" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1280" y1="0" x2="1280" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1344" y1="0" x2="1344" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1408" y1="0" x2="1408" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1472" y1="0" x2="1472" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1536" y1="0" x2="1536" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1600" y1="0" x2="1600" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1664" y1="0" x2="1664" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1728" y1="0" x2="1728" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1792" y1="0" x2="1792" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1856" y1="0" x2="1856" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1920" y1="0" x2="1920" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="0" x2="1920" y2="0" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="64" x2="1920" y2="64" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="128" x2="1920" y2="128" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="192" x2="1920" y2="192" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="256" x2="1920" y2="256" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="320" x2="1920" y2="320" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="384" x2="1920" y2="384" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="448" x2="1920" y2="448" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="512" x2="1920" y2="512" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="576" x2="1920" y2="576" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="640" x2="1920" y2="640" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="704" x2="1920" y2="704" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="768" x2="1920" y2="768" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="832" x2="1920" y2="832" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="896" x2="1920" y2="896" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="960" x2="1920" y2="960" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="1024" x2="1920" y2="1024" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+  </g>
+
+  <text x="92" y="88" class="sans" font-size="22" font-weight="800" fill="#FFD458" letter-spacing="1.4">ACT 02 · ELASTIC-PLASTIC FRACTURE MECHANICS</text>
+  <text x="92" y="138" class="sans" font-size="42" font-weight="800" fill="#FAFCFF">Deformation Plasticity, HRR Field &amp; J-Dominance</text>
+  
+
+  
+  <!-- Left Column: LEFM -> EPFM Comparison Cards -->
+  <rect x="92" y="176" width="760" height="330" rx="18" fill="url(#cardBg)" stroke="#80EEFF" stroke-opacity="0.7" stroke-width="2"/>
+  <text x="128" y="224" class="sans" font-size="22" font-weight="800" fill="#80EEFF">LEFM · LINEAR ELASTIC</text>
+  <text x="128" y="294" class="serif" font-size="40" font-style="italic" fill="#FAFCFF">&#963;<tspan font-size="24" dy="8">ij</tspan><tspan dy="-8"> ~ K &#183; r</tspan><tspan font-size="24" dy="-16">&#8722;1/2</tspan></text>
+  <text x="128" y="366" class="sans" font-size="21" fill="#FAFCFF">Stress intensity factor K sets the amplitude of</text>
+  <text x="128" y="398" class="sans" font-size="21" fill="#FAFCFF">the entire elastic 1/&#8730;r crack-tip field.</text>
+  <text x="128" y="456" class="sans" font-size="18" font-weight="700" fill="#B8C7E0">Requires: Small-Scale Yielding (SSY)</text>
+
+  <!-- Down arrow connector -->
+  <line x1="472" y1="516" x2="472" y2="574" stroke="#4ADE80" stroke-width="4" marker-end="url(#arrEmerald)"/>
+  <text x="492" y="554" class="sans" font-size="19" font-weight="800" fill="#4ADE80">Generalizes to Elastic-Plastic Metals</text>
+
+  <rect x="92" y="586" width="760" height="350" rx="18" fill="url(#cardBg)" stroke="#4ADE80" stroke-opacity="0.75" stroke-width="2.2"/>
+  <text x="128" y="634" class="sans" font-size="22" font-weight="800" fill="#4ADE80">EPFM · HRR SINGULARITY FIELD</text>
+  <text x="128" y="706" class="serif" font-size="40" font-style="italic" fill="#FAFCFF">&#963;<tspan font-size="24" dy="8">ij</tspan><tspan dy="-8"> ~ ( J / r )</tspan><tspan font-size="24" dy="-16">1 / (n+1)</tspan></text>
+  <text x="128" y="778" class="sans" font-size="21" fill="#FAFCFF">J plays the exact role of K—setting the amplitude</text>
+  <text x="128" y="810" class="sans" font-size="21" fill="#FAFCFF">of the elastic-plastic HRR stress &amp; strain field.</text>
+  <text x="128" y="870" class="sans" font-size="18" font-weight="700" fill="#FFD458">Valid while: Stationary crack + J-Dominance holds</text>
+
+  <!-- Right Column: Nested Crack-Tip Zones (J-Dominant Annulus) -->
+  <rect x="892" y="176" width="936" height="760" rx="18" fill="url(#cardBg)" stroke="#4ADE80" stroke-opacity="0.65" stroke-width="2"/>
+  <text x="928" y="218" class="sans" font-size="22" font-weight="800" fill="#FAFCFF">NESTED CRACK-TIP ZONES &amp; J-DOMINANCE</text>
+  <text x="928" y="246" class="sans" font-size="18" fill="#B8C7E0">Valid Emerald annulus shrinks as outer plasticity / constraint loss grows</text>
+
+  <!-- Outer encroaching Coral zone -->
+  <circle cx="1365" cy="565" r="272" fill="#FF917B" fill-opacity="0.14" stroke="#FF917B" stroke-width="3" stroke-dasharray="10 7"/>
+  <!-- Valid J-Dominant Annulus (Emerald ring) -->
+  <circle cx="1365" cy="565" r="168" fill="#4ADE80" fill-opacity="0.22" stroke="#4ADE80" stroke-width="4"/>
+  <!-- Inner fracture process / blunting zone -->
+  <circle cx="1365" cy="565" r="56" fill="#0B1530" stroke="#FFD458" stroke-width="2.5"/>
+  <circle cx="1365" cy="565" r="16" fill="#FF917B" fill-opacity="0.65"/>
+
+  <!-- Crack entering from left -->
+  <polygon points="948,547 1353,565 948,583" fill="#080F28" stroke="#FAFCFF" stroke-width="3.2" stroke-linejoin="round"/>
+  <line x1="1188.2" y1="388.2" x2="1239.1" y2="439.1" stroke="#FF917B" stroke-width="3.5" marker-end="url(#arrCoral)"/><line x1="1541.8" y1="388.2" x2="1490.9" y2="439.1" stroke="#FF917B" stroke-width="3.5" marker-end="url(#arrCoral)"/><line x1="1541.8" y1="741.8" x2="1490.9" y2="690.9" stroke="#FF917B" stroke-width="3.5" marker-end="url(#arrCoral)"/><line x1="1188.2" y1="741.8" x2="1239.1" y2="690.9" stroke="#FF917B" stroke-width="3.5" marker-end="url(#arrCoral)"/>
+
+  <!-- Clean zone callout labels -->
+  <text x="1365" y="369" text-anchor="middle" class="sans" font-size="19" font-weight="800" fill="#FF917B">Outer Plasticity / Constraint Loss (Encroaching)</text>
+  <text x="1365" y="463" text-anchor="middle" class="sans" font-size="20" font-weight="800" fill="#4ADE80">J-DOMINANT ANNULUS</text>
+  <text x="1365" y="487" text-anchor="middle" class="sans" font-size="16" fill="#FAFCFF">HRR field valid here</text>
+
+  <line x1="1403" y1="601" x2="1515" y2="713" stroke="#FFD458" stroke-width="2"/>
+  <rect x="1513" y="697" width="265" height="58" rx="10" fill="#1E1B12" stroke="#FFD458" stroke-width="1.6"/>
+  <text x="1527" y="722" class="sans" font-size="16" font-weight="800" fill="#FFD458">Fracture Process Zone</text>
+  <text x="1527" y="743" class="sans" font-size="15" fill="#B8C7E0">Large blunting / void growth</text>
+
+
+  <g id="timeline" transform="translate(92, 1022)">
+    <text x="0" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">00 Hook</text>
+    <rect x="0" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="250" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">01 LEFM</text>
+    <rect x="250" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="500" y="0" class="sans" font-size="16" font-weight="800" fill="#FAFCFF">02 J Integral</text>
+    <rect x="500" y="10" width="236" height="5" rx="2.5" fill="#2A3E63"/><rect x="500" y="10" width="153" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="750" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">03 3D Domain</text>
+    <rect x="750" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1000" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">04 Finite Strain &amp; WRS</text>
+    <rect x="1000" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1250" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">05 Interaction I</text>
+    <rect x="1250" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1500" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">06 Validation &amp; FAD</text>
+    <rect x="1500" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+  </g>
+</svg>

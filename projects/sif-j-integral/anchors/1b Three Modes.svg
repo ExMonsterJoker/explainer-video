@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="bgCobalt" cx="12%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#11469A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgWine" cx="92%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#8A1C56" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1530" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#081024" stop-opacity="0.88"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif; }
+      .serif { font-family: "STIX Two Text", Georgia, "DejaVu Serif", serif; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="#080F28"/>
+  <rect width="1920" height="1080" fill="url(#bgCobalt)"/>
+  <rect width="1920" height="1080" fill="url(#bgWine)"/>
+  <g id="engineering-grid">
+    <line x1="0" y1="0" x2="0" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="64" y1="0" x2="64" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="128" y1="0" x2="128" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="192" y1="0" x2="192" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="256" y1="0" x2="256" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="320" y1="0" x2="320" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="384" y1="0" x2="384" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="448" y1="0" x2="448" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="512" y1="0" x2="512" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="576" y1="0" x2="576" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="704" y1="0" x2="704" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="768" y1="0" x2="768" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="832" y1="0" x2="832" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="896" y1="0" x2="896" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="960" y1="0" x2="960" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1024" y1="0" x2="1024" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1088" y1="0" x2="1088" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1152" y1="0" x2="1152" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1216" y1="0" x2="1216" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1280" y1="0" x2="1280" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1344" y1="0" x2="1344" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1408" y1="0" x2="1408" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1472" y1="0" x2="1472" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1536" y1="0" x2="1536" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1600" y1="0" x2="1600" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1664" y1="0" x2="1664" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1728" y1="0" x2="1728" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1792" y1="0" x2="1792" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1856" y1="0" x2="1856" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1920" y1="0" x2="1920" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="0" x2="1920" y2="0" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="64" x2="1920" y2="64" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="128" x2="1920" y2="128" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="192" x2="1920" y2="192" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="256" x2="1920" y2="256" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="320" x2="1920" y2="320" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="384" x2="1920" y2="384" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="448" x2="1920" y2="448" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="512" x2="1920" y2="512" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="576" x2="1920" y2="576" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="640" x2="1920" y2="640" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="704" x2="1920" y2="704" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="768" x2="1920" y2="768" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="832" x2="1920" y2="832" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="896" x2="1920" y2="896" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="960" x2="1920" y2="960" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="1024" x2="1920" y2="1024" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+  </g>
+
+  <!-- Top Header -->
+  <text x="92" y="92" class="sans" font-size="22" font-weight="800" fill="#FFD458" letter-spacing="1.4">ACT 01 · THREE FRACTURE MODES</text>
+  <text x="92" y="142" class="sans" font-size="44" font-weight="800" fill="#FAFCFF">How a 3D Crack Deforms: Mode I, II &amp; III</text>
+
+  <!-- Top-Right First-Use Legend Chip -->
+  <rect x="1540" y="72" width="288" height="44" rx="22" fill="#0B1633" fill-opacity="0.88" stroke="#4F6B99" stroke-width="1.5"/>
+  <circle cx="1568" cy="94" r="5.5" fill="#80EEFF"/>
+  <text x="1584" y="101" class="sans" font-size="19" font-weight="700" fill="#FAFCFF">Cyan = Elastic / Mode I</text>
+
+  <!-- ==================== CARD 1: MODE I ==================== -->
+  <g id="card-mode-1">
+    <rect x="92" y="178" width="560" height="606" rx="18" fill="url(#cardBg)" stroke="#80EEFF" stroke-opacity="0.72" stroke-width="2"/>
+    <path d="M 94 196 Q 94 180 110 180 L 634 180 Q 650 180 650 196 L 650 286 L 94 286 Z" fill="#0A132B" fill-opacity="0.92"/>
+    <text x="116" y="218" class="sans" font-size="22" font-weight="800" fill="#80EEFF" letter-spacing="0.6">MODE I · OPENING</text>
+    <text x="116" y="250" class="sans" font-size="20" font-weight="400" fill="#B8C7E0">Symmetric tensile pull</text>
+    <text x="614" y="238" text-anchor="end" class="serif" font-size="38" font-weight="700" font-style="italic" fill="#80EEFF">K<tspan font-size="24" dy="8">I</tspan></text>
+
+    <!-- 3D Solid Mesh: Mode I -->
+    <g id="mesh-mode-1">
+    <polygon points="464.6,418.3 570.7,472.3 570.7,373.1 464.6,319.1" fill="#0C182E" fill-opacity="0.96" stroke="#63B8D4" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="354.1,474.6 464.6,418.3 464.6,319.1 354.1,375.4" fill="#0E1D36" fill-opacity="0.96" stroke="#63B8D4" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="354.1,474.6 464.6,418.3 570.7,472.3 460.2,528.6" fill="#0B1528" fill-opacity="0.96" stroke="#63B8D4" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="354.1,474.6 460.2,528.6 460.2,479.0 354.1,425.0" fill="#0C182E" fill-opacity="0.96" stroke="#80EEFF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="205.0,584.1 354.1,474.6 354.1,425.0 205.0,534.5" fill="#0E1D36" fill-opacity="0.96" stroke="#80EEFF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="354.1,375.4 464.6,319.1 570.7,373.1 460.2,429.4" fill="#1B3358" fill-opacity="0.96" stroke="#63B8D4" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="460.2,528.6 570.7,472.3 570.7,373.1 460.2,429.4" fill="#122442" fill-opacity="0.96" stroke="#63B8D4" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="354.1,474.6 460.2,528.6 460.2,429.4 354.1,375.4" fill="#162B4D" fill-opacity="0.96" stroke="#63B8D4" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="205.0,584.1 354.1,474.6 460.2,528.6 311.0,638.1" fill="#0B1528" fill-opacity="0.96" stroke="#80EEFF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="354.1,425.0 460.2,479.0 460.2,429.4 354.1,375.4" fill="#0C182E" fill-opacity="0.96" stroke="#80EEFF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="205.0,534.5 354.1,425.0 460.2,479.0 311.0,588.5" fill="#1B85A6" fill-opacity="0.96" stroke="#80EEFF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="205.0,467.5 354.1,425.0 354.1,375.4 205.0,417.9" fill="#0E1D36" fill-opacity="0.96" stroke="#80EEFF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="311.0,638.1 460.2,528.6 460.2,479.0 311.0,588.5" fill="#122442" fill-opacity="0.96" stroke="#80EEFF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="205.0,584.1 311.0,638.1 311.0,588.5 205.0,534.5" fill="#162B4D" fill-opacity="0.96" stroke="#80EEFF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="205.0,467.5 354.1,425.0 460.2,479.0 311.0,521.5" fill="#0F5570" fill-opacity="0.96" stroke="#80EEFF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="205.0,417.9 354.1,375.4 460.2,429.4 311.0,471.9" fill="#1B3358" fill-opacity="0.96" stroke="#80EEFF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="311.0,521.5 460.2,479.0 460.2,429.4 311.0,471.9" fill="#122442" fill-opacity="0.96" stroke="#80EEFF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="205.0,467.5 311.0,521.5 311.0,471.9 205.0,417.9" fill="#162B4D" fill-opacity="0.96" stroke="#80EEFF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polyline points="311.0,521.5 460.2,479.0 311.0,588.5" fill="none" stroke="#80EEFF" stroke-width="2.4" stroke-linejoin="round"/>
+    <line x1="286.7" y1="424.1" x2="286.7" y2="372.4" stroke="#80EEFF" stroke-width="5.5" stroke-linecap="round"/>
+    <polygon points="286.7,353.4 293.2,372.4 280.2,372.4" fill="#80EEFF"/>
+    <line x1="286.7" y1="602.6" x2="286.7" y2="654.3" stroke="#80EEFF" stroke-width="5.5" stroke-linecap="round"/>
+    <polygon points="286.7,673.3 280.2,654.3 293.2,654.3" fill="#80EEFF"/>
+    </g>
+
+    <!-- Card Footer -->
+    <rect x="108" y="692" width="528" height="76" rx="12" fill="#0A132B" fill-opacity="0.92"/>
+    <text x="372" y="738" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#FAFCFF">Pulls crack faces apart (&#8869; plane)</text>
+  </g>
+
+  <!-- ==================== CARD 2: MODE II ==================== -->
+  <g id="card-mode-2">
+    <rect x="680" y="178" width="560" height="606" rx="18" fill="url(#cardBg)" stroke="#FFD458" stroke-opacity="0.72" stroke-width="2"/>
+    <path d="M 682 196 Q 682 180 698 180 L 1222 180 Q 1238 180 1238 196 L 1238 286 L 682 286 Z" fill="#0A132B" fill-opacity="0.92"/>
+    <text x="704" y="218" class="sans" font-size="22" font-weight="800" fill="#FFD458" letter-spacing="0.6">MODE II · IN-PLANE SHEAR</text>
+    <text x="704" y="250" class="sans" font-size="20" font-weight="400" fill="#B8C7E0">Sliding along crack direction</text>
+    <text x="1202" y="238" text-anchor="end" class="serif" font-size="38" font-weight="700" font-style="italic" fill="#FFD458">K<tspan font-size="24" dy="8">II</tspan></text>
+
+    <!-- 3D Solid Mesh: Mode II -->
+    <g id="mesh-mode-2">
+    <polygon points="1060.6,435.9 1166.6,490.0 1166.6,440.4 1060.6,386.3" fill="#111529" fill-opacity="0.96" stroke="#FFD458" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="1073.8,379.6 1179.9,433.6 1179.9,384.0 1073.8,330.0" fill="#111529" fill-opacity="0.96" stroke="#D6B156" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="812.0,562.6 1060.6,435.9 1060.6,386.3 812.0,513.0" fill="#151930" fill-opacity="0.96" stroke="#FFD458" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="880.5,478.1 1073.8,379.6 1073.8,330.0 880.5,428.5" fill="#151930" fill-opacity="0.96" stroke="#D6B156" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="812.0,562.6 1060.6,435.9 1166.6,490.0 918.0,616.6" fill="#0E1224" fill-opacity="0.96" stroke="#FFD458" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="880.5,478.1 1073.8,379.6 1179.9,433.6 986.5,532.1" fill="#0E1224" fill-opacity="0.96" stroke="#D6B156" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="812.0,513.0 1060.6,386.3 1166.6,440.4 918.0,567.0" fill="#B3821E" fill-opacity="0.96" stroke="#FFD458" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="880.5,428.5 1073.8,330.0 1179.9,384.0 986.5,482.5" fill="#272B4A" fill-opacity="0.96" stroke="#D6B156" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="918.0,616.6 1166.6,490.0 1166.6,440.4 918.0,567.0" fill="#1B203B" fill-opacity="0.96" stroke="#FFD458" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="986.5,532.1 1179.9,433.6 1179.9,384.0 986.5,482.5" fill="#1B203B" fill-opacity="0.96" stroke="#D6B156" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="880.5,478.1 986.5,532.1 986.5,482.5 880.5,428.5" fill="#212645" fill-opacity="0.96" stroke="#D6B156" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="812.0,562.6 918.0,616.6 918.0,567.0 812.0,513.0" fill="#212645" fill-opacity="0.96" stroke="#FFD458" stroke-width="1.6" stroke-linejoin="round"/>
+    <line x1="918.0" y1="567.0" x2="1166.6" y2="440.4" stroke="#FFD458" stroke-width="2.4"/>
+    <line x1="876.0" y1="514.5" x2="943.1" y2="480.4" stroke="#FFD458" stroke-width="5.5" stroke-linecap="round"/>
+    <polygon points="960.0,471.7 946.0,486.2 940.1,474.6" fill="#FFD458"/>
+    <line x1="869.4" y1="560.1" x2="804.6" y2="593.1" stroke="#FFD458" stroke-width="5.5" stroke-linecap="round"/>
+    <polygon points="787.7,601.7 801.6,587.3 807.5,598.9" fill="#FFD458"/>
+    </g>
+
+    <!-- Card Footer -->
+    <rect x="696" y="692" width="528" height="76" rx="12" fill="#0A132B" fill-opacity="0.92"/>
+    <text x="960" y="738" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#FAFCFF">Slides faces in-plane (&#8741; front normal)</text>
+  </g>
+
+  <!-- ==================== CARD 3: MODE III ==================== -->
+  <g id="card-mode-3">
+    <rect x="1268" y="178" width="560" height="606" rx="18" fill="url(#cardBg)" stroke="#FF917B" stroke-opacity="0.72" stroke-width="2"/>
+    <path d="M 1270 196 Q 1270 180 1286 180 L 1810 180 Q 1826 180 1826 196 L 1826 286 L 1270 286 Z" fill="#0A132B" fill-opacity="0.92"/>
+    <text x="1292" y="218" class="sans" font-size="22" font-weight="800" fill="#FF917B" letter-spacing="0.6">MODE III · OUT-OF-PLANE</text>
+    <text x="1292" y="250" class="sans" font-size="20" font-weight="400" fill="#B8C7E0">Anti-plane tearing shear</text>
+    <text x="1790" y="238" text-anchor="end" class="serif" font-size="38" font-weight="700" font-style="italic" fill="#FF917B">K<tspan font-size="24" dy="8">III</tspan></text>
+
+    <!-- 3D Solid Mesh: Mode III -->
+    <g id="mesh-mode-3">
+    <polygon points="1671.9,427.0 1771.4,477.6 1771.4,378.4 1671.9,327.8" fill="#180E1F" fill-opacity="0.96" stroke="#D47B70" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="1564.8,481.6 1671.9,427.0 1771.4,477.6 1664.2,532.2" fill="#140B1A" fill-opacity="0.96" stroke="#D47B70" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="1564.8,481.6 1671.9,427.0 1671.9,327.8 1564.8,382.4" fill="#1E1226" fill-opacity="0.96" stroke="#D47B70" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="1564.8,481.6 1664.2,532.2 1664.2,482.6 1564.8,432.0" fill="#180E1F" fill-opacity="0.96" stroke="#FF917B" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="1664.2,532.2 1771.4,477.6 1771.4,378.4 1664.2,433.0" fill="#26172E" fill-opacity="0.96" stroke="#D47B70" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="1564.8,382.4 1671.9,327.8 1771.4,378.4 1664.2,433.0" fill="#36223C" fill-opacity="0.96" stroke="#D47B70" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="1564.8,481.6 1664.2,532.2 1664.2,433.0 1564.8,382.4" fill="#2D1C36" fill-opacity="0.96" stroke="#D47B70" stroke-width="1.5" stroke-linejoin="round"/>
+    <polygon points="1564.8,432.0 1664.2,482.6 1664.2,433.0 1564.8,382.4" fill="#180E1F" fill-opacity="0.96" stroke="#FF917B" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="1462.0,584.6 1564.8,481.6 1564.8,432.0 1462.0,535.0" fill="#1E1226" fill-opacity="0.96" stroke="#FF917B" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="1362.6,484.3 1564.8,432.0 1564.8,382.4 1362.6,434.7" fill="#1E1226" fill-opacity="0.96" stroke="#FF917B" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="1462.0,584.6 1564.8,481.6 1664.2,532.2 1561.4,635.3" fill="#140B1A" fill-opacity="0.96" stroke="#FF917B" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="1362.6,484.3 1564.8,432.0 1664.2,482.6 1462.0,535.0" fill="#140B1A" fill-opacity="0.96" stroke="#FF917B" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="1462.0,535.0 1564.8,432.0 1664.2,482.6 1561.4,585.7" fill="#B84E46" fill-opacity="0.96" stroke="#FF917B" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="1362.6,434.7 1564.8,382.4 1664.2,433.0 1462.0,485.4" fill="#36223C" fill-opacity="0.96" stroke="#FF917B" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="1561.4,635.3 1664.2,532.2 1664.2,482.6 1561.4,585.7" fill="#26172E" fill-opacity="0.96" stroke="#FF917B" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="1462.0,535.0 1664.2,482.6 1664.2,433.0 1462.0,485.4" fill="#26172E" fill-opacity="0.96" stroke="#FF917B" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="1362.6,484.3 1462.0,535.0 1462.0,485.4 1362.6,434.7" fill="#2D1C36" fill-opacity="0.96" stroke="#FF917B" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="1462.0,584.6 1561.4,635.3 1561.4,585.7 1462.0,535.0" fill="#2D1C36" fill-opacity="0.96" stroke="#FF917B" stroke-width="1.6" stroke-linejoin="round"/>
+    <polyline points="1462.0,535.0 1664.2,482.6 1561.4,585.7" fill="none" stroke="#FF917B" stroke-width="2.4" stroke-linejoin="round"/>
+    <line x1="1409.0" y1="479.7" x2="1351.9" y2="450.6" stroke="#FF917B" stroke-width="5.5" stroke-linecap="round"/>
+    <polygon points="1334.9,442.0 1354.8,444.8 1348.9,456.4" fill="#FF917B"/>
+    <line x1="1519.5" y1="588.1" x2="1576.5" y2="617.2" stroke="#FF917B" stroke-width="5.5" stroke-linecap="round"/>
+    <polygon points="1593.5,625.8 1573.6,622.9 1579.5,611.4" fill="#FF917B"/>
+    </g>
+
+    <!-- Card Footer -->
+    <rect x="1284" y="692" width="528" height="76" rx="12" fill="#0A132B" fill-opacity="0.92"/>
+    <text x="1548" y="738" text-anchor="middle" class="sans" font-size="22" font-weight="700" fill="#FAFCFF">Tears faces parallel to crack front</text>
+  </g>
+
+  <!-- ==================== BOTTOM EQUATION BAR ==================== -->
+  <g id="equation-bar">
+    <rect x="92" y="852" width="1736" height="114" rx="18" fill="#0A132B" fill-opacity="0.86" stroke="#4D6A96" stroke-width="1.8"/>
+
+    <!-- Equation: sigma_ij = (K_I / sqrt(2 pi r)) f^I_ij(theta) + ... -->
+    <g transform="translate(132, 922)">
+      <text x="0" y="0" class="serif" font-size="36" font-style="italic" fill="#FAFCFF">&#963;<tspan font-size="22" dy="8">ij</tspan><tspan dy="-8" font-style="normal"> =</tspan></text>
+
+      <!-- Term 1 (Cyan) -->
+      <text x="136" y="-16" text-anchor="middle" class="serif" font-size="30" font-weight="700" font-style="italic" fill="#80EEFF">K<tspan font-size="20" dy="6">I</tspan></text>
+      <line x1="94" y1="-4" x2="178" y2="-4" stroke="#80EEFF" stroke-width="2"/>
+      <text x="136" y="28" text-anchor="middle" class="serif" font-size="26" fill="#FAFCFF">&#8730;<tspan style="text-decoration: overline;">2&#960;r</tspan></text>
+      <text x="190" y="2" class="serif" font-size="34" font-style="italic" fill="#80EEFF">f</text>
+      <text x="208" y="-14" class="serif" font-size="20" font-style="italic" fill="#80EEFF">I</text>
+      <text x="206" y="12" class="serif" font-size="20" font-style="italic" fill="#80EEFF">ij</text>
+      <text x="224" y="2" class="serif" font-size="30" fill="#B8C7E0">(&#952;)</text>
+
+      <text x="276" y="4" class="serif" font-size="34" fill="#FAFCFF">+</text>
+
+      <!-- Term 2 (Yellow) -->
+      <text x="356" y="-16" text-anchor="middle" class="serif" font-size="30" font-weight="700" font-style="italic" fill="#FFD458">K<tspan font-size="20" dy="6">II</tspan></text>
+      <line x1="314" y1="-4" x2="398" y2="-4" stroke="#FFD458" stroke-width="2"/>
+      <text x="356" y="28" text-anchor="middle" class="serif" font-size="26" fill="#FAFCFF">&#8730;<tspan style="text-decoration: overline;">2&#960;r</tspan></text>
+      <text x="410" y="2" class="serif" font-size="34" font-style="italic" fill="#FFD458">f</text>
+      <text x="428" y="-14" class="serif" font-size="20" font-style="italic" fill="#FFD458">II</text>
+      <text x="426" y="12" class="serif" font-size="20" font-style="italic" fill="#FFD458">ij</text>
+      <text x="448" y="2" class="serif" font-size="30" fill="#B8C7E0">(&#952;)</text>
+
+      <text x="500" y="4" class="serif" font-size="34" fill="#FAFCFF">+</text>
+
+      <!-- Term 3 (Coral) -->
+      <text x="580" y="-16" text-anchor="middle" class="serif" font-size="30" font-weight="700" font-style="italic" fill="#FF917B">K<tspan font-size="20" dy="6">III</tspan></text>
+      <line x1="538" y1="-4" x2="622" y2="-4" stroke="#FF917B" stroke-width="2"/>
+      <text x="580" y="28" text-anchor="middle" class="serif" font-size="26" fill="#FAFCFF">&#8730;<tspan style="text-decoration: overline;">2&#960;r</tspan></text>
+      <text x="634" y="2" class="serif" font-size="34" font-style="italic" fill="#FF917B">f</text>
+      <text x="652" y="-14" class="serif" font-size="20" font-style="italic" fill="#FF917B">III</text>
+      <text x="650" y="12" class="serif" font-size="20" font-style="italic" fill="#FF917B">ij</text>
+      <text x="676" y="2" class="serif" font-size="30" fill="#B8C7E0">(&#952;)</text>
+    </g>
+
+    <!-- Right Pill -->
+    <rect x="1348" y="886" width="448" height="46" rx="23" fill="#0B2231" stroke="#4ADE80" stroke-opacity="0.75" stroke-width="1.6"/>
+    <circle cx="1376" cy="909" r="5.5" fill="#4ADE80"/>
+    <text x="1394" y="916" class="sans" font-size="20" font-weight="700" fill="#FAFCFF">3D Cracks: Mixed-Mode Superposition</text>
+  </g>
+
+  <!-- Bottom Timeline Bar -->
+  <g id="timeline" transform="translate(92, 1020)">
+    <text x="0" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">00 Hook</text>
+    <rect x="0" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+
+    <text x="250" y="0" class="sans" font-size="16" font-weight="800" fill="#FAFCFF">01 LEFM</text>
+    <rect x="250" y="10" width="236" height="5" rx="2.5" fill="#2A3E63"/>
+    <rect x="250" y="10" width="136" height="5" rx="2.5" fill="#80EEFF"/>
+
+    <text x="500" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">02 J Integral</text>
+    <rect x="500" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+
+    <text x="750" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">03 3D Domain</text>
+    <rect x="750" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+
+    <text x="1000" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">04 Finite Strain &amp; WRS</text>
+    <rect x="1000" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+
+    <text x="1250" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">05 Interaction I</text>
+    <rect x="1250" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+
+    <text x="1500" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">06 Validation &amp; FAD</text>
+    <rect x="1500" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+  </g>
+</svg>

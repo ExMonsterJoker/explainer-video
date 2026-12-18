@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="bgCobalt" cx="12%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#11469A" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgWine" cx="92%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#8A1C56" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#080F28" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1530" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#081024" stop-opacity="0.92"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#80EEFF"/>
+    </marker>
+    <marker id="arrYellow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FFD458"/>
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FF917B"/>
+    </marker>
+    <marker id="arrEmerald" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#4ADE80"/>
+    </marker>
+    <marker id="arrWhite" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 12 6 L 0 11 z" fill="#FAFCFF"/>
+    </marker>
+    <style>
+      .sans { font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif; }
+      .serif { font-family: "STIX Two Text", Georgia, "DejaVu Serif", serif; }
+      .mono { font-family: "DejaVu Sans Mono", Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#080F28"/>
+  <rect width="1920" height="1080" fill="url(#bgCobalt)"/>
+  <rect width="1920" height="1080" fill="url(#bgWine)"/>
+  <g id="engineering-grid">
+    <line x1="0" y1="0" x2="0" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="64" y1="0" x2="64" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="128" y1="0" x2="128" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="192" y1="0" x2="192" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="256" y1="0" x2="256" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="320" y1="0" x2="320" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="384" y1="0" x2="384" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="448" y1="0" x2="448" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="512" y1="0" x2="512" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="576" y1="0" x2="576" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="640" y1="0" x2="640" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="704" y1="0" x2="704" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="768" y1="0" x2="768" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="832" y1="0" x2="832" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="896" y1="0" x2="896" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="960" y1="0" x2="960" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1024" y1="0" x2="1024" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1088" y1="0" x2="1088" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1152" y1="0" x2="1152" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1216" y1="0" x2="1216" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1280" y1="0" x2="1280" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1344" y1="0" x2="1344" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1408" y1="0" x2="1408" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1472" y1="0" x2="1472" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1536" y1="0" x2="1536" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1600" y1="0" x2="1600" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1664" y1="0" x2="1664" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1728" y1="0" x2="1728" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1792" y1="0" x2="1792" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1856" y1="0" x2="1856" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="1920" y1="0" x2="1920" y2="1080" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="0" x2="1920" y2="0" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="64" x2="1920" y2="64" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="128" x2="1920" y2="128" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="192" x2="1920" y2="192" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="256" x2="1920" y2="256" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="320" x2="1920" y2="320" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="384" x2="1920" y2="384" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="448" x2="1920" y2="448" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="512" x2="1920" y2="512" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="576" x2="1920" y2="576" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="640" x2="1920" y2="640" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="704" x2="1920" y2="704" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="768" x2="1920" y2="768" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="832" x2="1920" y2="832" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="896" x2="1920" y2="896" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="960" x2="1920" y2="960" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="0" y1="1024" x2="1920" y2="1024" stroke="#7BA4FF" stroke-opacity="0.06" stroke-width="1"/>
+  </g>
+
+  <text x="92" y="88" class="sans" font-size="22" font-weight="800" fill="#FFD458" letter-spacing="1.4">ACT 02 · RICE'S J-INTEGRAL</text>
+  <text x="92" y="138" class="sans" font-size="42" font-weight="800" fill="#FAFCFF">Reframing Fracture as a Crack-Tip Energy Balance</text>
+  
+  <rect x="1542" y="70" width="286" height="44" rx="22" fill="#0B1633" fill-opacity="0.90" stroke="#4F6B99" stroke-width="1.5"/>
+  <circle cx="1570" cy="92" r="5.5" fill="#FFD458"/>
+  <text x="1586" y="99" class="sans" font-size="18.5" font-weight="700" fill="#FAFCFF">Yellow = Energy / Weight</text>
+
+  
+  <!-- Left Card: 2D Crack Tip Energy Sink & Contour Gamma -->
+  <rect x="92" y="176" width="820" height="760" rx="18" fill="url(#cardBg)" stroke="#80EEFF" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="124" y="218" class="sans" font-size="22" font-weight="800" fill="#80EEFF">2D CRACK TIP ENERGY SINK &amp; CONTOUR &#915;</text>
+  <text x="124" y="246" class="sans" font-size="18" fill="#B8C7E0">Closed fence &#915; starts on lower face and ends on upper face</text>
+
+  <!-- Energy sink glow -->
+  <circle cx="520" cy="540" r="58" fill="#FF917B" fill-opacity="0.22"/>
+  <circle cx="520" cy="540" r="28" fill="#FF917B" fill-opacity="0.45"/>
+  <circle cx="520" cy="540" r="10" fill="#FAFCFF"/>
+
+  <line x1="686.3" y1="343.4" x2="555.6" y2="497.4" stroke="#80EEFF" stroke-opacity="0.48" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrCyan)"/><line x1="782.8" y1="438.6" x2="576.2" y2="518.0" stroke="#80EEFF" stroke-opacity="0.48" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrCyan)"/><line x1="810.0" y1="540.0" x2="582.0" y2="540.0" stroke="#80EEFF" stroke-opacity="0.48" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrCyan)"/><line x1="782.8" y1="641.4" x2="576.2" y2="562.0" stroke="#80EEFF" stroke-opacity="0.48" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrCyan)"/><line x1="686.3" y1="736.6" x2="555.6" y2="582.6" stroke="#80EEFF" stroke-opacity="0.48" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrCyan)"/>
+
+  <!-- Contour Gamma -->
+  <path d="M 320 558 C 340 700, 520 755, 665 680 C 785 618, 785 462, 665 400 C 520 325, 340 380, 320 522" fill="#80EEFF" fill-opacity="0.08" stroke="#FFD458" stroke-width="4.5"/>
+  <!-- Counter-clockwise direction arrow on Gamma -->
+  <path d="M 650 688 A 200 180 0 0 0 700 650" fill="none" stroke="#FFD458" stroke-width="4" marker-end="url(#arrYellow)"/>
+  <line x1="520" y1="725" x2="520" y2="782" stroke="#FFD458" stroke-width="3.5" marker-end="url(#arrYellow)"/><text x="532" y="788" class="serif" font-size="24" font-weight="700" font-style="italic" fill="#FFD458">n</text><line x1="746" y1="540" x2="806" y2="540" stroke="#FFD458" stroke-width="3.5" marker-end="url(#arrYellow)"/><text x="818" y="546" class="serif" font-size="24" font-weight="700" font-style="italic" fill="#FFD458">n</text><line x1="520" y1="355" x2="520" y2="298" stroke="#FFD458" stroke-width="3.5" marker-end="url(#arrYellow)"/><text x="532" y="304" class="serif" font-size="24" font-weight="700" font-style="italic" fill="#FFD458">n</text>
+  <text x="692" y="388" class="serif" font-size="36" font-weight="700" fill="#FFD458">&#915;</text>
+  <text x="724" y="654" class="serif" font-size="24" font-style="italic" fill="#FFD458">T<tspan font-size="16" dy="6">i</tspan></text>
+
+  <!-- Crack slit (open V-notch on left) -->
+  <polygon points="145,512 520,540 145,568" fill="#080F28" stroke="#FAFCFF" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Local axes (x1, x2) -->
+  <line x1="520" y1="540" x2="645" y2="540" stroke="#FAFCFF" stroke-width="2.4" marker-end="url(#arrWhite)"/>
+  <line x1="520" y1="540" x2="520" y2="425" stroke="#FAFCFF" stroke-width="2.4" marker-end="url(#arrWhite)"/>
+  <text x="654" y="547" class="serif" font-size="24" font-style="italic" fill="#FAFCFF">x<tspan font-size="16" dy="5">1</tspan></text>
+  <text x="510" y="414" class="serif" font-size="24" font-style="italic" fill="#FAFCFF">x<tspan font-size="16" dy="5">2</tspan></text>
+  <text x="128" y="608" class="sans" font-size="17" font-weight="700" fill="#B8C7E0">Lower face (start)</text>
+  <text x="128" y="484" class="sans" font-size="17" font-weight="700" fill="#B8C7E0">Upper face (end)</text>
+
+  <!-- Right Card: Rice Equation & Term Callouts -->
+  <rect x="948" y="176" width="880" height="760" rx="18" fill="url(#cardBg)" stroke="#FFD458" stroke-opacity="0.6" stroke-width="2"/>
+  <text x="980" y="218" class="sans" font-size="22" font-weight="800" fill="#FFD458">RICE'S J-INTEGRAL (1968)</text>
+  <text x="980" y="246" class="sans" font-size="18" fill="#B8C7E0">Energy balance around the crack tip</text>
+
+  <!-- Equation Box -->
+  <rect x="988" y="294" width="800" height="170" rx="16" fill="#0A132B" stroke="#4D6A96" stroke-width="1.8"/>
+  <text x="1035" y="394" class="serif" font-size="48" font-style="italic" fill="#FAFCFF">J = &#8747;<tspan font-size="26" dy="18">&#915;</tspan></text>
+  <text x="1165" y="394" class="serif" font-size="48" fill="#FAFCFF">(</text>
+  <text x="1188" y="394" class="serif" font-size="46" font-weight="700" font-style="italic" fill="#80EEFF">W dx<tspan font-size="26" dy="10">2</tspan></text>
+  <text x="1328" y="394" class="serif" font-size="48" fill="#FAFCFF">&#8722;</text>
+  <text x="1372" y="394" class="serif" font-size="46" font-weight="700" font-style="italic" fill="#FFD458">T<tspan font-size="26" dy="10">i</tspan></text>
+  <text x="1488" y="366" text-anchor="middle" class="serif" font-size="36" font-style="italic" fill="#FFD458">&#8706;u<tspan font-size="22" dy="6">i</tspan></text>
+  <line x1="1438" y1="382" x2="1538" y2="382" stroke="#FFD458" stroke-width="2.5"/>
+  <text x="1488" y="420" text-anchor="middle" class="serif" font-size="36" font-style="italic" fill="#FFD458">&#8706;x<tspan font-size="22" dy="6">1</tspan></text>
+  <text x="1552" y="394" class="serif" font-size="46" font-style="italic" fill="#FAFCFF">ds</text>
+  <text x="1610" y="394" class="serif" font-size="48" fill="#FAFCFF">)</text>
+
+  <!-- Cyan Callout: W -->
+  <rect x="988" y="514" width="800" height="168" rx="14" fill="#0B1E38" stroke="#80EEFF" stroke-width="2"/>
+  <text x="1020" y="562" class="sans" font-size="24" font-weight="800" fill="#80EEFF">W — Strain Energy Density Stored Inside</text>
+  <text x="1020" y="602" class="sans" font-size="20" fill="#FAFCFF">Elastic + plastic deformation energy per unit volume accumulated</text>
+  <text x="1020" y="632" class="sans" font-size="20" fill="#B8C7E0">inside the contour fence as the crack advances along x&#8321;.</text>
+
+  <!-- Yellow Callout: Traction Work -->
+  <rect x="988" y="714" width="800" height="168" rx="14" fill="#211D12" stroke="#FFD458" stroke-width="2"/>
+  <text x="1020" y="762" class="sans" font-size="24" font-weight="800" fill="#FFD458">T_i (&#8706;u_i / &#8706;x_1) — Mechanical Traction Work</text>
+  <text x="1020" y="802" class="sans" font-size="20" fill="#FAFCFF">Rate of work done by boundary tractions T = &#963; &#183; n flowing across</text>
+  <text x="1020" y="832" class="sans" font-size="20" fill="#B8C7E0">the outer boundary &#915; into the crack-tip energy sink.</text>
+
+
+  <g id="timeline" transform="translate(92, 1022)">
+    <text x="0" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">00 Hook</text>
+    <rect x="0" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="250" y="0" class="sans" font-size="16" font-weight="600" fill="#B8C7E0">01 LEFM</text>
+    <rect x="250" y="10" width="236" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="500" y="0" class="sans" font-size="16" font-weight="800" fill="#FAFCFF">02 J Integral</text>
+    <rect x="500" y="10" width="236" height="5" rx="2.5" fill="#2A3E63"/><rect x="500" y="10" width="82" height="5" rx="2.5" fill="#80EEFF"/>
+    <text x="750" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">03 3D Domain</text>
+    <rect x="750" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1000" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">04 Finite Strain &amp; WRS</text>
+    <rect x="1000" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1250" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">05 Interaction I</text>
+    <rect x="1250" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+    <text x="1500" y="0" class="sans" font-size="16" font-weight="600" fill="#6F84A8">06 Validation &amp; FAD</text>
+    <rect x="1500" y="10" width="236" height="5" rx="2.5" fill="#1F2E4D"/>
+  </g>
+</svg>
