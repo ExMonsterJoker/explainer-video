@@ -1,0 +1,3332 @@
+{
+  "engine": "edge-tts",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-4%",
+  "duration": 131.782,
+  "subacts": [
+    {
+      "id": "0A",
+      "title": "0A · The Real Engineering Question",
+      "start": 0.0,
+      "speechStart": 0.35,
+      "speechEnd": 21.11,
+      "holdSec": 3.0,
+      "end": 24.11,
+      "wordStartIdx": 0,
+      "wordEndIdx": 46
+    },
+    {
+      "id": "1A",
+      "title": "1A · The Singularity & What K Means",
+      "start": 24.11,
+      "speechStart": 24.11,
+      "speechEnd": 48.926,
+      "holdSec": 3.0,
+      "end": 51.926,
+      "wordStartIdx": 46,
+      "wordEndIdx": 103
+    },
+    {
+      "id": "1B",
+      "title": "1B · Three Loading Modes (K_I, K_II, K_III)",
+      "start": 51.926,
+      "speechStart": 51.926,
+      "speechEnd": 73.07,
+      "holdSec": 2.0,
+      "end": 75.07,
+      "wordStartIdx": 103,
+      "wordEndIdx": 150
+    },
+    {
+      "id": "1C",
+      "title": "1C · FEA Mesh Divergence, Quarter-Point Elements & SSY",
+      "start": 75.07,
+      "speechStart": 75.07,
+      "speechEnd": 103.534,
+      "holdSec": 3.0,
+      "end": 106.534,
+      "wordStartIdx": 150,
+      "wordEndIdx": 215
+    },
+    {
+      "id": "6A",
+      "title": "6A · Worked 3D Example: Semi-Elliptical Surface Crack",
+      "start": 106.534,
+      "speechStart": 106.534,
+      "speechEnd": 128.782,
+      "holdSec": 3.0,
+      "end": 131.782,
+      "wordStartIdx": 215,
+      "wordEndIdx": 267
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.452,
+      "end": 2.614,
+      "text": "Imagine a crack discovered in a welded",
+      "subact": "0A",
+      "words": [
+        {
+          "text": "Imagine",
+          "start": 0.452,
+          "end": 0.986
+        },
+        {
+          "text": "a",
+          "start": 0.999,
+          "end": 1.064
+        },
+        {
+          "text": "crack",
+          "start": 1.077,
+          "end": 1.455
+        },
+        {
+          "text": "discovered",
+          "start": 1.468,
+          "end": 1.989
+        },
+        {
+          "text": "in",
+          "start": 2.002,
+          "end": 2.119
+        },
+        {
+          "text": "a",
+          "start": 2.132,
+          "end": 2.197
+        },
+        {
+          "text": "welded",
+          "start": 2.21,
+          "end": 2.614
+        }
+      ]
+    },
+    {
+      "start": 2.627,
+      "end": 6.613,
+      "text": "pressure vessel during inspection Shutting down costs",
+      "subact": "0A",
+      "words": [
+        {
+          "text": "pressure",
+          "start": 2.627,
+          "end": 3.004
+        },
+        {
+          "text": "vessel",
+          "start": 3.017,
+          "end": 3.434
+        },
+        {
+          "text": "during",
+          "start": 3.447,
+          "end": 3.733
+        },
+        {
+          "text": "inspection",
+          "start": 3.746,
+          "end": 4.449
+        },
+        {
+          "text": "Shutting",
+          "start": 5.35,
+          "end": 5.806
+        },
+        {
+          "text": "down",
+          "start": 5.819,
+          "end": 6.144
+        },
+        {
+          "text": "costs",
+          "start": 6.157,
+          "end": 6.613
+        }
+      ]
+    },
+    {
+      "start": 6.626,
+      "end": 11.392,
+      "text": "millions ignoring it risks catastrophic fracture Answering",
+      "subact": "0A",
+      "words": [
+        {
+          "text": "millions",
+          "start": 6.626,
+          "end": 7.238
+        },
+        {
+          "text": "ignoring",
+          "start": 7.538,
+          "end": 8.045
+        },
+        {
+          "text": "it",
+          "start": 8.058,
+          "end": 8.189
+        },
+        {
+          "text": "risks",
+          "start": 8.202,
+          "end": 8.579
+        },
+        {
+          "text": "catastrophic",
+          "start": 8.592,
+          "end": 9.347
+        },
+        {
+          "text": "fracture",
+          "start": 9.36,
+          "end": 9.985
+        },
+        {
+          "text": "Answering",
+          "start": 10.884,
+          "end": 11.392
+        }
+      ]
+    },
+    {
+      "start": 11.405,
+      "end": 12.928,
+      "text": "whether it is safe to keep running",
+      "subact": "0A",
+      "words": [
+        {
+          "text": "whether",
+          "start": 11.405,
+          "end": 11.704
+        },
+        {
+          "text": "it",
+          "start": 11.717,
+          "end": 11.808
+        },
+        {
+          "text": "is",
+          "start": 11.821,
+          "end": 11.939
+        },
+        {
+          "text": "safe",
+          "start": 11.952,
+          "end": 12.264
+        },
+        {
+          "text": "to",
+          "start": 12.277,
+          "end": 12.368
+        },
+        {
+          "text": "keep",
+          "start": 12.381,
+          "end": 12.629
+        },
+        {
+          "text": "running",
+          "start": 12.642,
+          "end": 12.928
+        }
+      ]
+    },
+    {
+      "start": 12.941,
+      "end": 15.884,
+      "text": "requires turning three-dimensional fracture mechanics into a",
+      "subact": "0A",
+      "words": [
+        {
+          "text": "requires",
+          "start": 12.941,
+          "end": 13.462
+        },
+        {
+          "text": "turning",
+          "start": 13.475,
+          "end": 13.827
+        },
+        {
+          "text": "three-dimensional",
+          "start": 13.84,
+          "end": 14.53
+        },
+        {
+          "text": "fracture",
+          "start": 14.543,
+          "end": 14.985
+        },
+        {
+          "text": "mechanics",
+          "start": 14.998,
+          "end": 15.558
+        },
+        {
+          "text": "into",
+          "start": 15.571,
+          "end": 15.806
+        },
+        {
+          "text": "a",
+          "start": 15.819,
+          "end": 15.884
+        }
+      ]
+    },
+    {
+      "start": 15.897,
+      "end": 18.957,
+      "text": "verified fitness-for-service assessment and that is what",
+      "subact": "0A",
+      "words": [
+        {
+          "text": "verified",
+          "start": 15.897,
+          "end": 16.47
+        },
+        {
+          "text": "fitness-for-service",
+          "start": 16.483,
+          "end": 17.381
+        },
+        {
+          "text": "assessment",
+          "start": 17.394,
+          "end": 18.032
+        },
+        {
+          "text": "and",
+          "start": 18.371,
+          "end": 18.488
+        },
+        {
+          "text": "that",
+          "start": 18.501,
+          "end": 18.67
+        },
+        {
+          "text": "is",
+          "start": 18.683,
+          "end": 18.787
+        },
+        {
+          "text": "what",
+          "start": 18.801,
+          "end": 18.957
+        }
+      ]
+    },
+    {
+      "start": 18.97,
+      "end": 20.207,
+      "text": "our Rust solver does",
+      "subact": "0A",
+      "words": [
+        {
+          "text": "our",
+          "start": 18.97,
+          "end": 19.061
+        },
+        {
+          "text": "Rust",
+          "start": 19.074,
+          "end": 19.321
+        },
+        {
+          "text": "solver",
+          "start": 19.334,
+          "end": 19.699
+        },
+        {
+          "text": "does",
+          "start": 19.712,
+          "end": 20.207
+        }
+      ]
+    },
+    {
+      "start": 24.212,
+      "end": 26.907,
+      "text": "Near any sharp elastic crack tip linear",
+      "subact": "1A",
+      "words": [
+        {
+          "text": "Near",
+          "start": 24.212,
+          "end": 24.564
+        },
+        {
+          "text": "any",
+          "start": 24.577,
+          "end": 24.772
+        },
+        {
+          "text": "sharp",
+          "start": 24.785,
+          "end": 25.137
+        },
+        {
+          "text": "elastic",
+          "start": 25.15,
+          "end": 25.631
+        },
+        {
+          "text": "crack",
+          "start": 25.644,
+          "end": 25.983
+        },
+        {
+          "text": "tip",
+          "start": 25.996,
+          "end": 26.295
+        },
+        {
+          "text": "linear",
+          "start": 26.517,
+          "end": 26.907
+        }
+      ]
+    },
+    {
+      "start": 26.92,
+      "end": 29.459,
+      "text": "theory predicts stress shooting toward infinity as",
+      "subact": "1A",
+      "words": [
+        {
+          "text": "theory",
+          "start": 26.92,
+          "end": 27.259
+        },
+        {
+          "text": "predicts",
+          "start": 27.272,
+          "end": 27.702
+        },
+        {
+          "text": "stress",
+          "start": 27.715,
+          "end": 28.001
+        },
+        {
+          "text": "shooting",
+          "start": 28.014,
+          "end": 28.405
+        },
+        {
+          "text": "toward",
+          "start": 28.418,
+          "end": 28.691
+        },
+        {
+          "text": "infinity",
+          "start": 28.704,
+          "end": 29.303
+        },
+        {
+          "text": "as",
+          "start": 29.316,
+          "end": 29.459
+        }
+      ]
+    },
+    {
+      "start": 29.472,
+      "end": 32.691,
+      "text": "one over root r The infinity itself",
+      "subact": "1A",
+      "words": [
+        {
+          "text": "one",
+          "start": 29.472,
+          "end": 29.733
+        },
+        {
+          "text": "over",
+          "start": 29.746,
+          "end": 29.993
+        },
+        {
+          "text": "root",
+          "start": 30.006,
+          "end": 30.202
+        },
+        {
+          "text": "r",
+          "start": 30.215,
+          "end": 30.605
+        },
+        {
+          "text": "The",
+          "start": 31.506,
+          "end": 31.636
+        },
+        {
+          "text": "infinity",
+          "start": 31.649,
+          "end": 32.222
+        },
+        {
+          "text": "itself",
+          "start": 32.235,
+          "end": 32.691
+        }
+      ]
+    },
+    {
+      "start": 32.704,
+      "end": 35.23,
+      "text": "isn't real real metals yield but the",
+      "subact": "1A",
+      "words": [
+        {
+          "text": "isn't",
+          "start": 32.704,
+          "end": 32.977
+        },
+        {
+          "text": "real",
+          "start": 32.99,
+          "end": 33.316
+        },
+        {
+          "text": "real",
+          "start": 33.667,
+          "end": 33.876
+        },
+        {
+          "text": "metals",
+          "start": 33.889,
+          "end": 34.279
+        },
+        {
+          "text": "yield",
+          "start": 34.292,
+          "end": 34.67
+        },
+        {
+          "text": "but",
+          "start": 34.995,
+          "end": 35.126
+        },
+        {
+          "text": "the",
+          "start": 35.139,
+          "end": 35.23
+        }
+      ]
+    },
+    {
+      "start": 35.243,
+      "end": 38.824,
+      "text": "physics it signals is The stress intensity",
+      "subact": "1A",
+      "words": [
+        {
+          "text": "physics",
+          "start": 35.243,
+          "end": 35.686
+        },
+        {
+          "text": "it",
+          "start": 35.699,
+          "end": 35.816
+        },
+        {
+          "text": "signals",
+          "start": 35.829,
+          "end": 36.337
+        },
+        {
+          "text": "is",
+          "start": 36.35,
+          "end": 36.805
+        },
+        {
+          "text": "The",
+          "start": 37.704,
+          "end": 37.86
+        },
+        {
+          "text": "stress",
+          "start": 37.873,
+          "end": 38.251
+        },
+        {
+          "text": "intensity",
+          "start": 38.264,
+          "end": 38.824
+        }
+      ]
+    },
+    {
+      "start": 38.837,
+      "end": 40.946,
+      "text": "factor K sets the amplitude of that",
+      "subact": "1A",
+      "words": [
+        {
+          "text": "factor",
+          "start": 38.837,
+          "end": 39.279
+        },
+        {
+          "text": "K",
+          "start": 39.292,
+          "end": 39.592
+        },
+        {
+          "text": "sets",
+          "start": 39.605,
+          "end": 39.943
+        },
+        {
+          "text": "the",
+          "start": 39.956,
+          "end": 40.074
+        },
+        {
+          "text": "amplitude",
+          "start": 40.087,
+          "end": 40.659
+        },
+        {
+          "text": "of",
+          "start": 40.672,
+          "end": 40.751
+        },
+        {
+          "text": "that",
+          "start": 40.764,
+          "end": 40.946
+        }
+      ]
+    },
+    {
+      "start": 40.959,
+      "end": 44.409,
+      "text": "entire stress field unifying remote load crack",
+      "subact": "1A",
+      "words": [
+        {
+          "text": "entire",
+          "start": 40.959,
+          "end": 41.441
+        },
+        {
+          "text": "stress",
+          "start": 41.454,
+          "end": 41.805
+        },
+        {
+          "text": "field",
+          "start": 41.818,
+          "end": 42.196
+        },
+        {
+          "text": "unifying",
+          "start": 42.443,
+          "end": 43.029
+        },
+        {
+          "text": "remote",
+          "start": 43.042,
+          "end": 43.381
+        },
+        {
+          "text": "load",
+          "start": 43.394,
+          "end": 43.771
+        },
+        {
+          "text": "crack",
+          "start": 44.045,
+          "end": 44.409
+        }
+      ]
+    },
+    {
+      "start": 44.422,
+      "end": 47.534,
+      "text": "length and component geometry into one severity",
+      "subact": "1A",
+      "words": [
+        {
+          "text": "length",
+          "start": 44.422,
+          "end": 44.8
+        },
+        {
+          "text": "and",
+          "start": 45.034,
+          "end": 45.191
+        },
+        {
+          "text": "component",
+          "start": 45.204,
+          "end": 45.751
+        },
+        {
+          "text": "geometry",
+          "start": 45.764,
+          "end": 46.48
+        },
+        {
+          "text": "into",
+          "start": 46.493,
+          "end": 46.74
+        },
+        {
+          "text": "one",
+          "start": 46.753,
+          "end": 47.027
+        },
+        {
+          "text": "severity",
+          "start": 47.04,
+          "end": 47.534
+        }
+      ]
+    },
+    {
+      "start": 47.548,
+      "end": 48.016,
+      "text": "number",
+      "subact": "1A",
+      "words": [
+        {
+          "text": "number",
+          "start": 47.548,
+          "end": 48.016
+        }
+      ]
+    },
+    {
+      "start": 52.028,
+      "end": 54.281,
+      "text": "A crack can deform in three fundamental",
+      "subact": "1B",
+      "words": [
+        {
+          "text": "A",
+          "start": 52.028,
+          "end": 52.158
+        },
+        {
+          "text": "crack",
+          "start": 52.171,
+          "end": 52.601
+        },
+        {
+          "text": "can",
+          "start": 52.614,
+          "end": 52.757
+        },
+        {
+          "text": "deform",
+          "start": 52.77,
+          "end": 53.2
+        },
+        {
+          "text": "in",
+          "start": 53.213,
+          "end": 53.33
+        },
+        {
+          "text": "three",
+          "start": 53.343,
+          "end": 53.643
+        },
+        {
+          "text": "fundamental",
+          "start": 53.656,
+          "end": 54.281
+        }
+      ]
+    },
+    {
+      "start": 54.294,
+      "end": 57.002,
+      "text": "ways Mode One pulls the faces open",
+      "subact": "1B",
+      "words": [
+        {
+          "text": "ways",
+          "start": 54.294,
+          "end": 54.749
+        },
+        {
+          "text": "Mode",
+          "start": 55.088,
+          "end": 55.4
+        },
+        {
+          "text": "One",
+          "start": 55.413,
+          "end": 55.726
+        },
+        {
+          "text": "pulls",
+          "start": 55.739,
+          "end": 56.065
+        },
+        {
+          "text": "the",
+          "start": 56.078,
+          "end": 56.182
+        },
+        {
+          "text": "faces",
+          "start": 56.195,
+          "end": 56.663
+        },
+        {
+          "text": "open",
+          "start": 56.677,
+          "end": 57.002
+        }
+      ]
+    },
+    {
+      "start": 57.302,
+      "end": 59.919,
+      "text": "Mode Two slides them in-plane and Mode",
+      "subact": "1B",
+      "words": [
+        {
+          "text": "Mode",
+          "start": 57.302,
+          "end": 57.601
+        },
+        {
+          "text": "Two",
+          "start": 57.614,
+          "end": 57.9
+        },
+        {
+          "text": "slides",
+          "start": 57.913,
+          "end": 58.356
+        },
+        {
+          "text": "them",
+          "start": 58.369,
+          "end": 58.499
+        },
+        {
+          "text": "in-plane",
+          "start": 58.512,
+          "end": 59.137
+        },
+        {
+          "text": "and",
+          "start": 59.45,
+          "end": 59.58
+        },
+        {
+          "text": "Mode",
+          "start": 59.593,
+          "end": 59.919
+        }
+      ]
+    },
+    {
+      "start": 59.932,
+      "end": 63.528,
+      "text": "Three tears them out-of-plane Each mode carries",
+      "subact": "1B",
+      "words": [
+        {
+          "text": "Three",
+          "start": 59.932,
+          "end": 60.27
+        },
+        {
+          "text": "tears",
+          "start": 60.283,
+          "end": 60.622
+        },
+        {
+          "text": "them",
+          "start": 60.635,
+          "end": 60.765
+        },
+        {
+          "text": "out-of-plane",
+          "start": 60.778,
+          "end": 61.559
+        },
+        {
+          "text": "Each",
+          "start": 62.46,
+          "end": 62.746
+        },
+        {
+          "text": "mode",
+          "start": 62.759,
+          "end": 63.111
+        },
+        {
+          "text": "carries",
+          "start": 63.124,
+          "end": 63.528
+        }
+      ]
+    },
+    {
+      "start": 63.541,
+      "end": 66.991,
+      "text": "its own stress intensity factor K-one K-two",
+      "subact": "1B",
+      "words": [
+        {
+          "text": "its",
+          "start": 63.541,
+          "end": 63.684
+        },
+        {
+          "text": "own",
+          "start": 63.697,
+          "end": 63.931
+        },
+        {
+          "text": "stress",
+          "start": 63.944,
+          "end": 64.296
+        },
+        {
+          "text": "intensity",
+          "start": 64.309,
+          "end": 64.856
+        },
+        {
+          "text": "factor",
+          "start": 64.869,
+          "end": 65.429
+        },
+        {
+          "text": "K-one",
+          "start": 65.702,
+          "end": 66.249
+        },
+        {
+          "text": "K-two",
+          "start": 66.392,
+          "end": 66.991
+        }
+      ]
+    },
+    {
+      "start": 67.278,
+      "end": 70.246,
+      "text": "and K-three and real 3D cracks often",
+      "subact": "1B",
+      "words": [
+        {
+          "text": "and",
+          "start": 67.278,
+          "end": 67.473
+        },
+        {
+          "text": "K-three",
+          "start": 67.486,
+          "end": 68.124
+        },
+        {
+          "text": "and",
+          "start": 68.462,
+          "end": 68.658
+        },
+        {
+          "text": "real",
+          "start": 68.671,
+          "end": 68.918
+        },
+        {
+          "text": "3D",
+          "start": 68.931,
+          "end": 69.452
+        },
+        {
+          "text": "cracks",
+          "start": 69.465,
+          "end": 69.908
+        },
+        {
+          "text": "often",
+          "start": 69.921,
+          "end": 70.246
+        }
+      ]
+    },
+    {
+      "start": 70.259,
+      "end": 72.173,
+      "text": "experience all three at once",
+      "subact": "1B",
+      "words": [
+        {
+          "text": "experience",
+          "start": 70.259,
+          "end": 70.884
+        },
+        {
+          "text": "all",
+          "start": 70.897,
+          "end": 71.171
+        },
+        {
+          "text": "three",
+          "start": 71.184,
+          "end": 71.509
+        },
+        {
+          "text": "at",
+          "start": 71.522,
+          "end": 71.627
+        },
+        {
+          "text": "once",
+          "start": 71.64,
+          "end": 72.173
+        }
+      ]
+    },
+    {
+      "start": 75.172,
+      "end": 77.724,
+      "text": "In finite elements peak nodal stress at",
+      "subact": "1C",
+      "words": [
+        {
+          "text": "In",
+          "start": 75.172,
+          "end": 75.354
+        },
+        {
+          "text": "finite",
+          "start": 75.367,
+          "end": 75.862
+        },
+        {
+          "text": "elements",
+          "start": 75.875,
+          "end": 76.422
+        },
+        {
+          "text": "peak",
+          "start": 76.604,
+          "end": 76.865
+        },
+        {
+          "text": "nodal",
+          "start": 76.878,
+          "end": 77.216
+        },
+        {
+          "text": "stress",
+          "start": 77.229,
+          "end": 77.633
+        },
+        {
+          "text": "at",
+          "start": 77.646,
+          "end": 77.724
+        }
+      ]
+    },
+    {
+      "start": 77.737,
+      "end": 80.406,
+      "text": "a crack tip never converges it climbs",
+      "subact": "1C",
+      "words": [
+        {
+          "text": "a",
+          "start": 77.737,
+          "end": 77.802
+        },
+        {
+          "text": "crack",
+          "start": 77.815,
+          "end": 78.219
+        },
+        {
+          "text": "tip",
+          "start": 78.232,
+          "end": 78.479
+        },
+        {
+          "text": "never",
+          "start": 78.492,
+          "end": 78.792
+        },
+        {
+          "text": "converges",
+          "start": 78.805,
+          "end": 79.495
+        },
+        {
+          "text": "it",
+          "start": 79.834,
+          "end": 79.951
+        },
+        {
+          "text": "climbs",
+          "start": 79.964,
+          "end": 80.406
+        }
+      ]
+    },
+    {
+      "start": 80.419,
+      "end": 82.646,
+      "text": "forever as you refine the mesh while",
+      "subact": "1C",
+      "words": [
+        {
+          "text": "forever",
+          "start": 80.419,
+          "end": 80.94
+        },
+        {
+          "text": "as",
+          "start": 80.953,
+          "end": 81.084
+        },
+        {
+          "text": "you",
+          "start": 81.097,
+          "end": 81.201
+        },
+        {
+          "text": "refine",
+          "start": 81.214,
+          "end": 81.669
+        },
+        {
+          "text": "the",
+          "start": 81.682,
+          "end": 81.748
+        },
+        {
+          "text": "mesh",
+          "start": 81.761,
+          "end": 82.19
+        },
+        {
+          "text": "while",
+          "start": 82.438,
+          "end": 82.646
+        }
+      ]
+    },
+    {
+      "start": 82.659,
+      "end": 86.268,
+      "text": "K stays steady To capture that one-over-root-r",
+      "subact": "1C",
+      "words": [
+        {
+          "text": "K",
+          "start": 82.659,
+          "end": 82.893
+        },
+        {
+          "text": "stays",
+          "start": 82.906,
+          "end": 83.271
+        },
+        {
+          "text": "steady",
+          "start": 83.284,
+          "end": 83.74
+        },
+        {
+          "text": "To",
+          "start": 84.64,
+          "end": 84.784
+        },
+        {
+          "text": "capture",
+          "start": 84.797,
+          "end": 85.239
+        },
+        {
+          "text": "that",
+          "start": 85.252,
+          "end": 85.396
+        },
+        {
+          "text": "one-over-root-r",
+          "start": 85.409,
+          "end": 86.268
+        }
+      ]
+    },
+    {
+      "start": 86.281,
+      "end": 89.836,
+      "text": "strain field cleanly engineers collapse 20-node brick",
+      "subact": "1C",
+      "words": [
+        {
+          "text": "strain",
+          "start": 86.281,
+          "end": 86.672
+        },
+        {
+          "text": "field",
+          "start": 86.685,
+          "end": 87.075
+        },
+        {
+          "text": "cleanly",
+          "start": 87.088,
+          "end": 87.596
+        },
+        {
+          "text": "engineers",
+          "start": 87.87,
+          "end": 88.429
+        },
+        {
+          "text": "collapse",
+          "start": 88.442,
+          "end": 88.911
+        },
+        {
+          "text": "20-node",
+          "start": 88.924,
+          "end": 89.562
+        },
+        {
+          "text": "brick",
+          "start": 89.575,
+          "end": 89.836
+        }
+      ]
+    },
+    {
+      "start": 89.849,
+      "end": 92.257,
+      "text": "elements into wedges and shift their mid-side",
+      "subact": "1C",
+      "words": [
+        {
+          "text": "elements",
+          "start": 89.849,
+          "end": 90.252
+        },
+        {
+          "text": "into",
+          "start": 90.265,
+          "end": 90.5
+        },
+        {
+          "text": "wedges",
+          "start": 90.513,
+          "end": 90.994
+        },
+        {
+          "text": "and",
+          "start": 91.008,
+          "end": 91.151
+        },
+        {
+          "text": "shift",
+          "start": 91.164,
+          "end": 91.528
+        },
+        {
+          "text": "their",
+          "start": 91.541,
+          "end": 91.672
+        },
+        {
+          "text": "mid-side",
+          "start": 91.685,
+          "end": 92.257
+        }
+      ]
+    },
+    {
+      "start": 92.271,
+      "end": 95.591,
+      "text": "nodes to the quarter-point position Even then",
+      "subact": "1C",
+      "words": [
+        {
+          "text": "nodes",
+          "start": 92.271,
+          "end": 92.609
+        },
+        {
+          "text": "to",
+          "start": 92.622,
+          "end": 92.726
+        },
+        {
+          "text": "the",
+          "start": 92.739,
+          "end": 92.83
+        },
+        {
+          "text": "quarter-point",
+          "start": 92.843,
+          "end": 93.403
+        },
+        {
+          "text": "position",
+          "start": 93.416,
+          "end": 94.002
+        },
+        {
+          "text": "Even",
+          "start": 94.901,
+          "end": 95.239
+        },
+        {
+          "text": "then",
+          "start": 95.252,
+          "end": 95.591
+        }
+      ]
+    },
+    {
+      "start": 95.825,
+      "end": 98.768,
+      "text": "K only holds under small-scale yielding once",
+      "subact": "1C",
+      "words": [
+        {
+          "text": "K",
+          "start": 95.825,
+          "end": 96.112
+        },
+        {
+          "text": "only",
+          "start": 96.125,
+          "end": 96.398
+        },
+        {
+          "text": "holds",
+          "start": 96.411,
+          "end": 96.75
+        },
+        {
+          "text": "under",
+          "start": 96.763,
+          "end": 96.984
+        },
+        {
+          "text": "small-scale",
+          "start": 96.997,
+          "end": 97.687
+        },
+        {
+          "text": "yielding",
+          "start": 97.7,
+          "end": 98.169
+        },
+        {
+          "text": "once",
+          "start": 98.494,
+          "end": 98.768
+        }
+      ]
+    },
+    {
+      "start": 98.781,
+      "end": 101.802,
+      "text": "the plastic zone grows large linear elasticity",
+      "subact": "1C",
+      "words": [
+        {
+          "text": "the",
+          "start": 98.781,
+          "end": 98.885
+        },
+        {
+          "text": "plastic",
+          "start": 98.898,
+          "end": 99.406
+        },
+        {
+          "text": "zone",
+          "start": 99.419,
+          "end": 99.731
+        },
+        {
+          "text": "grows",
+          "start": 99.744,
+          "end": 100.07
+        },
+        {
+          "text": "large",
+          "start": 100.083,
+          "end": 100.539
+        },
+        {
+          "text": "linear",
+          "start": 100.708,
+          "end": 101.086
+        },
+        {
+          "text": "elasticity",
+          "start": 101.099,
+          "end": 101.802
+        }
+      ]
+    },
+    {
+      "start": 101.815,
+      "end": 102.622,
+      "text": "breaks down",
+      "subact": "1C",
+      "words": [
+        {
+          "text": "breaks",
+          "start": 101.815,
+          "end": 102.166
+        },
+        {
+          "text": "down",
+          "start": 102.179,
+          "end": 102.622
+        }
+      ]
+    },
+    {
+      "start": 106.636,
+      "end": 109.815,
+      "text": "Here is why full 3D matters Take",
+      "subact": "6A",
+      "words": [
+        {
+          "text": "Here",
+          "start": 106.636,
+          "end": 106.883
+        },
+        {
+          "text": "is",
+          "start": 106.896,
+          "end": 107.027
+        },
+        {
+          "text": "why",
+          "start": 107.04,
+          "end": 107.261
+        },
+        {
+          "text": "full",
+          "start": 107.274,
+          "end": 107.561
+        },
+        {
+          "text": "3D",
+          "start": 107.574,
+          "end": 108.029
+        },
+        {
+          "text": "matters",
+          "start": 108.042,
+          "end": 108.68
+        },
+        {
+          "text": "Take",
+          "start": 109.581,
+          "end": 109.815
+        }
+      ]
+    },
+    {
+      "start": 109.828,
+      "end": 112.81,
+      "text": "a classic semi-elliptical surface crack under tension",
+      "subact": "6A",
+      "words": [
+        {
+          "text": "a",
+          "start": 109.828,
+          "end": 109.906
+        },
+        {
+          "text": "classic",
+          "start": 109.919,
+          "end": 110.401
+        },
+        {
+          "text": "semi-elliptical",
+          "start": 110.414,
+          "end": 111.274
+        },
+        {
+          "text": "surface",
+          "start": 111.287,
+          "end": 111.703
+        },
+        {
+          "text": "crack",
+          "start": 111.716,
+          "end": 112.094
+        },
+        {
+          "text": "under",
+          "start": 112.107,
+          "end": 112.289
+        },
+        {
+          "text": "tension",
+          "start": 112.302,
+          "end": 112.81
+        }
+      ]
+    },
+    {
+      "start": 113.136,
+      "end": 115.623,
+      "text": "K varies continuously along the curved front",
+      "subact": "6A",
+      "words": [
+        {
+          "text": "K",
+          "start": 113.136,
+          "end": 113.344
+        },
+        {
+          "text": "varies",
+          "start": 113.357,
+          "end": 113.774
+        },
+        {
+          "text": "continuously",
+          "start": 113.787,
+          "end": 114.542
+        },
+        {
+          "text": "along",
+          "start": 114.555,
+          "end": 114.88
+        },
+        {
+          "text": "the",
+          "start": 114.893,
+          "end": 114.985
+        },
+        {
+          "text": "curved",
+          "start": 114.998,
+          "end": 115.323
+        },
+        {
+          "text": "front",
+          "start": 115.336,
+          "end": 115.623
+        }
+      ]
+    },
+    {
+      "start": 115.636,
+      "end": 117.302,
+      "text": "from the free surface to the deepest",
+      "subact": "6A",
+      "words": [
+        {
+          "text": "from",
+          "start": 115.636,
+          "end": 115.766
+        },
+        {
+          "text": "the",
+          "start": 115.779,
+          "end": 115.857
+        },
+        {
+          "text": "free",
+          "start": 115.87,
+          "end": 116.13
+        },
+        {
+          "text": "surface",
+          "start": 116.143,
+          "end": 116.625
+        },
+        {
+          "text": "to",
+          "start": 116.638,
+          "end": 116.742
+        },
+        {
+          "text": "the",
+          "start": 116.755,
+          "end": 116.873
+        },
+        {
+          "text": "deepest",
+          "start": 116.886,
+          "end": 117.302
+        }
+      ]
+    },
+    {
+      "start": 117.315,
+      "end": 120.883,
+      "text": "point Plotting our solver's K-one curve against",
+      "subact": "6A",
+      "words": [
+        {
+          "text": "point",
+          "start": 117.315,
+          "end": 117.732
+        },
+        {
+          "text": "Plotting",
+          "start": 118.63,
+          "end": 119.047
+        },
+        {
+          "text": "our",
+          "start": 119.06,
+          "end": 119.19
+        },
+        {
+          "text": "solver's",
+          "start": 119.203,
+          "end": 119.711
+        },
+        {
+          "text": "K-one",
+          "start": 119.724,
+          "end": 120.232
+        },
+        {
+          "text": "curve",
+          "start": 120.245,
+          "end": 120.531
+        },
+        {
+          "text": "against",
+          "start": 120.544,
+          "end": 120.883
+        }
+      ]
+    },
+    {
+      "start": 120.896,
+      "end": 123.565,
+      "text": "the benchmark Raju Newman solution shows tight",
+      "subact": "6A",
+      "words": [
+        {
+          "text": "the",
+          "start": 120.896,
+          "end": 120.974
+        },
+        {
+          "text": "benchmark",
+          "start": 120.987,
+          "end": 121.586
+        },
+        {
+          "text": "Raju",
+          "start": 121.599,
+          "end": 121.964
+        },
+        {
+          "text": "Newman",
+          "start": 121.977,
+          "end": 122.328
+        },
+        {
+          "text": "solution",
+          "start": 122.341,
+          "end": 122.927
+        },
+        {
+          "text": "shows",
+          "start": 122.94,
+          "end": 123.318
+        },
+        {
+          "text": "tight",
+          "start": 123.331,
+          "end": 123.565
+        }
+      ]
+    },
+    {
+      "start": 123.578,
+      "end": 126.391,
+      "text": "agreement across the entire front with concentric",
+      "subact": "6A",
+      "words": [
+        {
+          "text": "agreement",
+          "start": 123.578,
+          "end": 124.021
+        },
+        {
+          "text": "across",
+          "start": 124.034,
+          "end": 124.412
+        },
+        {
+          "text": "the",
+          "start": 124.425,
+          "end": 124.503
+        },
+        {
+          "text": "entire",
+          "start": 124.516,
+          "end": 125.011
+        },
+        {
+          "text": "front",
+          "start": 125.024,
+          "end": 125.388
+        },
+        {
+          "text": "with",
+          "start": 125.636,
+          "end": 125.792
+        },
+        {
+          "text": "concentric",
+          "start": 125.805,
+          "end": 126.391
+        }
+      ]
+    },
+    {
+      "start": 126.404,
+      "end": 127.862,
+      "text": "rings converging cleanly",
+      "subact": "6A",
+      "words": [
+        {
+          "text": "rings",
+          "start": 126.404,
+          "end": 126.755
+        },
+        {
+          "text": "converging",
+          "start": 126.768,
+          "end": 127.315
+        },
+        {
+          "text": "cleanly",
+          "start": 127.328,
+          "end": 127.862
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Imagine",
+      "start": 0.452,
+      "end": 0.986,
+      "subact": "0A"
+    },
+    {
+      "text": "a",
+      "start": 0.999,
+      "end": 1.064,
+      "subact": "0A"
+    },
+    {
+      "text": "crack",
+      "start": 1.077,
+      "end": 1.455,
+      "subact": "0A"
+    },
+    {
+      "text": "discovered",
+      "start": 1.468,
+      "end": 1.989,
+      "subact": "0A"
+    },
+    {
+      "text": "in",
+      "start": 2.002,
+      "end": 2.119,
+      "subact": "0A"
+    },
+    {
+      "text": "a",
+      "start": 2.132,
+      "end": 2.197,
+      "subact": "0A"
+    },
+    {
+      "text": "welded",
+      "start": 2.21,
+      "end": 2.614,
+      "subact": "0A"
+    },
+    {
+      "text": "pressure",
+      "start": 2.627,
+      "end": 3.004,
+      "subact": "0A"
+    },
+    {
+      "text": "vessel",
+      "start": 3.017,
+      "end": 3.434,
+      "subact": "0A"
+    },
+    {
+      "text": "during",
+      "start": 3.447,
+      "end": 3.733,
+      "subact": "0A"
+    },
+    {
+      "text": "inspection",
+      "start": 3.746,
+      "end": 4.449,
+      "subact": "0A"
+    },
+    {
+      "text": "Shutting",
+      "start": 5.35,
+      "end": 5.806,
+      "subact": "0A"
+    },
+    {
+      "text": "down",
+      "start": 5.819,
+      "end": 6.144,
+      "subact": "0A"
+    },
+    {
+      "text": "costs",
+      "start": 6.157,
+      "end": 6.613,
+      "subact": "0A"
+    },
+    {
+      "text": "millions",
+      "start": 6.626,
+      "end": 7.238,
+      "subact": "0A"
+    },
+    {
+      "text": "ignoring",
+      "start": 7.538,
+      "end": 8.045,
+      "subact": "0A"
+    },
+    {
+      "text": "it",
+      "start": 8.058,
+      "end": 8.189,
+      "subact": "0A"
+    },
+    {
+      "text": "risks",
+      "start": 8.202,
+      "end": 8.579,
+      "subact": "0A"
+    },
+    {
+      "text": "catastrophic",
+      "start": 8.592,
+      "end": 9.347,
+      "subact": "0A"
+    },
+    {
+      "text": "fracture",
+      "start": 9.36,
+      "end": 9.985,
+      "subact": "0A"
+    },
+    {
+      "text": "Answering",
+      "start": 10.884,
+      "end": 11.392,
+      "subact": "0A"
+    },
+    {
+      "text": "whether",
+      "start": 11.405,
+      "end": 11.704,
+      "subact": "0A"
+    },
+    {
+      "text": "it",
+      "start": 11.717,
+      "end": 11.808,
+      "subact": "0A"
+    },
+    {
+      "text": "is",
+      "start": 11.821,
+      "end": 11.939,
+      "subact": "0A"
+    },
+    {
+      "text": "safe",
+      "start": 11.952,
+      "end": 12.264,
+      "subact": "0A"
+    },
+    {
+      "text": "to",
+      "start": 12.277,
+      "end": 12.368,
+      "subact": "0A"
+    },
+    {
+      "text": "keep",
+      "start": 12.381,
+      "end": 12.629,
+      "subact": "0A"
+    },
+    {
+      "text": "running",
+      "start": 12.642,
+      "end": 12.928,
+      "subact": "0A"
+    },
+    {
+      "text": "requires",
+      "start": 12.941,
+      "end": 13.462,
+      "subact": "0A"
+    },
+    {
+      "text": "turning",
+      "start": 13.475,
+      "end": 13.827,
+      "subact": "0A"
+    },
+    {
+      "text": "three-dimensional",
+      "start": 13.84,
+      "end": 14.53,
+      "subact": "0A"
+    },
+    {
+      "text": "fracture",
+      "start": 14.543,
+      "end": 14.985,
+      "subact": "0A"
+    },
+    {
+      "text": "mechanics",
+      "start": 14.998,
+      "end": 15.558,
+      "subact": "0A"
+    },
+    {
+      "text": "into",
+      "start": 15.571,
+      "end": 15.806,
+      "subact": "0A"
+    },
+    {
+      "text": "a",
+      "start": 15.819,
+      "end": 15.884,
+      "subact": "0A"
+    },
+    {
+      "text": "verified",
+      "start": 15.897,
+      "end": 16.47,
+      "subact": "0A"
+    },
+    {
+      "text": "fitness-for-service",
+      "start": 16.483,
+      "end": 17.381,
+      "subact": "0A"
+    },
+    {
+      "text": "assessment",
+      "start": 17.394,
+      "end": 18.032,
+      "subact": "0A"
+    },
+    {
+      "text": "and",
+      "start": 18.371,
+      "end": 18.488,
+      "subact": "0A"
+    },
+    {
+      "text": "that",
+      "start": 18.501,
+      "end": 18.67,
+      "subact": "0A"
+    },
+    {
+      "text": "is",
+      "start": 18.683,
+      "end": 18.787,
+      "subact": "0A"
+    },
+    {
+      "text": "what",
+      "start": 18.801,
+      "end": 18.957,
+      "subact": "0A"
+    },
+    {
+      "text": "our",
+      "start": 18.97,
+      "end": 19.061,
+      "subact": "0A"
+    },
+    {
+      "text": "Rust",
+      "start": 19.074,
+      "end": 19.321,
+      "subact": "0A"
+    },
+    {
+      "text": "solver",
+      "start": 19.334,
+      "end": 19.699,
+      "subact": "0A"
+    },
+    {
+      "text": "does",
+      "start": 19.712,
+      "end": 20.207,
+      "subact": "0A"
+    },
+    {
+      "text": "Near",
+      "start": 24.212,
+      "end": 24.564,
+      "subact": "1A"
+    },
+    {
+      "text": "any",
+      "start": 24.577,
+      "end": 24.772,
+      "subact": "1A"
+    },
+    {
+      "text": "sharp",
+      "start": 24.785,
+      "end": 25.137,
+      "subact": "1A"
+    },
+    {
+      "text": "elastic",
+      "start": 25.15,
+      "end": 25.631,
+      "subact": "1A"
+    },
+    {
+      "text": "crack",
+      "start": 25.644,
+      "end": 25.983,
+      "subact": "1A"
+    },
+    {
+      "text": "tip",
+      "start": 25.996,
+      "end": 26.295,
+      "subact": "1A"
+    },
+    {
+      "text": "linear",
+      "start": 26.517,
+      "end": 26.907,
+      "subact": "1A"
+    },
+    {
+      "text": "theory",
+      "start": 26.92,
+      "end": 27.259,
+      "subact": "1A"
+    },
+    {
+      "text": "predicts",
+      "start": 27.272,
+      "end": 27.702,
+      "subact": "1A"
+    },
+    {
+      "text": "stress",
+      "start": 27.715,
+      "end": 28.001,
+      "subact": "1A"
+    },
+    {
+      "text": "shooting",
+      "start": 28.014,
+      "end": 28.405,
+      "subact": "1A"
+    },
+    {
+      "text": "toward",
+      "start": 28.418,
+      "end": 28.691,
+      "subact": "1A"
+    },
+    {
+      "text": "infinity",
+      "start": 28.704,
+      "end": 29.303,
+      "subact": "1A"
+    },
+    {
+      "text": "as",
+      "start": 29.316,
+      "end": 29.459,
+      "subact": "1A"
+    },
+    {
+      "text": "one",
+      "start": 29.472,
+      "end": 29.733,
+      "subact": "1A"
+    },
+    {
+      "text": "over",
+      "start": 29.746,
+      "end": 29.993,
+      "subact": "1A"
+    },
+    {
+      "text": "root",
+      "start": 30.006,
+      "end": 30.202,
+      "subact": "1A"
+    },
+    {
+      "text": "r",
+      "start": 30.215,
+      "end": 30.605,
+      "subact": "1A"
+    },
+    {
+      "text": "The",
+      "start": 31.506,
+      "end": 31.636,
+      "subact": "1A"
+    },
+    {
+      "text": "infinity",
+      "start": 31.649,
+      "end": 32.222,
+      "subact": "1A"
+    },
+    {
+      "text": "itself",
+      "start": 32.235,
+      "end": 32.691,
+      "subact": "1A"
+    },
+    {
+      "text": "isn't",
+      "start": 32.704,
+      "end": 32.977,
+      "subact": "1A"
+    },
+    {
+      "text": "real",
+      "start": 32.99,
+      "end": 33.316,
+      "subact": "1A"
+    },
+    {
+      "text": "real",
+      "start": 33.667,
+      "end": 33.876,
+      "subact": "1A"
+    },
+    {
+      "text": "metals",
+      "start": 33.889,
+      "end": 34.279,
+      "subact": "1A"
+    },
+    {
+      "text": "yield",
+      "start": 34.292,
+      "end": 34.67,
+      "subact": "1A"
+    },
+    {
+      "text": "but",
+      "start": 34.995,
+      "end": 35.126,
+      "subact": "1A"
+    },
+    {
+      "text": "the",
+      "start": 35.139,
+      "end": 35.23,
+      "subact": "1A"
+    },
+    {
+      "text": "physics",
+      "start": 35.243,
+      "end": 35.686,
+      "subact": "1A"
+    },
+    {
+      "text": "it",
+      "start": 35.699,
+      "end": 35.816,
+      "subact": "1A"
+    },
+    {
+      "text": "signals",
+      "start": 35.829,
+      "end": 36.337,
+      "subact": "1A"
+    },
+    {
+      "text": "is",
+      "start": 36.35,
+      "end": 36.805,
+      "subact": "1A"
+    },
+    {
+      "text": "The",
+      "start": 37.704,
+      "end": 37.86,
+      "subact": "1A"
+    },
+    {
+      "text": "stress",
+      "start": 37.873,
+      "end": 38.251,
+      "subact": "1A"
+    },
+    {
+      "text": "intensity",
+      "start": 38.264,
+      "end": 38.824,
+      "subact": "1A"
+    },
+    {
+      "text": "factor",
+      "start": 38.837,
+      "end": 39.279,
+      "subact": "1A"
+    },
+    {
+      "text": "K",
+      "start": 39.292,
+      "end": 39.592,
+      "subact": "1A"
+    },
+    {
+      "text": "sets",
+      "start": 39.605,
+      "end": 39.943,
+      "subact": "1A"
+    },
+    {
+      "text": "the",
+      "start": 39.956,
+      "end": 40.074,
+      "subact": "1A"
+    },
+    {
+      "text": "amplitude",
+      "start": 40.087,
+      "end": 40.659,
+      "subact": "1A"
+    },
+    {
+      "text": "of",
+      "start": 40.672,
+      "end": 40.751,
+      "subact": "1A"
+    },
+    {
+      "text": "that",
+      "start": 40.764,
+      "end": 40.946,
+      "subact": "1A"
+    },
+    {
+      "text": "entire",
+      "start": 40.959,
+      "end": 41.441,
+      "subact": "1A"
+    },
+    {
+      "text": "stress",
+      "start": 41.454,
+      "end": 41.805,
+      "subact": "1A"
+    },
+    {
+      "text": "field",
+      "start": 41.818,
+      "end": 42.196,
+      "subact": "1A"
+    },
+    {
+      "text": "unifying",
+      "start": 42.443,
+      "end": 43.029,
+      "subact": "1A"
+    },
+    {
+      "text": "remote",
+      "start": 43.042,
+      "end": 43.381,
+      "subact": "1A"
+    },
+    {
+      "text": "load",
+      "start": 43.394,
+      "end": 43.771,
+      "subact": "1A"
+    },
+    {
+      "text": "crack",
+      "start": 44.045,
+      "end": 44.409,
+      "subact": "1A"
+    },
+    {
+      "text": "length",
+      "start": 44.422,
+      "end": 44.8,
+      "subact": "1A"
+    },
+    {
+      "text": "and",
+      "start": 45.034,
+      "end": 45.191,
+      "subact": "1A"
+    },
+    {
+      "text": "component",
+      "start": 45.204,
+      "end": 45.751,
+      "subact": "1A"
+    },
+    {
+      "text": "geometry",
+      "start": 45.764,
+      "end": 46.48,
+      "subact": "1A"
+    },
+    {
+      "text": "into",
+      "start": 46.493,
+      "end": 46.74,
+      "subact": "1A"
+    },
+    {
+      "text": "one",
+      "start": 46.753,
+      "end": 47.027,
+      "subact": "1A"
+    },
+    {
+      "text": "severity",
+      "start": 47.04,
+      "end": 47.534,
+      "subact": "1A"
+    },
+    {
+      "text": "number",
+      "start": 47.548,
+      "end": 48.016,
+      "subact": "1A"
+    },
+    {
+      "text": "A",
+      "start": 52.028,
+      "end": 52.158,
+      "subact": "1B"
+    },
+    {
+      "text": "crack",
+      "start": 52.171,
+      "end": 52.601,
+      "subact": "1B"
+    },
+    {
+      "text": "can",
+      "start": 52.614,
+      "end": 52.757,
+      "subact": "1B"
+    },
+    {
+      "text": "deform",
+      "start": 52.77,
+      "end": 53.2,
+      "subact": "1B"
+    },
+    {
+      "text": "in",
+      "start": 53.213,
+      "end": 53.33,
+      "subact": "1B"
+    },
+    {
+      "text": "three",
+      "start": 53.343,
+      "end": 53.643,
+      "subact": "1B"
+    },
+    {
+      "text": "fundamental",
+      "start": 53.656,
+      "end": 54.281,
+      "subact": "1B"
+    },
+    {
+      "text": "ways",
+      "start": 54.294,
+      "end": 54.749,
+      "subact": "1B"
+    },
+    {
+      "text": "Mode",
+      "start": 55.088,
+      "end": 55.4,
+      "subact": "1B"
+    },
+    {
+      "text": "One",
+      "start": 55.413,
+      "end": 55.726,
+      "subact": "1B"
+    },
+    {
+      "text": "pulls",
+      "start": 55.739,
+      "end": 56.065,
+      "subact": "1B"
+    },
+    {
+      "text": "the",
+      "start": 56.078,
+      "end": 56.182,
+      "subact": "1B"
+    },
+    {
+      "text": "faces",
+      "start": 56.195,
+      "end": 56.663,
+      "subact": "1B"
+    },
+    {
+      "text": "open",
+      "start": 56.677,
+      "end": 57.002,
+      "subact": "1B"
+    },
+    {
+      "text": "Mode",
+      "start": 57.302,
+      "end": 57.601,
+      "subact": "1B"
+    },
+    {
+      "text": "Two",
+      "start": 57.614,
+      "end": 57.9,
+      "subact": "1B"
+    },
+    {
+      "text": "slides",
+      "start": 57.913,
+      "end": 58.356,
+      "subact": "1B"
+    },
+    {
+      "text": "them",
+      "start": 58.369,
+      "end": 58.499,
+      "subact": "1B"
+    },
+    {
+      "text": "in-plane",
+      "start": 58.512,
+      "end": 59.137,
+      "subact": "1B"
+    },
+    {
+      "text": "and",
+      "start": 59.45,
+      "end": 59.58,
+      "subact": "1B"
+    },
+    {
+      "text": "Mode",
+      "start": 59.593,
+      "end": 59.919,
+      "subact": "1B"
+    },
+    {
+      "text": "Three",
+      "start": 59.932,
+      "end": 60.27,
+      "subact": "1B"
+    },
+    {
+      "text": "tears",
+      "start": 60.283,
+      "end": 60.622,
+      "subact": "1B"
+    },
+    {
+      "text": "them",
+      "start": 60.635,
+      "end": 60.765,
+      "subact": "1B"
+    },
+    {
+      "text": "out-of-plane",
+      "start": 60.778,
+      "end": 61.559,
+      "subact": "1B"
+    },
+    {
+      "text": "Each",
+      "start": 62.46,
+      "end": 62.746,
+      "subact": "1B"
+    },
+    {
+      "text": "mode",
+      "start": 62.759,
+      "end": 63.111,
+      "subact": "1B"
+    },
+    {
+      "text": "carries",
+      "start": 63.124,
+      "end": 63.528,
+      "subact": "1B"
+    },
+    {
+      "text": "its",
+      "start": 63.541,
+      "end": 63.684,
+      "subact": "1B"
+    },
+    {
+      "text": "own",
+      "start": 63.697,
+      "end": 63.931,
+      "subact": "1B"
+    },
+    {
+      "text": "stress",
+      "start": 63.944,
+      "end": 64.296,
+      "subact": "1B"
+    },
+    {
+      "text": "intensity",
+      "start": 64.309,
+      "end": 64.856,
+      "subact": "1B"
+    },
+    {
+      "text": "factor",
+      "start": 64.869,
+      "end": 65.429,
+      "subact": "1B"
+    },
+    {
+      "text": "K-one",
+      "start": 65.702,
+      "end": 66.249,
+      "subact": "1B"
+    },
+    {
+      "text": "K-two",
+      "start": 66.392,
+      "end": 66.991,
+      "subact": "1B"
+    },
+    {
+      "text": "and",
+      "start": 67.278,
+      "end": 67.473,
+      "subact": "1B"
+    },
+    {
+      "text": "K-three",
+      "start": 67.486,
+      "end": 68.124,
+      "subact": "1B"
+    },
+    {
+      "text": "and",
+      "start": 68.462,
+      "end": 68.658,
+      "subact": "1B"
+    },
+    {
+      "text": "real",
+      "start": 68.671,
+      "end": 68.918,
+      "subact": "1B"
+    },
+    {
+      "text": "3D",
+      "start": 68.931,
+      "end": 69.452,
+      "subact": "1B"
+    },
+    {
+      "text": "cracks",
+      "start": 69.465,
+      "end": 69.908,
+      "subact": "1B"
+    },
+    {
+      "text": "often",
+      "start": 69.921,
+      "end": 70.246,
+      "subact": "1B"
+    },
+    {
+      "text": "experience",
+      "start": 70.259,
+      "end": 70.884,
+      "subact": "1B"
+    },
+    {
+      "text": "all",
+      "start": 70.897,
+      "end": 71.171,
+      "subact": "1B"
+    },
+    {
+      "text": "three",
+      "start": 71.184,
+      "end": 71.509,
+      "subact": "1B"
+    },
+    {
+      "text": "at",
+      "start": 71.522,
+      "end": 71.627,
+      "subact": "1B"
+    },
+    {
+      "text": "once",
+      "start": 71.64,
+      "end": 72.173,
+      "subact": "1B"
+    },
+    {
+      "text": "In",
+      "start": 75.172,
+      "end": 75.354,
+      "subact": "1C"
+    },
+    {
+      "text": "finite",
+      "start": 75.367,
+      "end": 75.862,
+      "subact": "1C"
+    },
+    {
+      "text": "elements",
+      "start": 75.875,
+      "end": 76.422,
+      "subact": "1C"
+    },
+    {
+      "text": "peak",
+      "start": 76.604,
+      "end": 76.865,
+      "subact": "1C"
+    },
+    {
+      "text": "nodal",
+      "start": 76.878,
+      "end": 77.216,
+      "subact": "1C"
+    },
+    {
+      "text": "stress",
+      "start": 77.229,
+      "end": 77.633,
+      "subact": "1C"
+    },
+    {
+      "text": "at",
+      "start": 77.646,
+      "end": 77.724,
+      "subact": "1C"
+    },
+    {
+      "text": "a",
+      "start": 77.737,
+      "end": 77.802,
+      "subact": "1C"
+    },
+    {
+      "text": "crack",
+      "start": 77.815,
+      "end": 78.219,
+      "subact": "1C"
+    },
+    {
+      "text": "tip",
+      "start": 78.232,
+      "end": 78.479,
+      "subact": "1C"
+    },
+    {
+      "text": "never",
+      "start": 78.492,
+      "end": 78.792,
+      "subact": "1C"
+    },
+    {
+      "text": "converges",
+      "start": 78.805,
+      "end": 79.495,
+      "subact": "1C"
+    },
+    {
+      "text": "it",
+      "start": 79.834,
+      "end": 79.951,
+      "subact": "1C"
+    },
+    {
+      "text": "climbs",
+      "start": 79.964,
+      "end": 80.406,
+      "subact": "1C"
+    },
+    {
+      "text": "forever",
+      "start": 80.419,
+      "end": 80.94,
+      "subact": "1C"
+    },
+    {
+      "text": "as",
+      "start": 80.953,
+      "end": 81.084,
+      "subact": "1C"
+    },
+    {
+      "text": "you",
+      "start": 81.097,
+      "end": 81.201,
+      "subact": "1C"
+    },
+    {
+      "text": "refine",
+      "start": 81.214,
+      "end": 81.669,
+      "subact": "1C"
+    },
+    {
+      "text": "the",
+      "start": 81.682,
+      "end": 81.748,
+      "subact": "1C"
+    },
+    {
+      "text": "mesh",
+      "start": 81.761,
+      "end": 82.19,
+      "subact": "1C"
+    },
+    {
+      "text": "while",
+      "start": 82.438,
+      "end": 82.646,
+      "subact": "1C"
+    },
+    {
+      "text": "K",
+      "start": 82.659,
+      "end": 82.893,
+      "subact": "1C"
+    },
+    {
+      "text": "stays",
+      "start": 82.906,
+      "end": 83.271,
+      "subact": "1C"
+    },
+    {
+      "text": "steady",
+      "start": 83.284,
+      "end": 83.74,
+      "subact": "1C"
+    },
+    {
+      "text": "To",
+      "start": 84.64,
+      "end": 84.784,
+      "subact": "1C"
+    },
+    {
+      "text": "capture",
+      "start": 84.797,
+      "end": 85.239,
+      "subact": "1C"
+    },
+    {
+      "text": "that",
+      "start": 85.252,
+      "end": 85.396,
+      "subact": "1C"
+    },
+    {
+      "text": "one-over-root-r",
+      "start": 85.409,
+      "end": 86.268,
+      "subact": "1C"
+    },
+    {
+      "text": "strain",
+      "start": 86.281,
+      "end": 86.672,
+      "subact": "1C"
+    },
+    {
+      "text": "field",
+      "start": 86.685,
+      "end": 87.075,
+      "subact": "1C"
+    },
+    {
+      "text": "cleanly",
+      "start": 87.088,
+      "end": 87.596,
+      "subact": "1C"
+    },
+    {
+      "text": "engineers",
+      "start": 87.87,
+      "end": 88.429,
+      "subact": "1C"
+    },
+    {
+      "text": "collapse",
+      "start": 88.442,
+      "end": 88.911,
+      "subact": "1C"
+    },
+    {
+      "text": "20-node",
+      "start": 88.924,
+      "end": 89.562,
+      "subact": "1C"
+    },
+    {
+      "text": "brick",
+      "start": 89.575,
+      "end": 89.836,
+      "subact": "1C"
+    },
+    {
+      "text": "elements",
+      "start": 89.849,
+      "end": 90.252,
+      "subact": "1C"
+    },
+    {
+      "text": "into",
+      "start": 90.265,
+      "end": 90.5,
+      "subact": "1C"
+    },
+    {
+      "text": "wedges",
+      "start": 90.513,
+      "end": 90.994,
+      "subact": "1C"
+    },
+    {
+      "text": "and",
+      "start": 91.008,
+      "end": 91.151,
+      "subact": "1C"
+    },
+    {
+      "text": "shift",
+      "start": 91.164,
+      "end": 91.528,
+      "subact": "1C"
+    },
+    {
+      "text": "their",
+      "start": 91.541,
+      "end": 91.672,
+      "subact": "1C"
+    },
+    {
+      "text": "mid-side",
+      "start": 91.685,
+      "end": 92.257,
+      "subact": "1C"
+    },
+    {
+      "text": "nodes",
+      "start": 92.271,
+      "end": 92.609,
+      "subact": "1C"
+    },
+    {
+      "text": "to",
+      "start": 92.622,
+      "end": 92.726,
+      "subact": "1C"
+    },
+    {
+      "text": "the",
+      "start": 92.739,
+      "end": 92.83,
+      "subact": "1C"
+    },
+    {
+      "text": "quarter-point",
+      "start": 92.843,
+      "end": 93.403,
+      "subact": "1C"
+    },
+    {
+      "text": "position",
+      "start": 93.416,
+      "end": 94.002,
+      "subact": "1C"
+    },
+    {
+      "text": "Even",
+      "start": 94.901,
+      "end": 95.239,
+      "subact": "1C"
+    },
+    {
+      "text": "then",
+      "start": 95.252,
+      "end": 95.591,
+      "subact": "1C"
+    },
+    {
+      "text": "K",
+      "start": 95.825,
+      "end": 96.112,
+      "subact": "1C"
+    },
+    {
+      "text": "only",
+      "start": 96.125,
+      "end": 96.398,
+      "subact": "1C"
+    },
+    {
+      "text": "holds",
+      "start": 96.411,
+      "end": 96.75,
+      "subact": "1C"
+    },
+    {
+      "text": "under",
+      "start": 96.763,
+      "end": 96.984,
+      "subact": "1C"
+    },
+    {
+      "text": "small-scale",
+      "start": 96.997,
+      "end": 97.687,
+      "subact": "1C"
+    },
+    {
+      "text": "yielding",
+      "start": 97.7,
+      "end": 98.169,
+      "subact": "1C"
+    },
+    {
+      "text": "once",
+      "start": 98.494,
+      "end": 98.768,
+      "subact": "1C"
+    },
+    {
+      "text": "the",
+      "start": 98.781,
+      "end": 98.885,
+      "subact": "1C"
+    },
+    {
+      "text": "plastic",
+      "start": 98.898,
+      "end": 99.406,
+      "subact": "1C"
+    },
+    {
+      "text": "zone",
+      "start": 99.419,
+      "end": 99.731,
+      "subact": "1C"
+    },
+    {
+      "text": "grows",
+      "start": 99.744,
+      "end": 100.07,
+      "subact": "1C"
+    },
+    {
+      "text": "large",
+      "start": 100.083,
+      "end": 100.539,
+      "subact": "1C"
+    },
+    {
+      "text": "linear",
+      "start": 100.708,
+      "end": 101.086,
+      "subact": "1C"
+    },
+    {
+      "text": "elasticity",
+      "start": 101.099,
+      "end": 101.802,
+      "subact": "1C"
+    },
+    {
+      "text": "breaks",
+      "start": 101.815,
+      "end": 102.166,
+      "subact": "1C"
+    },
+    {
+      "text": "down",
+      "start": 102.179,
+      "end": 102.622,
+      "subact": "1C"
+    },
+    {
+      "text": "Here",
+      "start": 106.636,
+      "end": 106.883,
+      "subact": "6A"
+    },
+    {
+      "text": "is",
+      "start": 106.896,
+      "end": 107.027,
+      "subact": "6A"
+    },
+    {
+      "text": "why",
+      "start": 107.04,
+      "end": 107.261,
+      "subact": "6A"
+    },
+    {
+      "text": "full",
+      "start": 107.274,
+      "end": 107.561,
+      "subact": "6A"
+    },
+    {
+      "text": "3D",
+      "start": 107.574,
+      "end": 108.029,
+      "subact": "6A"
+    },
+    {
+      "text": "matters",
+      "start": 108.042,
+      "end": 108.68,
+      "subact": "6A"
+    },
+    {
+      "text": "Take",
+      "start": 109.581,
+      "end": 109.815,
+      "subact": "6A"
+    },
+    {
+      "text": "a",
+      "start": 109.828,
+      "end": 109.906,
+      "subact": "6A"
+    },
+    {
+      "text": "classic",
+      "start": 109.919,
+      "end": 110.401,
+      "subact": "6A"
+    },
+    {
+      "text": "semi-elliptical",
+      "start": 110.414,
+      "end": 111.274,
+      "subact": "6A"
+    },
+    {
+      "text": "surface",
+      "start": 111.287,
+      "end": 111.703,
+      "subact": "6A"
+    },
+    {
+      "text": "crack",
+      "start": 111.716,
+      "end": 112.094,
+      "subact": "6A"
+    },
+    {
+      "text": "under",
+      "start": 112.107,
+      "end": 112.289,
+      "subact": "6A"
+    },
+    {
+      "text": "tension",
+      "start": 112.302,
+      "end": 112.81,
+      "subact": "6A"
+    },
+    {
+      "text": "K",
+      "start": 113.136,
+      "end": 113.344,
+      "subact": "6A"
+    },
+    {
+      "text": "varies",
+      "start": 113.357,
+      "end": 113.774,
+      "subact": "6A"
+    },
+    {
+      "text": "continuously",
+      "start": 113.787,
+      "end": 114.542,
+      "subact": "6A"
+    },
+    {
+      "text": "along",
+      "start": 114.555,
+      "end": 114.88,
+      "subact": "6A"
+    },
+    {
+      "text": "the",
+      "start": 114.893,
+      "end": 114.985,
+      "subact": "6A"
+    },
+    {
+      "text": "curved",
+      "start": 114.998,
+      "end": 115.323,
+      "subact": "6A"
+    },
+    {
+      "text": "front",
+      "start": 115.336,
+      "end": 115.623,
+      "subact": "6A"
+    },
+    {
+      "text": "from",
+      "start": 115.636,
+      "end": 115.766,
+      "subact": "6A"
+    },
+    {
+      "text": "the",
+      "start": 115.779,
+      "end": 115.857,
+      "subact": "6A"
+    },
+    {
+      "text": "free",
+      "start": 115.87,
+      "end": 116.13,
+      "subact": "6A"
+    },
+    {
+      "text": "surface",
+      "start": 116.143,
+      "end": 116.625,
+      "subact": "6A"
+    },
+    {
+      "text": "to",
+      "start": 116.638,
+      "end": 116.742,
+      "subact": "6A"
+    },
+    {
+      "text": "the",
+      "start": 116.755,
+      "end": 116.873,
+      "subact": "6A"
+    },
+    {
+      "text": "deepest",
+      "start": 116.886,
+      "end": 117.302,
+      "subact": "6A"
+    },
+    {
+      "text": "point",
+      "start": 117.315,
+      "end": 117.732,
+      "subact": "6A"
+    },
+    {
+      "text": "Plotting",
+      "start": 118.63,
+      "end": 119.047,
+      "subact": "6A"
+    },
+    {
+      "text": "our",
+      "start": 119.06,
+      "end": 119.19,
+      "subact": "6A"
+    },
+    {
+      "text": "solver's",
+      "start": 119.203,
+      "end": 119.711,
+      "subact": "6A"
+    },
+    {
+      "text": "K-one",
+      "start": 119.724,
+      "end": 120.232,
+      "subact": "6A"
+    },
+    {
+      "text": "curve",
+      "start": 120.245,
+      "end": 120.531,
+      "subact": "6A"
+    },
+    {
+      "text": "against",
+      "start": 120.544,
+      "end": 120.883,
+      "subact": "6A"
+    },
+    {
+      "text": "the",
+      "start": 120.896,
+      "end": 120.974,
+      "subact": "6A"
+    },
+    {
+      "text": "benchmark",
+      "start": 120.987,
+      "end": 121.586,
+      "subact": "6A"
+    },
+    {
+      "text": "Raju",
+      "start": 121.599,
+      "end": 121.964,
+      "subact": "6A"
+    },
+    {
+      "text": "Newman",
+      "start": 121.977,
+      "end": 122.328,
+      "subact": "6A"
+    },
+    {
+      "text": "solution",
+      "start": 122.341,
+      "end": 122.927,
+      "subact": "6A"
+    },
+    {
+      "text": "shows",
+      "start": 122.94,
+      "end": 123.318,
+      "subact": "6A"
+    },
+    {
+      "text": "tight",
+      "start": 123.331,
+      "end": 123.565,
+      "subact": "6A"
+    },
+    {
+      "text": "agreement",
+      "start": 123.578,
+      "end": 124.021,
+      "subact": "6A"
+    },
+    {
+      "text": "across",
+      "start": 124.034,
+      "end": 124.412,
+      "subact": "6A"
+    },
+    {
+      "text": "the",
+      "start": 124.425,
+      "end": 124.503,
+      "subact": "6A"
+    },
+    {
+      "text": "entire",
+      "start": 124.516,
+      "end": 125.011,
+      "subact": "6A"
+    },
+    {
+      "text": "front",
+      "start": 125.024,
+      "end": 125.388,
+      "subact": "6A"
+    },
+    {
+      "text": "with",
+      "start": 125.636,
+      "end": 125.792,
+      "subact": "6A"
+    },
+    {
+      "text": "concentric",
+      "start": 125.805,
+      "end": 126.391,
+      "subact": "6A"
+    },
+    {
+      "text": "rings",
+      "start": 126.404,
+      "end": 126.755,
+      "subact": "6A"
+    },
+    {
+      "text": "converging",
+      "start": 126.768,
+      "end": 127.315,
+      "subact": "6A"
+    },
+    {
+      "text": "cleanly",
+      "start": 127.328,
+      "end": 127.862,
+      "subact": "6A"
+    }
+  ]
+}

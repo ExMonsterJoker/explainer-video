@@ -41,14 +41,14 @@ def compute_ducking_envelope(voice: np.ndarray, total_n: int, duck_db: float = -
         return env
     vlen = min(len(voice), total_n)
     mono_abs = np.max(np.abs(voice[:vlen]), axis=1)
-    # Smooth RMS-like detector (120ms window)
+    # Smooth RMS-like detector (120ms window) — O(N log W) via overlap-add FFT
     win = max(1, int(0.12 * SR))
     kernel = np.ones(win) / win
-    level = np.convolve(mono_abs, kernel, mode="same")
+    level = signal.oaconvolve(mono_abs, kernel, mode="same")
     active = (level > 0.015).astype(np.float64)
     # Smooth attack/release envelope (220ms)
     rel_win = max(1, int(0.22 * SR))
-    smooth = np.convolve(active, np.ones(rel_win) / rel_win, mode="same")
+    smooth = signal.oaconvolve(active, np.ones(rel_win) / rel_win, mode="same")
     duck_gain = 10.0 ** (duck_db / 20.0)
     env[:vlen] = 1.0 - np.clip(smooth * 1.25, 0.0, 1.0) * (1.0 - duck_gain)
     return env
@@ -61,7 +61,7 @@ def build_master_mix(
     bgm_gain: float = 0.28,
     events: list = None,
     voice_path: str = None,
-    voice_offset: float = 0.25,
+    voice_offset: float = 0.0,
 ) -> dict:
     voice_arr = None
     if voice_path and os.path.exists(voice_path):
@@ -151,6 +151,7 @@ def main():
     p.add_argument("--bgm-gain", type=float, default=0.28)
     p.add_argument("--events-json", default=None, help="JSON file or inline JSON array of [{t, sfx, gain, pan}]")
     p.add_argument("--voice", default=None, help="Optional voiceover WAV/MP3 path")
+    p.add_argument("--voice-offset", type=float, default=0.0, help="Delay in seconds before placing voiceover (default: 0.0)")
     p.add_argument("--out", required=True, help="Output -14 LUFS stereo WAV path")
     args = p.parse_args()
 
@@ -170,6 +171,7 @@ def main():
         bgm_gain=args.bgm_gain,
         events=events,
         voice_path=args.voice,
+        voice_offset=args.voice_offset,
     )
     print(json.dumps(res))
 

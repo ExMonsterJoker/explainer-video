@@ -158,15 +158,17 @@ print(json.dumps({"minStd": min(stds) if stds else 0.0, "maxDiff": max(diffs) if
 if (isDirectCliRun(import.meta.url)) {
   const args = process.argv.slice(2);
   if (!args.length) {
-    console.error("Usage: node core/render/readcheck.mjs <style-or-html> [--aspect 16:9|9:16|both]");
+    console.error("Usage: node core/render/readcheck.mjs <style-or-html> [--aspect 16:9|9:16|both] [--samples <n>]");
     process.exit(1);
   }
   const target = args[0];
   const aspectIdx = args.indexOf("--aspect");
   const aspectOpt = aspectIdx >= 0 ? args[aspectIdx + 1] : "both";
   const aspects = aspectOpt === "both" ? ["16:9", "9:16"] : [aspectOpt];
+  const samplesIdx = args.indexOf("--samples");
+  const samples = samplesIdx >= 0 ? Math.max(2, Number(args[samplesIdx + 1]) || 8) : 8;
 
-  runReadcheck({ target, aspects })
+  runReadcheck({ target, aspects, samples })
     .then((rep) => {
       console.log(JSON.stringify(rep, null, 2));
       if (!rep.passed) process.exit(1);

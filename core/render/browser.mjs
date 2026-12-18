@@ -47,6 +47,31 @@ export function findChromeExecutable() {
   for (const c of candidates) {
     if (c && fs.existsSync(c)) return c;
   }
+
+  // Fallback to any installed Playwright Chromium binary under ms-playwright cache
+  const msPlaywrightDir =
+    platform === "win32"
+      ? path.join(process.env["LOCALAPPDATA"] || "", "ms-playwright")
+      : path.join(os.homedir(), ".cache", "ms-playwright");
+  if (fs.existsSync(msPlaywrightDir)) {
+    const dirs = fs.readdirSync(msPlaywrightDir).sort().reverse();
+    for (const d of dirs) {
+      if (d.startsWith("chromium_headless_shell-")) {
+        const bin =
+          platform === "win32"
+            ? path.join(msPlaywrightDir, d, "chrome-headless-shell-win64", "chrome-headless-shell.exe")
+            : path.join(msPlaywrightDir, d, "chrome-headless-shell-linux64", "chrome-headless-shell");
+        if (fs.existsSync(bin)) return bin;
+      }
+      if (d.startsWith("chromium-")) {
+        const bin =
+          platform === "win32"
+            ? path.join(msPlaywrightDir, d, "chrome-win64", "chrome.exe")
+            : path.join(msPlaywrightDir, d, "chrome-linux", "chrome");
+        if (fs.existsSync(bin)) return bin;
+      }
+    }
+  }
   return null;
 }
 

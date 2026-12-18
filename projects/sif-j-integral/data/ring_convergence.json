@@ -1,0 +1,91 @@
+{
+  "butt_weld_reference_j_mean": 0.1354,
+  "modified_rings_2_to_5_spread_pct": 0.30186001457495876,
+  "rings_2_to_5": [
+    {
+      "j": 80.2050108789528,
+      "ring": 2
+    },
+    {
+      "j": 80.44750029913585,
+      "ring": 3
+    },
+    {
+      "j": 80.33904079654566,
+      "ring": 4
+    },
+    {
+      "j": 80.33543202421217,
+      "ring": 5
+    }
+  ],
+  "rings_curve": [
+    {
+      "modified_j": 79.24070695417261,
+      "r_over_a": 0.02,
+      "ring": 1,
+      "unmodified_rice_j": 74.35343961646845
+    },
+    {
+      "modified_j": 80.2050108789528,
+      "r_over_a": 0.04,
+      "ring": 2,
+      "unmodified_rice_j": 80.79351865098644
+    },
+    {
+      "modified_j": 80.44750029913585,
+      "r_over_a": 0.06,
+      "ring": 3,
+      "unmodified_rice_j": 82.95818024819873
+    },
+    {
+      "modified_j": 80.33904079654566,
+      "r_over_a": 0.08,
+      "ring": 4,
+      "unmodified_rice_j": 83.78064850182365
+    },
+    {
+      "modified_j": 80.33543202421217,
+      "r_over_a": 0.1,
+      "ring": 5,
+      "unmodified_rice_j": 84.10242536332163
+    },
+    {
+      "modified_j": 80.33905928432648,
+      "r_over_a": 0.12,
+      "ring": 6,
+      "unmodified_rice_j": 83.95250553077408
+    },
+    {
+      "modified_j": 80.34008324079093,
+      "r_over_a": 0.14,
+      "ring": 7,
+      "unmodified_rice_j": 83.36276730085606
+    },
+    {
+      "modified_j": 80.34222228144516,
+      "r_over_a": 0.16,
+      "ring": 8,
+      "unmodified_rice_j": 82.37298501688112
+    },
+    {
+      "modified_j": 80.34059798372965,
+      "r_over_a": 0.18,
+      "ring": 9,
+      "unmodified_rice_j": 81.03011801338847
+    },
+    {
+      "modified_j": 80.34550317912081,
+      "r_over_a": 0.2,
+      "ring": 10,
+      "unmodified_rice_j": 78.25917024335732
+    }
+  ],
+  "sigma_0_mpa": 100.0,
+  "source": "fieldcraft-WARP3D / crates/fracture_engine (SECP cosine residual stress + plasticity)",
+  "units": {
+    "j": "N/mm",
+    "sigma_y": "MPa"
+  },
+  "unmodified_rings_2_to_5_spread_pct": 3.991025048132205
+}

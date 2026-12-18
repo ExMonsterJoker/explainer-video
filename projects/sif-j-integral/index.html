@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SIF &amp; J-Integral: From Physics to Rust</title>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<script type="module">
+import { ExplainerStage } from "/core/runtime/stage.js";
+import * as motion from "/core/runtime/motion.js";
+import { THEME } from "./shared/theme.js";
+import * as ui from "./shared/ui.js";
+import { M, drawMathExpr } from "./shared/math_canvas.js";
+import { createThreeContext } from "./shared/three_helpers.js";
+
+import { SUBACT_0A, renderSubAct0A } from "./subacts/subact_0a.js";
+import { SUBACT_1A, renderSubAct1A } from "./subacts/subact_1a.js";
+import { SUBACT_1B, renderSubAct1B } from "./subacts/subact_1b.js";
+import { SUBACT_1C, renderSubAct1C } from "./subacts/subact_1c.js";
+import { SUBACT_6A, renderSubAct6A } from "./subacts/subact_6a.js";
+
+const { clamp, smoothstep } = motion;
+
+const REGISTRY = [
+  { meta: SUBACT_0A, render: renderSubAct0A },
+  { meta: SUBACT_1A, render: renderSubAct1A },
+  { meta: SUBACT_1B, render: renderSubAct1B },
+  { meta: SUBACT_1C, render: renderSubAct1C },
+  { meta: SUBACT_6A, render: renderSubAct6A },
+];
+
+async function loadJsonSafe(url) {
+  try {
+    const resp = await fetch(url);
+    if (!resp.ok) return null;
+    return await resp.json();
+  } catch {
+    return null;
+  }
+}
+
+const [captionsData, rajuJson, fadJson, ringsJson] = await Promise.all([
+  loadJsonSafe("./captions.json"),
+  loadJsonSafe("./data/raju_newman_ki.json"),
+  loadJsonSafe("./data/option3_fad.json"),
+  loadJsonSafe("./data/ring_convergence.json"),
+]);
+
+// Schematic fallbacks (only used when JSON is absent — stamped "Illustrative / Schematic")
+const SCHEMATIC_RAJU = {
+  isIllustrative: true,
+  units: { j: "N/mm", k: "MPa*sqrt(mm)" },
+  geometry: { a: 10.0, c: 20.0, t: 20.0, a_c: 0.5, a_t: 0.5 },
+  stations: [
+    { phi_deg: 0.0, fieldcraft_ki: 484.2, raju_newman_ki: 478.0 },
+    { phi_deg: 15.0, fieldcraft_ki: 469.0, raju_newman_ki: 471.0 },
+    { phi_deg: 36.7, fieldcraft_ki: 502.9, raju_newman_ki: 503.5 },
+    { phi_deg: 62.0, fieldcraft_ki: 545.8, raju_newman_ki: 544.2 },
+    { phi_deg: 90.0, fieldcraft_ki: 563.0, raju_newman_ki: 561.2 },
+  ],
+  deepest_station_rings_2_to_5: [
+    { ring: 2, j: 1.395 },
+    { ring: 3, j: 1.395 },
+    { ring: 4, j: 1.395 },
+    { ring: 5, j: 1.395 },
+  ],
+  deepest_ring_spread_pct: 0.01,
+};
+
+const SCHEMATIC_FAD = {
+  isIllustrative: true,
+  l_r_max: 1.25,
+  curve_points: Array.from({ length: 51 }, (_, i) => {
+    const lr = (i / 50) * 1.25;
+    const kr = Math.max(0, (1 - 0.14 * lr * lr) * (0.3 + 0.7 * Math.exp(-0.65 * Math.pow(lr, 6))));
+    return { step: i, l_r: lr, k_r_allow: kr };
+  }),
+  assessment_point: { l_r: 0.65, k_r: 0.52, reserve_factor: 1.59 },
+};
+
+const SCHEMATIC_RINGS = { isIllustrative: true, rings_2_to_5: [], rings_curve: [] };
+
+const data = {
+  raju: rajuJson ? { ...rajuJson, isIllustrative: false } : SCHEMATIC_RAJU,
+  fad: fadJson ? { ...fadJson, isIllustrative: false } : SCHEMATIC_FAD,
+  rings: ringsJson ? { ...ringsJson, isIllustrative: false } : SCHEMATIC_RINGS,
+};
+
+// --- Normalized Word-Anchored Cue Matching ---
+function normToken(s) {
+  return String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+}
+
+function findWordTrigger(sub, words, phrase, fallbackOffsetSec = 1.0) {
+  if (!sub) return fallbackOffsetSec;
+  const target = normToken(phrase);
+  const startIdx = sub.wordStartIdx ?? 0;
+  const endIdx = sub.wordEndIdx ?? words.length;
+
+  for (let i = startIdx; i < endIdx; i++) {
+    let joined = "";
+    for (let j = i; j < Math.min(endIdx, i + 5); j++) {
+      joined += normToken(words[j].text);
+      if (joined === target || joined.includes(target)) {
+        return words[i].start;
+      }
+      if (joined.length > target.length + 12) break;
+    }
+  }
+  return (sub.speechStart ?? sub.start) + fallbackOffsetSec;
+}
+
+// --- Subset filtering (`?only=1B,1C`) & timeline remapping ---
+const params = new URLSearchParams(window.location.search);
+const onlyRaw = params.get("only");
+const onlySet = onlyRaw
+  ? new Set(onlyRaw.split(",").map((s) => s.trim().toUpperCase()).filter(Boolean))
+  : null;
+
+const subMap = Object.fromEntries((captionsData?.subacts || []).map((s) => [s.id, s]));
+const words = captionsData?.words || [];
+const rawCues = captionsData?.cues || [];
+
+const activeEntries = REGISTRY.filter((entry) => {
+  const id = entry.meta.id;
+  if (onlySet && !onlySet.has(id)) return false;
+  return Boolean(subMap[id]) || onlySet?.has(id);
+});
+
+let cursor = 0;
+const windows = [];
+const events = [];
+const remappedCaptions = [];
+
+for (const entry of activeEntries) {
+  const m = entry.meta;
+  const rawSub = subMap[m.id] || {
+    id: m.id,
+    title: m.title,
+    start: cursor,
+    speechStart: cursor + 0.2,
+    speechEnd: cursor + 18.0,
+    holdSec: m.holdSec,
+    end: cursor + 18.0 + m.holdSec,
+  };
+  const origStart = rawSub.start;
+  const origEnd = rawSub.end;
+  const dur = Math.max(2.0, origEnd - origStart);
+  const shift = cursor - origStart;
+
+  const matchedCues = {
+    start: cursor,
+    end: cursor + dur,
+    speechStart: rawSub.speechStart + shift,
+    speechEnd: rawSub.speechEnd + shift,
+    holdSec: rawSub.holdSec,
+  };
+
+  for (const [key, spec] of Object.entries(m.cues || {})) {
+    const absTime = findWordTrigger(rawSub, words, spec.phrase, spec.fallback);
+    matchedCues[key] = absTime + shift;
+  }
+
+  for (const sfxDef of m.sfx || []) {
+    const cueTime = matchedCues[sfxDef.cue] ?? cursor + 1.0;
+    events.push({ t: Number(cueTime.toFixed(3)), sfx: sfxDef.sfx, gain: sfxDef.gain ?? 0.72 });
+  }
+
+  for (const q of rawCues) {
+    if (q.subact === m.id) {
+      remappedCaptions.push({
+        ...q,
+        start: Number((q.start + shift).toFixed(3)),
+        end: Number((q.end + shift).toFixed(3)),
+      });
+    }
+  }
+
+  windows.push({
+    id: m.id,
+    title: m.title,
+    start: cursor,
+    end: cursor + dur,
+    cues: matchedCues,
+    render: entry.render,
+  });
+  cursor += dur;
+}
+
+const totalDuration = Math.max(1.0, cursor);
+
+const stage = new ExplainerStage({
+  id: onlySet ? `sif-j-integral-${Array.from(onlySet).join("_").toLowerCase()}` : "sif-j-integral",
+  title: "SIF & J-Integral: From Physics to Rust",
+  duration: totalDuration,
+  fps: 30,
+  bg: THEME.COLORS.bg,
+  bgm: "editorial_pulse",
+  voicePath: "./voice.wav",
+  captions: remappedCaptions,
+  chapters: windows.map((w) => ({ start: w.start, end: w.end, title: w.title })),
+  events,
+});
+
+const backdropCanvas = ui.buildBackdrop(stage.W, stage.H);
+backdropCanvas.style.position = "absolute";
+backdropCanvas.style.inset = "0";
+backdropCanvas.style.width = "100%";
+backdropCanvas.style.height = "100%";
+backdropCanvas.style.pointerEvents = "none";
+stage.wrapper.insertBefore(backdropCanvas, stage.glContainer);
+
+const three = createThreeContext(stage);
+
+const ctxBundle = {
+  stage,
+  c: stage.ctx,
+  three,
+  data,
+  theme: THEME,
+  ui,
+  math: { M, drawMathExpr },
+  motion,
+};
+
+stage.start((t, st) => {
+  const camZoom = 1.0 + 0.006 * Math.sin(t * 0.45);
+  const transDur = 0.55;
+
+  st.useCamera({ zoom: camZoom, t }, () => {
+    const idx = windows.findIndex((w) => t >= w.start && t < w.end);
+    const activeIdx = idx >= 0 ? idx : windows.length - 1;
+    const win = windows[activeIdx];
+    if (!win) return;
+
+    const inA = activeIdx === 0 ? 1 : smoothstep(win.start, win.start + transDur, t);
+    const outA =
+      activeIdx === windows.length - 1
+        ? 1
+        : t > win.end - transDur
+          ? 1 - smoothstep(win.end - transDur, win.end, t)
+          : 1;
+
+    win.render(ctxBundle, {
+      t,
+      localT: Math.max(0, t - win.start),
+      alpha: clamp(Math.min(inA, outA), 0, 1),
+      cues: win.cues,
+      subactId: win.id,
+    });
+  });
+
+  // 7-Act Bottom Progress Bar (`00 Hook` .. `06 Validation & FAD`)
+  ui.drawActProgressBar(st, t, windows);
+});
+</script>
+</body>
+</html>

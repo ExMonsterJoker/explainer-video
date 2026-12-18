@@ -26,13 +26,16 @@ export async function buildCompleteFilm({
   outWebp = null,
   outPoster = null,
   withVoice = true,
+  voiceWavOverride = null,
+  voiceOffset = 0.0,
   bgmOverride = null,
   skipQa = false,
+  qaSamples = 6,
 } = {}) {
   const browser = await launchHeadlessBrowser();
   try {
     if (!skipQa) {
-      const qa = await runReadcheck({ target, aspects: [aspect], samples: 6, browserInstance: browser });
+      const qa = await runReadcheck({ target, aspects: [aspect], samples: qaSamples, browserInstance: browser });
       if (!qa.passed) {
         throw new Error(`Readcheck QA failed for ${target} (${aspect}):\n` + JSON.stringify(qa.aspects[aspect].issues, null, 2));
       }
@@ -64,7 +67,20 @@ export async function buildCompleteFilm({
     let mixWav = null;
     try {
       let voiceWav = null;
-      if (withVoice && meta.narration) {
+      const metaVoiceCandidate = voiceWavOverride || meta.voicePath || null;
+      if (withVoice && metaVoiceCandidate) {
+        const targetDir = path.dirname(resolved.absHtml);
+        const candidates = [
+          path.resolve(metaVoiceCandidate),
+          path.resolve(targetDir, metaVoiceCandidate),
+          path.resolve(REPO_ROOT, metaVoiceCandidate),
+        ];
+        const found = candidates.find((p) => fs.existsSync(p));
+        if (!found) {
+          throw new Error(`Pre-stitched voice WAV not found: ${metaVoiceCandidate}`);
+        }
+        voiceWav = found;
+      } else if (withVoice && meta.narration) {
         voiceWav = path.join(tmpWork, "voice.wav");
         const outSrt = outMp4 ? outMp4.replace(/\.mp4$/i, ".srt") : path.join(tmpWork, "captions.srt");
         const pyBin = resolvePythonBin();
@@ -97,6 +113,8 @@ export async function buildCompleteFilm({
           bgmOverride || meta.bgm || "editorial_pulse",
           "--events-json",
           eventsPath,
+          "--voice-offset",
+          String(voiceOffset),
           "--out",
           mixWav,
         ];
@@ -130,7 +148,7 @@ export async function buildCompleteFilm({
 if (isDirectCliRun(import.meta.url)) {
   const args = process.argv.slice(2);
   if (!args.length || args.includes("--help")) {
-    console.log(`Usage: node core/build-film.mjs <style-or-html> --out <film.mp4> [--aspect 16:9|9:16] [--fps 30] [--no-voice] [--webp <preview.webp>] [--poster <poster.webp>]`);
+    console.log(`Usage: node core/build-film.mjs <style-or-html> --out <film.mp4> [--aspect 16:9|9:16] [--fps 30] [--no-voice] [--voice-wav <path.wav>] [--voice-offset <sec>] [--samples <n>] [--webp <preview.webp>] [--poster <poster.webp>]`);
     process.exit(0);
   }
   const getOpt = (f, d = null) => {
@@ -145,8 +163,11 @@ if (isDirectCliRun(import.meta.url)) {
     outWebp: getOpt("--webp"),
     outPoster: getOpt("--poster"),
     withVoice: !args.includes("--no-voice"),
+    voiceWavOverride: getOpt("--voice-wav"),
+    voiceOffset: Number(getOpt("--voice-offset", "0.0")),
     bgmOverride: getOpt("--bgm"),
     skipQa: args.includes("--skip-qa"),
+    qaSamples: Number(getOpt("--samples", "6")),
   })
     .then((r) => console.log(JSON.stringify(r)))
     .catch((e) => {
